@@ -1,24 +1,24 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "url": "https://hyper-tuyotuyo.booth.pm/items/8917534",
-  "notes": "FBX を後から足して一緒に塗れる「モデルを追加」を入れました。右クリックへのツールの割り当て、レイヤーを丸ごとコピーしてほかのテクスチャセットへ貼り付け、選択範囲の対称、メッシュが繋がったパーツの塗りつぶしもできるようになりました。Lite で光の向きを変えられなかった不具合などを直しています。v1.2.1 以前からは、BOOTH の ZIP を展開して中の setup.exe で入れてください。",
+  "notes": "筆の下の色と混ぜて塗る「下地混色」と、混色筆・なじみ筆・透明水彩を入れました。散布・楕円の先端・縁取りペン・紙の質感・色のゆらぎなどブラシの設定を増やし、ペンの書き味と濃さも見直しています（前の濃さには環境設定で戻せます）。ノート PC で外付け GPU を使う設定も足しました。",
   "files": {
     "lite": {
-      "url": "update/PetaNuri3D-Lite-v1.3.2.zip",
-      "size": 12473533,
-      "sha256": "3578c55a7391a6accef5a3c87bfd224fcc988e045f5829d72f83045e784038b8",
+      "url": "update/PetaNuri3D-Lite-v1.3.3.zip",
+      "size": 12604869,
+      "sha256": "7e88b3c12ad57178616b47e755bd9b497ca6cba3995322140e7ac7f4eb3bcf1c",
       "kind": "zip"
     },
     "standard": {
-      "url": "update/PetaNuri3D-Standard-v1.3.2.pnenc",
-      "size": 12718797,
-      "sha256": "3f8e4ebbf5d157d479a3c8bbfc2330a1d822f0dadab7d1edc146663ff2152faa",
+      "url": "update/PetaNuri3D-Standard-v1.3.3.pnenc",
+      "size": 12853219,
+      "sha256": "6811a66b2a8480f872a51e16c8855d185e833d8c439b994d0271ffa87f1900c4",
       "kind": "enc"
     },
     "pro": {
-      "url": "update/PetaNuri3D-Pro-v1.3.2.pnenc",
-      "size": 12718928,
-      "sha256": "30100fc4c2364762e2d424485595086c4a8aea0f7d8a41911ad52f39ef6024e4",
+      "url": "update/PetaNuri3D-Pro-v1.3.3.pnenc",
+      "size": 12851940,
+      "sha256": "3ae4620d39d00bf9519279da78746566df268f7ae5f7ca5d309b44a22292714b",
       "kind": "enc"
     }
   }
