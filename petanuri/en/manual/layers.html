@@ -70,7 +70,7 @@
    "url": "https://hyper-tuyotuyo.com/petanuri/en/manual/layers",
    "inLanguage": "en",
    "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-11-22",
    "about": {
     "@id": "https://hyper-tuyotuyo.com/petanuri#app",
     "@type": "SoftwareApplication",
@@ -170,7 +170,7 @@
       <h3 id="basic-ops">Layer operations</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">To do this</th><th scope="col">How</th><th scope="col">Key</th></tr></thead><tbody>
         <tr><td>Add a layer</td><td>"Add"; Layer → "New layer"</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></td></tr>
-        <tr><td>Duplicate a layer</td><td>"Duplicate"; Layer → "Duplicate layer"</td><td><kbd>Ctrl</kbd>+<kbd>J</kbd></td></tr>
+        <tr><td>Duplicate a layer</td><td>"Duplicate"; Layer → "Duplicate layer". The text added after the name can be changed in File → Preferences → Painting → "Layer" (leave it empty to keep the same name)</td><td><kbd>Ctrl</kbd>+<kbd>J</kbd></td></tr>
         <tr><td>Copy to another texture set</td><td>Right-click → "Copy", switch texture sets and "Paste"; Layer → "Copy layer" / "Paste layer". Adjustment layer settings, folder contents, masks and strokes are copied too. In a set with a different resolution, it is fitted to that set's size</td><td><kbd>Ctrl</kbd>+<kbd>C</kbd>, <kbd>Ctrl</kbd>+<kbd>V</kbd> (after selecting layers in the panel)</td></tr>
         <tr><td>Show only one layer (solo view)</td><td><kbd>Alt</kbd>+click the thumbnail or the eye icon. Do it again to go back. It only affects what you see on screen; exports and the Blender/Unity link get the picture with all layers combined</td><td>—</td></tr>
         <tr><td>Delete a layer entirely</td><td>"Delete"; Layer → "Delete layer"</td><td>—</td></tr>
@@ -254,7 +254,7 @@
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">Feature</th><th scope="col">What it does</th><th scope="col">Other ways to switch it</th></tr></thead><tbody>
         <tr><td>Clipping (↳)</td><td>Shows this layer only where the layer just below it is painted (the layer below is the foundation)</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>G</kbd>; right-click → "Clip to layer below"</td></tr>
         <tr><td>Lock transparency</td><td>Transparent areas stay transparent when you draw (only the color changes)</td><td>Layer → Clipping &amp; locks → "Toggle lock transparency"</td></tr>
-        <tr><td>Lock</td><td>Prevents drawing on the layer</td><td>Layer → Clipping &amp; locks → "Toggle lock"</td></tr>
+        <tr><td>Lock</td><td>Prevents drawing on or deleting the layer (a folder that contains a locked layer can't be deleted either)</td><td>Layer → Clipping &amp; locks → "Toggle lock"</td></tr>
       </tbody></table></div>
       <ol class="mn-steps">
         <li>Select the base coat layer and click "Add" to add a layer above it.</li>

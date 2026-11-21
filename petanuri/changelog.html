@@ -87,7 +87,8 @@
     <p class="pn-history-lead">新しくできること、描き味や操作の改善、直した不具合をまとめています。</p>
     <p class="pn-history-note">BOOTH から更新するときは、ダウンロードするファイル名が v1.3.2 になっていることを確認してください。</p>
     <p class="pn-history-note">いただいた要望の対応状況は、<a class="pn-textlink" href="/petanuri/requests">要望と対応状況</a>のページにまとめています。</p>
-    <nav class="pn-history-jump" aria-label="バージョンへ移動"><a href="#v1-3-2">v1.3.2 <span>最新</span></a>
+    <nav class="pn-history-jump" aria-label="バージョンへ移動"><a href="#v1-3-3">v1.3.3 <span>v1.3.3 公開準備中</span></a>
+      <a href="#v1-3-2">v1.3.2 <span>最新</span></a>
       <a href="#v1-3-1">v1.3.1 <span>配布済み</span></a>
       <a href="#v1-3-0">v1.3.0 <span>配布済み</span></a>
       <a href="#v1-2-1">v1.2.1 <span>配布済み</span></a>
@@ -101,7 +102,67 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-2" aria-labelledby="v1-3-2-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-2-title">v1.3.2</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-11-11">2026-11-11</time></p></div><p class="pn-release-title">モデルを追加、右クリックへのツールの割り当て、レイヤーの丸ごとコピー</p></header>
+  <article class="pn-release pn-release-upcoming" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status upcoming">v1.3.3 公開準備中</span><p>公開日未定</p></div><p class="pn-release-title">下地混色、ブラシの設定の追加、ペンの書き味と濃さの見直し</p></header>
+<p class="pn-release-tip">このページの v1.3.3 の内容は公開前の案内です。現在の配布版は v1.3.2 です。</p>
+<p class="pn-release-summary">筆の下の色と混ぜて塗る「下地混色」と、ブラシの設定の追加（散布・楕円の先端・縁取りペン・紙の質感・色のゆらぎなど）を中心にした更新です。ペンの書き味と濃さも見直しました。とくに書いていない物は全版（Lite・Standard・Pro）で使えます。</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v133-density"><h4 id="v133-density">描き味（濃さ）が変わりました</h4>
+<ul>
+<li>3D の区画のエアブラシ・覆い焼き・焼き込み・練り消しが、UV の区画と同じ濃さになりました（前は約 3 分の 1）</li>
+<li>書き味「筆圧だけで入り抜き」で、ふつうの力でも押した力のとおりの濃さになりました（前は筆圧 0.5 で濃さ 20%、今は 50%）</li>
+<li>うんと寄って描いた細い線・入り抜きの先は、細さの分だけ薄くなりました</li>
+<li>前の濃さに戻したいときは、環境設定 →「描画」→「濃さ」で、3 つを 1 つずつ切れます</li>
+</ul></section>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v133-update"><h4 id="v133-update">更新のしかた</h4>
+<ul>
+<li>v1.3.0 からは、アプリの中で自動で更新できます</li>
+<li>v1.2.1 以前からは、手で更新してください<span class="pn-release-sub">作業を保存してアプリを閉じ、ZIP を展開して、中の setup.exe をダブルクリックします</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v133-new"><h3 class="pn-release-part-title" id="v133-new">新機能</h3>
+<section class="pn-release-group" aria-labelledby="v133-brush"><h4 id="v133-brush">ブラシ</h4>
+<ul>
+<li>筆に「下地混色」を足しました<span class="pn-release-sub">ペン・筆のツールプロパティの「下地混色」で、筆の下の色を拾って描画色と混ぜて塗ります。「色混ぜ」「にじみ」「色重ね」の 3 種類から選べます。筆のグループに、すぐ使える「混色筆」「なじみ筆」「透明水彩」を足しました</span></li>
+<li>色混ぜツールを、UV の区画と 2D キャンバスでも使えるように</li>
+<li>縁取りペン・水彩境界を足しました <span class="tier std">Standard</span><span class="pn-release-sub">「縁取り・水彩境界」で、線の外側に縁を付けたり、縁が濃く中が薄い水彩の線にしたりできます。縁の色はブラシごとに決められます</span></li>
+<li>入り抜きを濃さにも掛けられるように。「減衰」も足しました<span class="pn-release-sub">マウスでも線の端を薄く消せます。減衰は、決めた長さで線が細く・薄く消えます（まつ毛・毛先・草など）。入り抜きの作り方と抜きの出し方を、サブツールごとにも決められます</span></li>
+<li>「速さで濃さ」「間隔のゆらぎ」「散布（個数・粒・向き・寄り方）」を足しました</li>
+<li>丸い先端を楕円にできるように（真円率・角度・ゆらぎ）。画像の先端は左右・上下に反転できます</li>
+<li>紙の質感の掛け方を 5 つ足し、明るさ・コントラスト・下限・筆圧で強さ・線ごとにずらすを足しました</li>
+<li>線ごとに色をゆらせるように（色のゆらぎ（線ごと））</li>
+<li>サブツールを 1 つだけ初期設定に戻せるように。今の設定を初期設定に登録もできます（サブツールの右クリック）</li>
+<li>指先・色混ぜも「面に沿う」塗り方にできるように</li>
+</ul></section>
+<section class="pn-release-group" aria-labelledby="v133-ui"><h4 id="v133-ui">操作・スポイト・選択・定規</h4>
+<ul>
+<li>ホイールのズームの速さ・ドラッグのズームの速さを変えられるように（環境設定 → 操作 → カメラ）<span class="pn-release-sub">Unity 式の Alt＋右ドラッグのズームは、左右でもできます</span></li>
+<li>スポイトで透明な所を取ると透明色にできるように（スポイトのツールプロパティ。はじめは切）</li>
+<li>べた塗り・調整レイヤーのマスクも、スポイトで白黒の値を取れるように（「レイヤーから取得」のとき）</li>
+<li>自動選択・島で選択に「塗る範囲」（パディング内・全体）が効くように</li>
+<li>定規に角度を足しました（Shift で刻み・数字・0°/45°/90°/-45° のボタン）</li>
+<li>レイヤーを複製したときの名前の後ろ（「のコピー」）を変えられるように（環境設定 →「描画」→「レイヤー」）</li>
+<li>ノート PC で、外付け GPU（高パフォーマンス）で描けるように（Windows）<span class="pn-release-sub">Windows の「グラフィックの設定」で ぺたぬり3D を「高パフォーマンス」にしても、切り替わっていませんでした。環境設定 →「システム」→「GPU」の「外付け GPU（高パフォーマンス）を使う」を入れて、起動し直してください（はじめは入っていません）。内蔵 GPU で描いているときは、起動したときに 1 回だけ知らせます。使っている GPU は 環境設定 →「システム」→「GPU」で見られます</span></li>
+<li>UV の区画を触っている間に 3D ビューの面が赤く光る表示と、3D ビューを触っている間に UV の区画に出る赤い点を、それぞれ切れるように（環境設定 →「インターフェイス」→「表示」）</li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v133-changed"><h3 class="pn-release-part-title" id="v133-changed">変更点</h3>
+<section class="pn-release-group" aria-labelledby="v133-behavior"><h4 id="v133-behavior">レイヤー・書き味・速さ</h4>
+<ul>
+<li>ロックしたレイヤーは、削除もできないようにしました</li>
+<li>ペンの書き味を見直しました<span class="pn-release-sub">払い・はねが離した所まで届き、止めてから離すと四角く終わります。柄のブラシ（星・ハートなど）は設定どおりの間隔で、押した所に 1 個目を置きます。柔らか筆・エアブラシ・鉛筆・透明水彩が、ふつうの力で薄かったのを直しました（上の「描き味（濃さ）が変わりました」）。ペン先の仮の線の濃い丸、細い線の点々、速さで太さの段、輪郭の近くで塗れる範囲が出たり引っ込んだりするのを直しました</span></li>
+<li>UV の区画で描く・ゆがみ・スタンプと、シェイプキーの多いモデルで値を動かすのを軽くしました<span class="pn-release-sub">シェイプキーは Pro です</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v133-fix"><h3 class="pn-release-part-title" id="v133-fix">不具合修正</h3>
+<section class="pn-release-group" aria-labelledby="v133-fixes"><h4 id="v133-fixes">選択・操作・描く・入れる</h4>
+<ul>
+<li>島をまるごと選んだ後に、選択範囲を狭められなかった</li>
+<li>ツールのアイコンやレイヤー・サブツールの行を、ペンで 2 回タップしないと選べないことがあった</li>
+<li>ぼかし・指先・色混ぜが、背景の上の細い所で効かなかった</li>
+<li>大きさ 0 で隠した物（エモートの涙など）があると、同じ UV の見えている所に穴ができた</li>
+<li>ZIP を展開せずに setup.exe を開いたときに、そう知らせるようにしました（前は「os error 2」で止まっていました）</li>
+</ul></section>
+</section>
+</article>
+<article class="pn-release" id="v1-3-2" aria-labelledby="v1-3-2-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-2-title">v1.3.2</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-11-11">2026-11-11</time></p></div><p class="pn-release-title">モデルを追加、右クリックへのツールの割り当て、レイヤーの丸ごとコピー</p></header>
 <p class="pn-release-summary">FBX を後から足して一緒に塗る「モデルを追加」を中心にした更新です。右クリックへのツールの割り当てや、レイヤーを丸ごとコピーなど、小さな要望も入っています。とくに書いていない物は全版（Lite・Standard・Pro）で使えます。</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v132-update"><h4 id="v132-update">更新のしかた</h4>
 <ul>

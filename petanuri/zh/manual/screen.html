@@ -70,7 +70,7 @@
    "url": "https://hyper-tuyotuyo.com/petanuri/zh/manual/screen",
    "inLanguage": "zh-Hans",
    "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-11-22",
    "about": {
     "@id": "https://hyper-tuyotuyo.com/petanuri#app",
     "@type": "SoftwareApplication",
@@ -550,12 +550,12 @@
       <figure class="mn-fig"><img src="/petanuri/assets/img/m-settings.webp" width="900" height="640" alt="偏好设置窗口：左侧是分类，右侧是小节" loading="lazy"><figcaption>偏好设置</figcaption></figure>
       <h3 id="settings-ui">界面</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">小节</th><th scope="col">项目</th></tr></thead><tbody>
-        <tr><td>显示</td><td>界面颜色（浅色（默认）／深色）、配色、3D 导航大小、在导航中显示旋转、缩放滑块（默认关闭）（<a href="#theme">深色模式、配色</a>、<a href="#nav-move">3D 导航</a>）</td></tr>
+        <tr><td>显示</td><td>界面颜色（浅色（默认）／深色）、配色、3D 导航大小、在导航中显示旋转、缩放滑块（默认关闭）、在 3D 视图中用红色标出在 UV 区域绘制的位置（默认开启）、在 UV 区域用红点显示在 3D 视图中绘制的位置（默认开启）（<a href="#theme">深色模式、配色</a>、<a href="#nav-move">3D 导航</a>）</td></tr>
         <tr><td>语言</td><td>语言 / Language（日本語、English、한국어、中文（简体）、中文（繁體））</td></tr>
       </tbody></table></div>
       <h3 id="settings-pen">笔与输入</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">小节</th><th scope="col">项目</th></tr></thead><tbody>
-        <tr><td>笔触手感</td><td>入笔收笔的方式（仅靠压感入笔收笔（默认）／按长度入笔收笔）、出笔方式（事后变细（默认）／延迟显示。仅在按长度入笔收笔时使用）</td></tr>
+        <tr><td>笔触手感</td><td>入笔收笔的方式（仅靠压感入笔收笔（默认）／按长度入笔收笔）、出笔方式（事后变细（默认）／延迟显示。仅在按长度入笔收笔时使用）。两者都可以在工具属性的“动作”中按辅助工具分别设定</td></tr>
         <tr><td>笔压</td><td>响应方式、下限、上限、通过试画校准。用笔按压面板，会显示当前笔压和轨迹（<a href="/petanuri/zh/manual/keys#pressure">校准笔压</a>）</td></tr>
         <tr><td>数位板</td><td>直接读取笔压（WinTab）、通过 Windows Ink 传入的笔也使用 WinTab 压感（默认开启）、检查 WinTab 状态、WinTab 连接方式（重新查找）（<a href="/petanuri/zh/manual/keys#pressure">笔压不生效时</a>）</td></tr>
         <tr><td>减少延迟</td><td>提前显示笔画（减少延迟）（默认关闭）、预测的临时线（默认开启）、让 Windows 先绘制笔尖处的线（仅在支持的环境中显示。默认关闭）</td></tr>
@@ -571,13 +571,14 @@
       <div class="mn-figs"><figure class="mn-fig"><img src="/petanuri/assets/img/m-pen-press-v112.webp" width="900" height="640" alt="偏好设置中的笔按压与长按项" loading="lazy"><figcaption>笔按压与长按</figcaption></figure><figure class="mn-fig"><img src="/petanuri/assets/img/m-pen-menu-v121.webp" width="700" height="165" alt="偏好设置 → 笔与输入 中的“菜单和按钮”栏" loading="lazy"><figcaption>笔与输入 →“菜单和按钮”</figcaption></figure></div>
       <h3 id="settings-controls">操作</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">小节</th><th scope="col">项目</th></tr></thead><tbody>
-        <tr><td>相机</td><td>Space＋拖动（旋转（默认）／平移）、相机操作模板（右键方式、中键方式、Alt＋鼠标按钮、Unity 方式）、轴视角使用平行投影（默认开启）、按键缩放以光标为中心（默认关闭）、以最后绘制的位置为中心旋转（默认关闭）、以开始旋转时光标所在处为中心旋转（默认关闭）（<a href="/petanuri/zh/manual/keys#camera">相机操作</a>）</td></tr>
+        <tr><td>相机</td><td>Space＋拖动（旋转（默认）／平移）、相机操作模板（右键方式、中键方式、Alt＋鼠标按钮、Unity 方式）、轴视角使用平行投影（默认开启）、按键缩放以光标为中心（默认关闭）、以最后绘制的位置为中心旋转（默认关闭）、以开始旋转时光标所在处为中心旋转（默认关闭）、滚轮缩放速度（20～500%。默认 100%）、拖动缩放速度（20～600%。默认 100%）（<a href="/petanuri/zh/manual/keys#camera">相机操作</a>）</td></tr>
         <tr><td>3D 鼠标</td><td>仅在连接过 3D 鼠标时才会显示（<a href="/petanuri/zh/manual/keys#mouse3d">3D 鼠标</a>）</td></tr>
         <tr><td>鼠标</td><td>右键（菜单（默认）／弹出调色板／吸管（吸取该处颜色）／切换到钢笔、毛笔、橡皮擦、混色、填充）。即使分配了工具，也可以用 <kbd>Shift</kbd>+右键打开菜单（<a href="#popup">弹出调色板</a>）</td></tr>
         <tr><td>键盘</td><td>长按工具键临时切换（默认开启）、视为长按的时间（0.15–2 秒。默认 0.5 秒）、预设倍率（UV·2D）</td></tr>
       </tbody></table></div>
       <ul class="mn-list">
         <li><strong>长按工具键临时切换</strong>：只在按住工具键期间，切换为该工具（<a href="/petanuri/zh/manual/keys#pen-hold">临时切换</a>）。</li>
+        <li><strong>滚轮缩放速度、拖动缩放速度</strong>：滚轮速度作用于 3D 区域、UV 区域和 2D 画布。拖动速度作用于 <kbd>Alt</kbd>+右键拖动、<kbd>Ctrl</kbd>+<kbd>Space</kbd>+拖动等拖动缩放（不作用于滚轮和导航的缩放按钮）。</li>
         <li><strong>预设倍率（UV·2D）</strong>：预先设定 3 个倍率（默认 100%、200%、50%），用 <kbd>Ctrl</kbd>+<kbd>1</kbd>、<kbd>2</kbd>、<kbd>3</kbd> 把 UV 区域和 2D 画布切换到该倍率。100% 时，纹理的 1 个像素对应屏幕上的 1 px。</li>
       </ul>
       <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-camera-unity-v112.webp" width="900" height="300" alt="在相机偏好设置中选择 Unity 方式" loading="lazy"><figcaption>操作 →“相机”</figcaption></figure>
@@ -587,14 +588,21 @@
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">小节</th><th scope="col">项目</th></tr></thead><tbody>
         <tr><td>画笔</td><td>画笔大小单位（屏幕 px（默认）／纹理 px）</td></tr>
         <tr><td>性能</td><td>让未绘制的图层休眠（默认开启。<a href="/petanuri/zh/manual/layers#sleep">图层休眠</a>）、以快速格式保存工程文件（可在 v1.2.0 及以后版本中打开）（默认关闭。<a href="/petanuri/zh/manual/start#save-fast">以快速格式保存</a>）</td></tr>
+        <tr><td>浓度</td><td>让 3D 区域的叠加笔刷与 UV 区域浓度相同、笔触手感的压感曲线只作用于粗细、放大时按细的程度让细线变淡（默认均开启）</td></tr>
+        <tr><td>图层</td><td>复制时添加在名称后面的文字（留空则保持相同名称）</td></tr>
       </tbody></table></div>
       <ul class="mn-list">
         <li><strong>画笔大小单位</strong>：“屏幕 px”按屏幕上看到的粗细决定（放大得越近，绘制出来的线越细）。“纹理 px”按所绘制图像的大小决定（无论拉近还是拉远，粗细都相同）。只有工具属性中“大小基准”为“按设置”的辅助工具才遵循它。</li>
+        <li><strong>浓度</strong>：关闭这三项后，会按 v1.3.2 及以前的浓度绘制（3D 区域的喷枪、减淡、加深、软橡皮约为 UV 区域的三分之一；在笔触手感“仅靠压感入笔收笔”下，压感曲线也作用于浓度；放大时的细线也按满浓度绘制）。从下一条线开始生效。</li>
       </ul>
       <h3 id="settings-system">系统</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">小节</th><th scope="col">项目</th></tr></thead><tbody>
         <tr><td>启动</td><td>下次启动时显示教程、启动时检查更新（默认开启）、有新版本时自动下载并替换（默认开启）（<a href="/petanuri/zh/manual/start#version">更新到新版本</a>）</td></tr>
+        <tr><td>GPU</td><td>绘制 3D 画面的 GPU、使用独立 GPU（高性能）（默认关闭。仅限应用（exe）、Windows）</td></tr>
       </tbody></table></div>
+      <ul class="mn-list">
+        <li><strong>使用独立 GPU（高性能）</strong>：在笔记本电脑上用集成 GPU 绘制时卡顿或崩溃的话，请勾选后重新启动。即使在 Windows 的“图形设置”中把 PetaNuri3D 设为“高性能”也不会切换（因为绘制 3D 的是 Windows 的 WebView2）。勾选后，使用同一 WebView2 的其他应用也会使用独立 GPU。使用集成 GPU 绘制时，启动时会提示一次。</li>
+      </ul>
       <h3 id="settings-ai">AI 联动</h3>
       <p>共有 3 个小节：“AI 联动（MCP）”（使用与当前状态）、“连接方法”（要登记到 AI 一侧的内容，可用“复制”复制）、“run_js”（<span class="tier pro">Pro</span>）。详情请见 <a href="/petanuri/zh/manual/unity#ai">AI 联动</a>。</p>
       <h3 id="settings-elsewhere">偏好设置中没有的设置</h3>

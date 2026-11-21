@@ -70,7 +70,7 @@
    "url": "https://hyper-tuyotuyo.com/petanuri/ko/manual/screen",
    "inLanguage": "ko",
    "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-11-22",
    "about": {
     "@id": "https://hyper-tuyotuyo.com/petanuri#app",
     "@type": "SoftwareApplication",
@@ -551,12 +551,12 @@
       <figure class="mn-fig"><img src="/petanuri/assets/img/m-settings.webp" width="900" height="640" alt="환경 설정 창. 왼쪽에 분류, 오른쪽에 절" loading="lazy"><figcaption>환경 설정</figcaption></figure>
       <h3 id="settings-ui">인터페이스</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">절</th><th scope="col">항목</th></tr></thead><tbody>
-        <tr><td>표시</td><td>화면 색(라이트(기본)/다크)·배색·3D 내비게이터 크기·내비게이터에 회전·확대/축소 슬라이더 표시(처음에는 꺼짐)(<a href="#theme">다크 모드·배색</a>·<a href="#nav-move">3D 내비</a>)</td></tr>
+        <tr><td>표시</td><td>화면 색(라이트(기본)/다크)·배색·3D 내비게이터 크기·내비게이터에 회전·확대/축소 슬라이더 표시(처음에는 꺼짐)·UV 영역에서 그리는 곳을 3D 뷰에서 빨갛게 표시(처음에는 켜짐)·3D 뷰에서 그리는 곳을 UV 영역에 빨간 점으로 표시(처음에는 켜짐)(<a href="#theme">다크 모드·배색</a>·<a href="#nav-move">3D 내비</a>)</td></tr>
         <tr><td>언어</td><td>언어 / Language(<span lang="ja">日本語</span>·English·한국어·<span lang="zh-Hans">中文(简体)</span>·<span lang="zh-Hant">中文(繁體)</span>)</td></tr>
       </tbody></table></div>
       <h3 id="settings-pen">펜·입력</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">절</th><th scope="col">항목</th></tr></thead><tbody>
-        <tr><td>필기감</td><td>입·출 만드는 방식(필압만으로 입·출(기본)/길이로 입·출)·끝 가늘게 방식(나중에 가늘게 (기본값)/늦게 표시. 길이로 입·출일 때만 사용합니다)</td></tr>
+        <tr><td>필기감</td><td>입·출 만드는 방식(필압만으로 입·출(기본)/길이로 입·출)·끝 가늘게 방식(나중에 가늘게 (기본값)/늦게 표시. 길이로 입·출일 때만 사용합니다). 둘 다 도구 속성의 "동작"에서 보조 도구별로도 정할 수 있습니다</td></tr>
         <tr><td>필압</td><td>반응·하한·상한·시험 그리기로 맞추기. 판을 펜으로 누르면 현재 필압과 경로가 표시됩니다(<a href="/petanuri/ko/manual/keys#pressure">필압 맞추기</a>)</td></tr>
         <tr><td>태블릿</td><td>필압 직접 읽기(WinTab)·Windows Ink로 들어오는 펜에도 WinTab 필압 사용(처음에는 켜짐)·WinTab 상태 확인·WinTab 연결 방식(다시 찾기)(<a href="/petanuri/ko/manual/keys#pressure">필압이 작동하지 않을 때</a>)</td></tr>
         <tr><td>지연 줄이기</td><td>펜 선 먼저 표시(지연 줄이기)(처음에는 꺼짐)·예측 임시 선(처음에는 켜짐)·펜 끝의 선을 Windows가 먼저 그리게 하기(지원하는 환경에서만 표시됩니다. 처음에는 꺼짐)</td></tr>
@@ -572,13 +572,14 @@
       <div class="mn-figs"><figure class="mn-fig"><img src="/petanuri/assets/img/m-pen-press-v112.webp" width="900" height="640" alt="환경 설정의 펜 꾹 누르기와 길게 누르기 항목" loading="lazy"><figcaption>펜 꾹 누르기·길게 누르기</figcaption></figure><figure class="mn-fig"><img src="/petanuri/assets/img/m-pen-menu-v121.webp" width="700" height="165" alt="환경 설정의 펜·입력에 있는 '메뉴와 버튼' 항목" loading="lazy"><figcaption>펜·입력 → "메뉴와 버튼"</figcaption></figure></div>
       <h3 id="settings-controls">조작</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">절</th><th scope="col">항목</th></tr></thead><tbody>
-        <tr><td>카메라</td><td>Space+드래그(회전(기본값)/평행 이동)·카메라 조작 템플릿(오른쪽 버튼 방식·가운데 버튼 방식·Alt + 마우스 버튼·Unity 방식)·축 시점은 평행 투영(처음에는 켜짐)·키 확대/축소는 커서 중심(처음에는 꺼짐)·마지막으로 칠한 곳을 중심으로 회전(처음에는 꺼짐)·회전을 시작할 때의 커서 위치를 중심으로 회전(처음에는 꺼짐)(<a href="/petanuri/ko/manual/keys#camera">카메라 조작</a>)</td></tr>
+        <tr><td>카메라</td><td>Space+드래그(회전(기본값)/평행 이동)·카메라 조작 템플릿(오른쪽 버튼 방식·가운데 버튼 방식·Alt + 마우스 버튼·Unity 방식)·축 시점은 평행 투영(처음에는 켜짐)·키 확대/축소는 커서 중심(처음에는 꺼짐)·마지막으로 칠한 곳을 중심으로 회전(처음에는 꺼짐)·회전을 시작할 때의 커서 위치를 중심으로 회전(처음에는 꺼짐)·휠 확대/축소 속도(20~500%. 처음에는 100%)·드래그 확대/축소 속도(20~600%. 처음에는 100%)(<a href="/petanuri/ko/manual/keys#camera">카메라 조작</a>)</td></tr>
         <tr><td>3D 마우스</td><td>3D 마우스를 연결한 적이 있을 때만 표시됩니다(<a href="/petanuri/ko/manual/keys#mouse3d">3D 마우스</a>)</td></tr>
         <tr><td>마우스</td><td>오른쪽 클릭(메뉴(기본값)/팝업 팔레트/스포이트(그 자리의 색 가져오기)/펜·붓·지우개·색 혼합·채우기로 전환). 도구를 할당해 두어도 <kbd>Shift</kbd>+오른쪽 클릭으로 메뉴를 열 수 있습니다(<a href="#popup">팝업 팔레트</a>)</td></tr>
         <tr><td>키보드</td><td>도구 키를 길게 눌러 잠시 전환(처음에는 켜짐)·길게 누름으로 볼 시간(0.15~2초. 처음에는 0.5초)·정해진 배율(UV·2D)</td></tr>
       </tbody></table></div>
       <ul class="mn-list">
         <li><strong>도구 키를 길게 눌러 잠시 전환</strong>: 도구 키를 누르고 있는 동안만 그 도구가 됩니다(<a href="/petanuri/ko/manual/keys#pen-hold">잠시 도구 바꾸기</a>).</li>
+        <li><strong>휠 확대/축소 속도·드래그 확대/축소 속도</strong>: 휠 속도는 3D 영역과 UV 영역·2D 캔버스에 적용됩니다. 드래그 속도는 <kbd>Alt</kbd>+오른쪽 드래그·<kbd>Ctrl</kbd>+<kbd>Space</kbd>+드래그 등 드래그 확대/축소에 적용됩니다(휠·내비게이터의 확대/축소 버튼에는 적용되지 않습니다).</li>
         <li><strong>정해진 배율(UV·2D)</strong>: 세 가지 배율(처음에는 100%·200%·50%)을 정해 두고, <kbd>Ctrl</kbd>+<kbd>1</kbd>·<kbd>2</kbd>·<kbd>3</kbd>으로 UV 영역과 2D 캔버스를 그 배율로 만듭니다. 100%는 텍스처의 1픽셀이 화면의 1 px입니다.</li>
       </ul>
       <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-camera-unity-v112.webp" width="900" height="300" alt="환경 설정의 카메라 조작에서 Unity 방식을 고른 모습" loading="lazy"><figcaption>조작 → "카메라"</figcaption></figure>
@@ -588,14 +589,21 @@
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">절</th><th scope="col">항목</th></tr></thead><tbody>
         <tr><td>브러시</td><td>브러시 크기 단위(화면 px(기본값)/텍스처 px)</td></tr>
         <tr><td>성능</td><td>그리지 않는 레이어 쉬게 하기(처음에는 켜짐. <a href="/petanuri/ko/manual/layers#sleep">레이어 쉬게 하기</a>)·작업 파일을 빠른 형식으로 저장(v1.2.0 이후에서 열 수 있음)(처음에는 꺼짐. <a href="/petanuri/ko/manual/start#save-fast">빠른 형식으로 저장</a>)</td></tr>
+        <tr><td>농도</td><td>3D 영역의 덧칠을 UV 영역과 같은 농도로·필기감의 필압 곡선은 굵기에만 적용·확대했을 때 가는 선을 가는 만큼 옅게(모두 처음에는 켜짐)</td></tr>
+        <tr><td>레이어</td><td>복제할 때 이름 뒤에 붙일 문자(비우면 같은 이름)</td></tr>
       </tbody></table></div>
       <ul class="mn-list">
         <li><strong>브러시 크기 단위</strong>: "화면 px"는 화면에서 보이는 굵기로 정합니다(확대할수록 가늘게 칠해집니다). "텍스처 px"는 칠해지는 그림의 크기로 정합니다(확대해도 축소해도 같은 굵기). 도구 속성의 "크기 기준"이 "설정대로"인 보조 도구만 따릅니다.</li>
+        <li><strong>농도</strong>: 세 가지를 끄면 v1.3.2까지의 농도로 그립니다(3D 영역의 에어브러시·닷지·번·떡지우개는 UV 영역의 약 3분의 1·필기감 "필압만으로 입·출"에서는 농도에도 필압 곡선이 적용·확대했을 때의 가는 선도 농도 그대로). 다음에 그리는 선부터 적용됩니다.</li>
       </ul>
       <h3 id="settings-system">시스템</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">절</th><th scope="col">항목</th></tr></thead><tbody>
         <tr><td>시작</td><td>다음 실행 시 튜토리얼 보기·시작할 때 새 버전 확인(처음에는 켜짐)·새 버전이 있으면 자동으로 다운로드하여 교체(처음에는 켜짐)(<a href="/petanuri/ko/manual/start#version">새 버전으로 업데이트하기</a>)</td></tr>
+        <tr><td>GPU</td><td>3D 화면을 그리는 GPU·외장 GPU(고성능) 사용(처음에는 꺼짐. 앱(exe)·Windows만)</td></tr>
       </tbody></table></div>
+      <ul class="mn-list">
+        <li><strong>외장 GPU(고성능) 사용</strong>: 노트북에서 내장 GPU로 그려 무겁거나 꺼질 때 켜고 다시 시작합니다. Windows의 "그래픽 설정"에서 PetaNuri3D를 "고성능"으로 해도 전환되지 않습니다(3D를 그리는 것이 Windows의 WebView2이기 때문). 켜면 같은 WebView2를 쓰는 다른 앱도 외장 GPU가 됩니다. 내장 GPU로 그리고 있을 때는 시작할 때 한 번만 알립니다.</li>
+      </ul>
       <h3 id="settings-ai">AI 연동</h3>
       <p>"AI 연동(MCP)"(사용 여부·현재 상태)·"연결 방법"(AI 쪽에 등록할 내용. "복사"로 복사할 수 있습니다)·"run_js"(<span class="tier pro">Pro</span>)의 세 가지 절입니다. 자세한 내용은 <a href="/petanuri/ko/manual/unity#ai">AI 연동</a>을 참조하세요.</p>
       <h3 id="settings-elsewhere">환경 설정에 없는 설정</h3>

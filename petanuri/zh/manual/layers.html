@@ -70,7 +70,7 @@
    "url": "https://hyper-tuyotuyo.com/petanuri/zh/manual/layers",
    "inLanguage": "zh-Hans",
    "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-11-22",
    "about": {
     "@id": "https://hyper-tuyotuyo.com/petanuri#app",
     "@type": "SoftwareApplication",
@@ -170,7 +170,7 @@
       <h3 id="basic-ops">图层操作</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">想做的事</th><th scope="col">操作</th><th scope="col">按键</th></tr></thead><tbody>
         <tr><td>添加</td><td>“添加”、图层 → “新建图层”</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></td></tr>
-        <tr><td>复制</td><td>“复制”、图层 → “复制图层”</td><td><kbd>Ctrl</kbd>+<kbd>J</kbd></td></tr>
+        <tr><td>复制</td><td>“复制”、图层 → “复制图层”。名称后面添加的文字可以在 文件 → 偏好设置 → 绘制 →“图层”中更改（留空则保持相同名称）</td><td><kbd>Ctrl</kbd>+<kbd>J</kbd></td></tr>
         <tr><td>复制到其他纹理集</td><td>右键 →“复制”，切换纹理集后“粘贴”；图层 →“复制图层”“粘贴图层”。调整图层的数值、文件夹内容、蒙版、描边都会一起复制。粘贴到分辨率不同的纹理集时，会按该纹理集的尺寸调整</td><td><kbd>Ctrl</kbd>+<kbd>C</kbd>、<kbd>Ctrl</kbd>+<kbd>V</kbd>（在面板中选中图层后）</td></tr>
         <tr><td>只显示一个图层（单独显示）</td><td><kbd>Alt</kbd>+点击缩略图或眼睛图标。再点一次恢复。只影响屏幕上的显示，导出和 Blender、Unity 联动使用所有图层叠加后的画面</td><td>—</td></tr>
         <tr><td>连图层一起删除</td><td>“删除”、图层 → “删除图层”</td><td>—</td></tr>
@@ -253,7 +253,7 @@
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">功能</th><th scope="col">作用</th><th scope="col">其他切换方式</th></tr></thead><tbody>
         <tr><td>剪贴（↳）</td><td>仅在紧邻的下方图层已绘制的地方显示此图层（以下方图层为基底）</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>G</kbd>、右键 → “剪贴到下方图层”</td></tr>
         <tr><td>锁定透明像素</td><td>绘制时，透明的地方仍保持透明（只改变颜色）</td><td>图层 → 剪贴与保护 → “切换锁定透明像素”</td></tr>
-        <tr><td>锁定</td><td>使图层无法绘制</td><td>图层 → 剪贴与保护 → “切换锁定”</td></tr>
+        <tr><td>锁定</td><td>使图层无法绘制、无法删除（包含已锁定图层的文件夹也无法删除）</td><td>图层 → 剪贴与保护 → “切换锁定”</td></tr>
       </tbody></table></div>
       <ol class="mn-steps">
         <li>选中底涂图层，用“添加”在其上方添加图层。</li>

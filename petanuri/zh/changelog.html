@@ -87,7 +87,8 @@
     <p class="pn-history-lead">汇总新增功能、绘制手感与操作改进，以及已修复的问题。</p>
     <p class="pn-history-note">从 BOOTH 更新时，请确认下载文件名包含 v1.3.2。</p>
     <p class="pn-history-note">收到的需求的处理状况汇总在<a class="pn-textlink" href="/petanuri/zh/requests">需求与处理状况</a>页面中。</p>
-    <nav class="pn-history-jump" aria-label="跳转到版本"><a href="#v1-3-2">v1.3.2 <span>最新</span></a>
+    <nav class="pn-history-jump" aria-label="跳转到版本"><a href="#v1-3-3">v1.3.3 <span>v1.3.3 准备发布中</span></a>
+      <a href="#v1-3-2">v1.3.2 <span>最新</span></a>
       <a href="#v1-3-1">v1.3.1 <span>已发布</span></a>
       <a href="#v1-3-0">v1.3.0 <span>已发布</span></a>
       <a href="#v1-2-1">v1.2.1 <span>已发布</span></a>
@@ -101,7 +102,67 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-2" aria-labelledby="v1-3-2-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-2-title">v1.3.2</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-11-11">2026-11-11</time></p></div><p class="pn-release-title">添加模型、为右键分配工具、整体复制图层</p></header>
+  <article class="pn-release pn-release-upcoming" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status upcoming">v1.3.3 准备发布中</span><p>发布日期未定</p></div><p class="pn-release-title">底色混色、新增画笔设置、重新调整笔触手感与浓度</p></header>
+<p class="pn-release-tip">本页中 v1.3.3 的内容是发布前的预告。当前发布版本为 v1.3.2。</p>
+<p class="pn-release-summary">本次更新以“底色混色”（与笔刷下方的颜色混合着上色）和新增画笔设置（散布、椭圆笔尖、描边笔、纸张纹理、颜色抖动等）为主。还重新调整了笔触手感和浓度。未特别注明的功能在所有版本（Lite、Standard、Pro）中均可使用。</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v133-density"><h4 id="v133-density">绘制手感（浓度）已改变</h4>
+<ul>
+<li>3D 区域的喷枪、减淡、加深、软橡皮现在与 UV 区域的浓度相同（以前约为三分之一）</li>
+<li>在笔触手感“仅靠压感入笔收笔”下，即使用普通力度，浓度也会与按压力度一致（以前笔压 0.5 时浓度为 20%，现在为 50%）</li>
+<li>大幅放大后绘制的细线和入笔收笔的笔尖，现在会按细的程度变淡</li>
+<li>想恢复以前的浓度时，可以在偏好设置 →“绘制”→“浓度”中逐个关闭这三项</li>
+</ul></section>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v133-update"><h4 id="v133-update">更新方法</h4>
+<ul>
+<li>从 v1.3.0 起，可以在应用内自动更新</li>
+<li>从 v1.2.1 或更早版本更新时，请手动更新<span class="pn-release-sub">保存工作并关闭应用，解压 ZIP，然后双击其中的 setup.exe</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v133-new"><h3 class="pn-release-part-title" id="v133-new">新功能</h3>
+<section class="pn-release-group" aria-labelledby="v133-brush"><h4 id="v133-brush">画笔</h4>
+<ul>
+<li>为毛笔新增了“底色混色”<span class="pn-release-sub">在钢笔、毛笔工具属性的“底色混色”中，会拾取笔刷下方的颜色，与前景色混合着上色。可以从“混色”“晕染”“罩色”3 种中选择。毛笔组中新增了可直接使用的“混色毛笔”“融合毛笔”“透明水彩”</span></li>
+<li>混色工具现在也可以在 UV 区域和 2D 画布中使用</li>
+<li>新增了描边笔和水彩边界 <span class="tier std">Standard</span><span class="pn-release-sub">用“描边、水彩边界”，可以在线条外侧加上边缘，或画出边缘浓、中间淡的水彩线条。边缘颜色可以按画笔分别设定</span></li>
+<li>入笔收笔现在也可以作用于浓度。还新增了“衰减”<span class="pn-release-sub">用鼠标也能让线条末端渐淡消失。衰减会让线条在设定的长度内变细、变淡直至消失（睫毛、发梢、草等）。入笔收笔的方式和出笔方式也可以按辅助工具分别设定</span></li>
+<li>新增了“速度控制浓度”“间距抖动”“散布（数量、颗粒、方向、集中方式）”</li>
+<li>圆形笔尖现在可以变成椭圆（圆度、角度、抖动）。图像笔尖可以左右、上下翻转</li>
+<li>纸张纹理新增了 5 种应用方式，并新增了亮度、对比度、下限、笔压控制强度、每条线偏移</li>
+<li>现在可以让每条线的颜色有所变化（颜色抖动（每条线））</li>
+<li>现在可以只把一个辅助工具恢复为默认设置。也可以把当前设置登记为默认设置（右键点击辅助工具）</li>
+<li>涂抹和混色现在也可以使用“沿表面绘画”方式</li>
+</ul></section>
+<section class="pn-release-group" aria-labelledby="v133-ui"><h4 id="v133-ui">操作、吸管、选区与尺子</h4>
+<ul>
+<li>现在可以更改滚轮缩放速度和拖动缩放速度（偏好设置 → 操作 → 相机）<span class="pn-release-sub">Unity 方式的 Alt+右键拖动缩放，也可以左右拖动</span></li>
+<li>现在用吸管吸取透明处时，可以切换为透明色（吸管的工具属性。默认关闭）</li>
+<li>纯色图层和调整图层的蒙版，现在也可以用吸管吸取黑白值（“从图层获取”时）</li>
+<li>“绘制范围”（填充区内、全部）现在对自动选择和按 UV 岛选择也有效</li>
+<li>尺子新增了角度（按 Shift 按步进、输入数字、0°/45°/90°/-45° 按钮）</li>
+<li>现在可以更改复制图层时名称后面添加的文字（偏好设置 →“绘制”→“图层”）</li>
+<li>笔记本电脑现在可以使用独立 GPU（高性能）绘制（Windows）<span class="pn-release-sub">即使在 Windows 的“图形设置”中把 PetaNuri3D 设为“高性能”，也没有切换过来。请在偏好设置 →“系统”→“GPU”中勾选“使用独立 GPU（高性能）”，然后重新启动（默认不勾选）。使用集成 GPU 绘制时，启动时会提示一次。正在使用的 GPU 可以在偏好设置 →“系统”→“GPU”中查看</span></li>
+<li>操作 UV 区域时 3D 视图中面发红光的显示，以及操作 3D 视图时 UV 区域中出现的红点，现在可以分别关闭（偏好设置 →“界面”→“显示”）</li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v133-changed"><h3 class="pn-release-part-title" id="v133-changed">变更</h3>
+<section class="pn-release-group" aria-labelledby="v133-behavior"><h4 id="v133-behavior">图层、笔触手感与速度</h4>
+<ul>
+<li>已锁定的图层现在也无法删除</li>
+<li>重新调整了笔触手感<span class="pn-release-sub">撇和钩现在会一直画到抬笔的位置，停住再抬笔时会以方形收尾。图案画笔（星星、爱心等）按设定的间距排列，并在按下的位置放第 1 个。修正了柔软毛笔、喷枪、铅笔、透明水彩在普通力度下偏淡的问题（见上方“绘制手感（浓度）已改变”）。修正了笔尖临时线条上的深色圆点、细线断成点状、速度控制粗细出现台阶、轮廓附近可绘制范围忽大忽小等问题</span></li>
+<li>减轻了在 UV 区域绘制、液化、图章，以及在形态键较多的模型上调整数值时的负担<span class="pn-release-sub">形态键为 Pro 功能</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v133-fix"><h3 class="pn-release-part-title" id="v133-fix">问题修复</h3>
+<section class="pn-release-group" aria-labelledby="v133-fixes"><h4 id="v133-fixes">选区、操作、绘制与安装</h4>
+<ul>
+<li>整体选中 UV 岛之后，无法收缩选区</li>
+<li>工具图标以及图层、辅助工具的行，有时需要用笔点两次才能选中</li>
+<li>模糊、涂抹、混色在背景上方的细小部分不起作用</li>
+<li>有以大小 0 隐藏的对象（如表情动作的眼泪）时，共用同一 UV 的可见部分会出现空洞</li>
+<li>未解压 ZIP 就打开 setup.exe 时，现在会给出提示（以前会以“os error 2”停止）</li>
+</ul></section>
+</section>
+</article>
+<article class="pn-release" id="v1-3-2" aria-labelledby="v1-3-2-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-2-title">v1.3.2</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-11-11">2026-11-11</time></p></div><p class="pn-release-title">添加模型、为右键分配工具、整体复制图层</p></header>
 <p class="pn-release-summary">本次更新以“添加模型”为主，可以之后再加入 FBX 并一起绘制。还加入了为右键分配工具、整体复制图层等较小的需求。未特别注明的功能在所有版本（Lite、Standard、Pro）中均可使用。</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v132-update"><h4 id="v132-update">更新方法</h4>
 <ul>

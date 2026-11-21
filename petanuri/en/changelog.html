@@ -87,7 +87,8 @@
     <p class="pn-history-lead">New features, improvements to painting and controls, and fixed bugs.</p>
     <p class="pn-history-note">When updating from BOOTH, check that the downloaded file name includes v1.3.2.</p>
     <p class="pn-history-note">The status of feature requests is listed on the <a class="pn-textlink" href="/petanuri/en/requests">Requests and status</a> page.</p>
-    <nav class="pn-history-jump" aria-label="Jump to version"><a href="#v1-3-2">v1.3.2 <span>Latest</span></a>
+    <nav class="pn-history-jump" aria-label="Jump to version"><a href="#v1-3-3">v1.3.3 <span>v1.3.3 in preparation</span></a>
+      <a href="#v1-3-2">v1.3.2 <span>Latest</span></a>
       <a href="#v1-3-1">v1.3.1 <span>Released</span></a>
       <a href="#v1-3-0">v1.3.0 <span>Released</span></a>
       <a href="#v1-2-1">v1.2.1 <span>Released</span></a>
@@ -101,7 +102,67 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-2" aria-labelledby="v1-3-2-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-2-title">v1.3.2</h2><span class="pn-release-status released">Latest</span><p><time datetime="2026-11-11">2026-11-11</time></p></div><p class="pn-release-title">Add model, assigning tools to right-click, and copying whole layers</p></header>
+  <article class="pn-release pn-release-upcoming" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status upcoming">v1.3.3 in preparation</span><p>Release date to be announced</p></div><p class="pn-release-title">Underpaint mix, new brush settings, and a review of pen feel and density</p></header>
+<p class="pn-release-tip">The v1.3.3 information on this page is a preview before release. The current release is v1.3.2.</p>
+<p class="pn-release-summary">This update centers on &quot;Underpaint mix&quot;, which paints while mixing with the color under the brush, and new brush settings (scattering, elliptical tips, border pen, paper texture, color jitter and more). Pen feel and density were also reviewed. Unless noted otherwise, features are available in all editions (Lite, Standard, Pro).</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v133-density"><h4 id="v133-density">Painting density has changed</h4>
+<ul>
+<li>Airbrush, Dodge, Burn and Kneaded eraser in the 3D pane are now as dense as in the UV pane (previously about one third)</li>
+<li>With the stroke feel &quot;Taper by pressure only&quot;, the density now follows how hard you press, even with normal pressure (previously 20% density at pressure 0.5, now 50%)</li>
+<li>Thin lines and taper tips drawn while zoomed far in are now lighter in proportion to their thinness</li>
+<li>To go back to the previous density, you can turn each of the three off one by one in Preferences → &quot;Painting&quot; → &quot;Opacity&quot;</li>
+</ul></section>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v133-update"><h4 id="v133-update">How to update</h4>
+<ul>
+<li>From v1.3.0, you can update automatically inside the app</li>
+<li>From v1.2.1 or earlier, please update by hand<span class="pn-release-sub">Save your work, close the app, extract the ZIP, and double-click setup.exe inside it</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v133-new"><h3 class="pn-release-part-title" id="v133-new">New features</h3>
+<section class="pn-release-group" aria-labelledby="v133-brush"><h4 id="v133-brush">Brushes</h4>
+<ul>
+<li>Added &quot;Underpaint mix&quot; to brushes<span class="pn-release-sub">With &quot;Underpaint mix&quot; in the Pen and Brush tool properties, the brush picks up the color under it and paints while mixing it with the foreground color. You can choose from three types: &quot;Blend&quot;, &quot;Bleed&quot; and &quot;Glaze&quot;. Ready-to-use &quot;Mixing brush&quot;, &quot;Blend-in brush&quot; and &quot;Transparent watercolor&quot; were added to the Brush group</span></li>
+<li>The Blend tool can now also be used in the UV pane and on the 2D canvas</li>
+<li>Added the border pen and watercolor edges <span class="tier std">Standard</span><span class="pn-release-sub">With &quot;Border / watercolor edge&quot;, you can add an edge outside the line, or make a watercolor line with a darker edge and a lighter center. The edge color can be set per brush</span></li>
+<li>Taper can now also apply to density. &quot;Fade&quot; was also added<span class="pn-release-sub">Even with a mouse, the ends of a line can fade out. Fade makes the line thinner and lighter until it disappears over a set length (eyelashes, hair tips, grass and so on). How tapering is made and the taper-out method can also be set per sub tool</span></li>
+<li>Added &quot;Speed to opacity&quot;, &quot;Spacing jitter&quot; and &quot;Scattering&quot; (count, particles, direction, center bias)</li>
+<li>Round tips can now be made elliptical (roundness, angle, jitter). Image tips can be flipped horizontally and vertically</li>
+<li>Added five paper texture apply modes, plus brightness, contrast, floor, pressure to strength and per-stroke offset</li>
+<li>The color can now vary with each stroke (Color jitter (per stroke))</li>
+<li>You can now reset just one sub tool to its default. You can also register the current settings as its default (right-click the sub tool)</li>
+<li>Smudge and Blend can now also use the &quot;Follow the surface&quot; projection</li>
+</ul></section>
+<section class="pn-release-group" aria-labelledby="v133-ui"><h4 id="v133-ui">Controls, eyedropper, selection and rulers</h4>
+<ul>
+<li>You can now change the wheel zoom speed and the drag zoom speed (Preferences → Controls → Camera)<span class="pn-release-sub">Unity-style Alt+right-drag zoom also works left and right</span></li>
+<li>Picking a transparent spot with the eyedropper can now set the transparent color (eyedropper tool properties; off at first)</li>
+<li>The eyedropper can now also pick the black-and-white value of masks on solid color and adjustment layers (with &quot;Sample from layer&quot;)</li>
+<li>&quot;Paint area&quot; (Padding, All) now applies to Auto select and Select by island</li>
+<li>Added angles to rulers (Shift for steps, numeric entry, and 0°/45°/90°/-45° buttons)</li>
+<li>You can now change the text added after a duplicated layer&#x27;s name (Preferences → &quot;Painting&quot; → &quot;Layer&quot;)</li>
+<li>Laptops can now draw with the dedicated GPU (high performance) (Windows)<span class="pn-release-sub">Setting PetaNuri3D to &quot;High performance&quot; in Windows &quot;Graphics settings&quot; did not switch the GPU. Turn on &quot;Use the dedicated GPU (high performance)&quot; in Preferences → &quot;System&quot; → &quot;GPU&quot; and restart the app (off at first). When it is drawing with the integrated GPU, the app tells you once at startup. You can see which GPU is in use in Preferences → &quot;System&quot; → &quot;GPU&quot;</span></li>
+<li>The red glow on 3D view faces while you work in the UV pane, and the red dot in the UV pane while you work in the 3D view, can now each be turned off (Preferences → &quot;Interface&quot; → &quot;Display&quot;)</li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v133-changed"><h3 class="pn-release-part-title" id="v133-changed">Changes</h3>
+<section class="pn-release-group" aria-labelledby="v133-behavior"><h4 id="v133-behavior">Layers, pen feel and speed</h4>
+<ul>
+<li>Locked layers can no longer be deleted either</li>
+<li>Reviewed how the pen feels<span class="pn-release-sub">Sweeps and flicks now reach the point where you lift the pen, and stopping before lifting ends the line square. Pattern brushes (stars, hearts and so on) are spaced as set and place the first one where you press. Soft brush, Airbrush, Pencil and Transparent watercolor being light with normal pressure was fixed (see &quot;Painting density has changed&quot; above). Fixed the dark dot on the temporary line at the pen tip, dotted thin lines, steps in speed-to-size, and the paintable area near outlines jumping in and out</span></li>
+<li>Painting, Liquify and stamps in the UV pane, and changing values on models with many shape keys, are now lighter<span class="pn-release-sub">Shape keys are Pro</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v133-fix"><h3 class="pn-release-part-title" id="v133-fix">Bug fixes</h3>
+<section class="pn-release-group" aria-labelledby="v133-fixes"><h4 id="v133-fixes">Selection, controls, painting and installing</h4>
+<ul>
+<li>After selecting a whole island, the selection couldn&#x27;t be contracted</li>
+<li>Tool icons and layer or sub tool rows sometimes needed two pen taps to select</li>
+<li>Blur, Smudge and Blend had no effect on thin parts over the background</li>
+<li>Objects hidden at scale 0 (such as tears for emotes) made holes in visible parts that share the same UV</li>
+<li>Opening setup.exe without extracting the ZIP now tells you so (previously it stopped with &quot;os error 2&quot;)</li>
+</ul></section>
+</section>
+</article>
+<article class="pn-release" id="v1-3-2" aria-labelledby="v1-3-2-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-2-title">v1.3.2</h2><span class="pn-release-status released">Latest</span><p><time datetime="2026-11-11">2026-11-11</time></p></div><p class="pn-release-title">Add model, assigning tools to right-click, and copying whole layers</p></header>
 <p class="pn-release-summary">This update centers on &quot;Add model&quot;, which lets you add another FBX later and paint it together with your model. It also includes smaller requests, such as assigning a tool to right-click and copying whole layers. Unless noted otherwise, features are available in all editions (Lite, Standard, Pro).</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v132-update"><h4 id="v132-update">How to update</h4>
 <ul>

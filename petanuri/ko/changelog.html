@@ -87,7 +87,8 @@
     <p class="pn-history-lead">새 기능, 그리기 느낌과 조작 개선, 수정한 버그를 정리했습니다.</p>
     <p class="pn-history-note">BOOTH에서 업데이트할 때 다운로드 파일 이름에 v1.3.2가 표시되어 있는지 확인해 주세요.</p>
     <p class="pn-history-note">받은 요청의 대응 현황은 <a class="pn-textlink" href="/petanuri/ko/requests">요청과 대응 현황</a> 페이지에 정리했습니다.</p>
-    <nav class="pn-history-jump" aria-label="버전으로 이동"><a href="#v1-3-2">v1.3.2 <span>최신</span></a>
+    <nav class="pn-history-jump" aria-label="버전으로 이동"><a href="#v1-3-3">v1.3.3 <span>v1.3.3 공개 준비 중</span></a>
+      <a href="#v1-3-2">v1.3.2 <span>최신</span></a>
       <a href="#v1-3-1">v1.3.1 <span>배포 완료</span></a>
       <a href="#v1-3-0">v1.3.0 <span>배포 완료</span></a>
       <a href="#v1-2-1">v1.2.1 <span>배포 완료</span></a>
@@ -101,7 +102,67 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-2" aria-labelledby="v1-3-2-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-2-title">v1.3.2</h2><span class="pn-release-status released">최신</span><p><time datetime="2026-11-11">2026-11-11</time></p></div><p class="pn-release-title">모델 추가, 오른쪽 클릭에 도구 할당, 레이어 통째로 복사</p></header>
+  <article class="pn-release pn-release-upcoming" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status upcoming">v1.3.3 공개 준비 중</span><p>공개일 미정</p></div><p class="pn-release-title">바탕 색 혼합, 브러시 설정 추가, 펜의 필기감과 농도 재검토</p></header>
+<p class="pn-release-tip">이 페이지의 v1.3.3 내용은 공개 전 안내입니다. 현재 배포 버전은 v1.3.2입니다.</p>
+<p class="pn-release-summary">붓 아래의 색과 섞어 칠하는 &quot;바탕 색 혼합&quot;과 브러시 설정 추가(산포·타원 브러시 끝·테두리 펜·종이 질감·색 흔들림 등)를 중심으로 한 업데이트입니다. 펜의 필기감과 농도도 재검토했습니다. 특별히 적지 않은 것은 모든 버전(Lite·Standard·Pro)에서 사용할 수 있습니다.</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v133-density"><h4 id="v133-density">그리는 느낌(농도)이 바뀌었습니다</h4>
+<ul>
+<li>3D 영역의 에어브러시·닷지·번·떡지우개가 UV 영역과 같은 농도가 되었습니다(이전에는 약 3분의 1)</li>
+<li>필기감 &quot;필압만으로 입·출&quot;에서 보통의 힘으로도 누른 힘 그대로의 농도가 되었습니다(이전에는 필압 0.5에서 농도 20%, 지금은 50%)</li>
+<li>크게 확대해서 그린 가는 선·입·출의 끝은 가는 만큼 옅어졌습니다</li>
+<li>이전 농도로 되돌리고 싶을 때는 환경 설정 → &quot;그리기&quot; → &quot;농도&quot;에서 세 가지를 하나씩 끌 수 있습니다</li>
+</ul></section>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v133-update"><h4 id="v133-update">업데이트 방법</h4>
+<ul>
+<li>v1.3.0에서는 앱 안에서 자동으로 업데이트할 수 있습니다</li>
+<li>v1.2.1 이전 버전에서는 직접 업데이트해 주세요<span class="pn-release-sub">작업을 저장하고 앱을 닫은 뒤, ZIP을 풀고 안에 있는 setup.exe를 더블 클릭합니다</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v133-new"><h3 class="pn-release-part-title" id="v133-new">새 기능</h3>
+<section class="pn-release-group" aria-labelledby="v133-brush"><h4 id="v133-brush">브러시</h4>
+<ul>
+<li>붓에 &quot;바탕 색 혼합&quot;을 추가했습니다<span class="pn-release-sub">펜·붓의 도구 속성 &quot;바탕 색 혼합&quot;으로 붓 아래의 색을 집어 전경색과 섞어 칠합니다. &quot;색 혼합&quot; &quot;번짐&quot; &quot;색 겹치기&quot;의 3가지 중에서 고를 수 있습니다. 붓 그룹에 바로 쓸 수 있는 &quot;혼색 붓&quot; &quot;스며들기 붓&quot; &quot;투명 수채&quot;를 추가했습니다</span></li>
+<li>색 혼합 도구를 UV 영역과 2D 캔버스에서도 쓸 수 있도록</li>
+<li>테두리 펜·수채 경계를 추가했습니다 <span class="tier std">Standard</span><span class="pn-release-sub">&quot;테두리·수채 경계&quot;로 선의 바깥쪽에 테두리를 붙이거나, 가장자리가 진하고 가운데가 연한 수채 선으로 만들 수 있습니다. 테두리 색은 브러시마다 정할 수 있습니다</span></li>
+<li>입·출을 농도에도 적용할 수 있도록. &quot;감쇠&quot;도 추가했습니다<span class="pn-release-sub">마우스로도 선의 끝을 옅게 사라지게 할 수 있습니다. 감쇠는 정한 길이에서 선이 가늘고 옅어지며 사라집니다(속눈썹·머리끝·풀 등). 입·출 만드는 방식과 끝 가늘게 방식을 보조 도구별로도 정할 수 있습니다</span></li>
+<li>&quot;속도로 농도&quot; &quot;간격 흔들림&quot; &quot;산포(개수·입자·방향·쏠림)&quot;를 추가했습니다</li>
+<li>둥근 브러시 끝을 타원으로 만들 수 있도록(진원율·각도·흔들림). 이미지 브러시 끝은 좌우·상하로 반전할 수 있습니다</li>
+<li>종이 질감의 적용 방식을 5개 추가하고, 밝기·대비·하한·필압으로 강도·선마다 어긋나게를 추가했습니다</li>
+<li>선마다 색을 흔들 수 있도록(색 흔들림(선마다))</li>
+<li>보조 도구를 하나만 기본 설정으로 되돌릴 수 있도록. 현재 설정을 기본 설정으로 등록할 수도 있습니다(보조 도구 우클릭)</li>
+<li>손가락·색 혼합도 &quot;표면을 따라 칠하기&quot; 방식으로 할 수 있도록</li>
+</ul></section>
+<section class="pn-release-group" aria-labelledby="v133-ui"><h4 id="v133-ui">조작·스포이트·선택·자</h4>
+<ul>
+<li>휠 확대/축소 속도·드래그 확대/축소 속도를 바꿀 수 있도록(환경 설정 → 조작 → 카메라)<span class="pn-release-sub">Unity 방식의 Alt+오른쪽 드래그 확대/축소는 좌우로도 할 수 있습니다</span></li>
+<li>스포이트로 투명한 곳을 찍으면 투명색으로 할 수 있도록(스포이트 도구 속성. 처음에는 꺼짐)</li>
+<li>단색·조정 레이어의 마스크도 스포이트로 흑백 값을 가져올 수 있도록(&quot;레이어에서 가져오기&quot;일 때)</li>
+<li>자동 선택·아일랜드로 선택에 &quot;칠하는 범위&quot;(패딩 안·전체)가 적용되도록</li>
+<li>자에 각도를 추가했습니다(Shift로 단위·숫자·0°/45°/90°/-45° 버튼)</li>
+<li>레이어를 복제했을 때 이름 뒤에 붙는 문자를 바꿀 수 있도록(환경 설정 → &quot;그리기&quot; → &quot;레이어&quot;)</li>
+<li>노트북에서 외장 GPU(고성능)로 그릴 수 있도록(Windows)<span class="pn-release-sub">Windows의 &quot;그래픽 설정&quot;에서 PetaNuri3D를 &quot;고성능&quot;으로 해도 전환되지 않았습니다. 환경 설정 → &quot;시스템&quot; → &quot;GPU&quot;의 &quot;외장 GPU(고성능) 사용&quot;을 켜고 다시 시작해 주세요(처음에는 꺼져 있습니다). 내장 GPU로 그리고 있을 때는 시작할 때 한 번만 알립니다. 사용 중인 GPU는 환경 설정 → &quot;시스템&quot; → &quot;GPU&quot;에서 볼 수 있습니다</span></li>
+<li>UV 영역을 만지는 동안 3D 뷰의 면이 붉게 빛나는 표시와, 3D 뷰를 만지는 동안 UV 영역에 나오는 빨간 점을 각각 끌 수 있도록(환경 설정 → &quot;인터페이스&quot; → &quot;표시&quot;)</li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v133-changed"><h3 class="pn-release-part-title" id="v133-changed">변경 사항</h3>
+<section class="pn-release-group" aria-labelledby="v133-behavior"><h4 id="v133-behavior">레이어·필기감·속도</h4>
+<ul>
+<li>잠근 레이어는 삭제도 할 수 없게 했습니다</li>
+<li>펜의 필기감을 재검토했습니다<span class="pn-release-sub">삐침·튕김이 펜을 뗀 곳까지 닿고, 멈춘 뒤에 떼면 네모나게 끝납니다. 무늬 브러시(별·하트 등)는 설정대로의 간격으로, 누른 곳에 첫 번째를 놓습니다. 부드러운 붓·에어브러시·연필·투명 수채가 보통의 힘에서 옅었던 것을 고쳤습니다(위의 &quot;그리는 느낌(농도)이 바뀌었습니다&quot;). 펜 끝 임시 선의 진한 동그라미, 가는 선의 점점이 끊김, 속도로 굵기의 계단, 윤곽 근처에서 칠할 수 있는 범위가 나왔다 들어갔다 하는 것을 고쳤습니다</span></li>
+<li>UV 영역에서 그리기·픽셀 유동화·스탬프와, 셰이프 키가 많은 모델에서 값을 움직이는 것을 가볍게 했습니다<span class="pn-release-sub">셰이프 키는 Pro입니다</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v133-fix"><h3 class="pn-release-part-title" id="v133-fix">버그 수정</h3>
+<section class="pn-release-group" aria-labelledby="v133-fixes"><h4 id="v133-fixes">선택·조작·그리기·설치</h4>
+<ul>
+<li>아일랜드를 통째로 선택한 뒤에 선택 범위를 축소할 수 없었습니다</li>
+<li>도구 아이콘이나 레이어·보조 도구 행을 펜으로 두 번 탭해야 선택되는 경우가 있었습니다</li>
+<li>흐리기·손가락·색 혼합이 배경 위의 가는 곳에서 작동하지 않았습니다</li>
+<li>크기 0으로 숨긴 것(이모트의 눈물 등)이 있으면 같은 UV의 보이는 곳에 구멍이 생겼습니다</li>
+<li>ZIP을 풀지 않고 setup.exe를 열었을 때 그렇다고 알리도록 했습니다(이전에는 &quot;os error 2&quot;로 멈췄습니다)</li>
+</ul></section>
+</section>
+</article>
+<article class="pn-release" id="v1-3-2" aria-labelledby="v1-3-2-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-2-title">v1.3.2</h2><span class="pn-release-status released">최신</span><p><time datetime="2026-11-11">2026-11-11</time></p></div><p class="pn-release-title">모델 추가, 오른쪽 클릭에 도구 할당, 레이어 통째로 복사</p></header>
 <p class="pn-release-summary">FBX를 나중에 추가해 함께 칠하는 &quot;모델 추가&quot;를 중심으로 한 업데이트입니다. 오른쪽 클릭에 도구 할당, 레이어 통째로 복사 등 작은 요청도 들어 있습니다. 특별히 적지 않은 것은 모든 버전(Lite·Standard·Pro)에서 사용할 수 있습니다.</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v132-update"><h4 id="v132-update">업데이트 방법</h4>
 <ul>

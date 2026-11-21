@@ -70,7 +70,7 @@
    "url": "https://hyper-tuyotuyo.com/petanuri/en/manual/edit",
    "inLanguage": "en",
    "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-11-22",
    "about": {
     "@id": "https://hyper-tuyotuyo.com/petanuri#app",
     "@type": "SoftwareApplication",
@@ -171,6 +171,7 @@
       <ul class="mn-list">
         <li>In the 3D view, only visible faces are selected. Turn on "Also select back and hidden faces" in tool properties to select everything that overlaps the shape on screen, including the back. This is handy when you select <strong>all the way around the body</strong> to paint clothing stripes.</li>
         <li>For Auto select, set "Reference" (All layers / Selected layer), "Tolerance" and "Anti-aliasing (smooth edges by 1px)" in tool properties.</li>
+        <li>Auto select and Select by island select outside the island in the same shape as Fill when the "Paint area" at the bottom left of the UV pane is "Padding" or "All". In the 3D view, only when "Paint into padding outside islands in 3D too" is on in tool properties.</li>
         <li>For Select by face, set "Pick radius" and "Select by quads (treat 2 triangles as 1 face)".</li>
         <li>If symmetry is on for painting, Rectangle, Ellipse, Lasso, Polyline, Auto select and Select by island also select the opposite side (when adding and subtracting too). Hidden opposite sides are not selected. On the 2D canvas, the selection is mirrored at the center of the canvas (<a href="/petanuri/en/manual/draw#mirror">Paint symmetrically</a>).</li>
       </ul>
@@ -459,6 +460,7 @@
       <h3 id="ruler-detail">Move, cut and remove rulers</h3>
       <ul class="mn-list">
         <li>Drag the circles on a ruler (ends, center, points) to move it. Set the snap distance in tool properties.</li>
+        <li>For the Straight ruler and Parallel line ruler, holding <kbd>Shift</kbd> while you create the ruler or move an end circle snaps the angle to 15° steps (choose 5°, 15°, 30°, 45° or 90° with "Shift step" in tool properties). Enter a number in "Angle" in tool properties, or press the 0°, 45°, 90° or -45° button, and the ruler rotates to that angle (pointing right on the screen is 0°, counterclockwise is positive. If there is no ruler, one is created in the middle of the pane. <kbd>Ctrl</kbd>+<kbd>Z</kbd> undoes it).</li>
         <li>A ruler in the 3D view stays on screen when you move the view. You can also place a separate ruler in the UV view.</li>
         <li>While a ruler exists, a strip appears at the bottom center of that pane (ruler type, "Snap" on/off, and "Delete"). "Delete" removes only the ruler in that pane.</li>
         <li>Toggle snapping with Display → Lines &amp; rulers → "Snap to ruler" (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd>). Remove the ruler with "Remove ruler" in the same place.</li>

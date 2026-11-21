@@ -70,7 +70,7 @@
    "url": "https://hyper-tuyotuyo.com/petanuri/en/manual/draw",
    "inLanguage": "en",
    "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-11-22",
    "about": {
     "@id": "https://hyper-tuyotuyo.com/petanuri#app",
     "@type": "SoftwareApplication",
@@ -214,6 +214,7 @@
       <p>The values in Tool properties are remembered for each sub tool. To keep the same pen at different thicknesses, duplicate it and give the copy another name.</p>
       <ul class="mn-list">
         <li>The icons under the sub tool list let you, from the left, "Duplicate", "Name", "Delete", "Reset", "Export", "Export all" and "Import". Right-clicking gives the same options.</li>
+        <li>"Reset this sub tool to its default" in the sub tool right-click menu returns only the selected sub tool to its original settings (after you confirm; Undo doesn't bring it back). "Register current settings as default" makes the current settings what it returns to, and "Remove registered default" returns that to the original settings. The name and order don't change.</li>
         <li>You can also rename by double-clicking. Drag to reorder (this works with the pen as is).</li>
         <li>"Small", "Medium" and "Large" above the list change the tile size. Making the tiles smaller gives more room to the Tool properties below.</li>
         <li>Right-click a toolbar button or a sub tool tile → "Assign key" to give it any key you like. To give the same key to several sub tools, choose "Share (cycle on each press)", and each press moves to the next sub tool.</li>
@@ -270,11 +271,14 @@
         <tr><td>Anti-aliasing</td><td>Smooths the edges</td></tr>
         <tr><td>Build-up (darker with each pass), Flow</td><td>The more you go over the same spot, the darker it gets (suited to airbrushes). Flow is how dark each pass is</td></tr>
         <tr><td>Pixel (crisp, snapped to the texel grid)</td><td>Paints snapped to the pixel grid (<a href="#dotpen">Pixel pen</a>)</td></tr>
-        <tr><td>Angle, Random rotation, Rotate along stroke</td><td>The direction of an image tip</td></tr>
-        <tr><td>Scatter</td><td>Scatters the tips around the line</td></tr>
+        <tr><td>Angle, Random rotation, Rotate along stroke, Tip shape (roundness, angle), Tip flip</td><td>The direction of the tip and how flat a round tip is (<a href="#props-tip">Choose the tip</a>)</td></tr>
+        <tr><td>Scatter, Scattering (direction, count, particles)</td><td>Scatters the tips around the line. Scattering sets how many particles are placed at a time, their size and the scatter direction (<a href="#scatter">Scattering and color jitter</a>)</td></tr>
         <tr><td>Rendering mode</td><td>The same modes as the layer blend modes, such as Multiply, Screen, Overlay and Add (glow), plus "Behind (unpainted areas only)", "Lighten (dodge)" and "Darken (burn)"</td></tr>
         <tr><td>Paper texture</td><td>Adds paper grain to the darkness of the paint (<a href="#paper">Paper texture</a>)</td></tr>
         <tr><td>Stabilization type, Motion, Pressure curve</td><td>How the line follows the pen, taper, and how pen pressure responds (<a href="#props-stroke">Stabilization, taper and pen pressure</a>)</td></tr>
+        <tr><td>Underpaint mix</td><td>Picks up the color under the brush and paints while mixing it with the foreground color (<a href="#underpaint">Underpaint mix</a>)</td></tr>
+        <tr><td>Border / watercolor edge <span class="tier std">Standard</span></td><td>Adds an edge outside the line, or makes the edge darker and the center lighter (<a href="#edge">Border and watercolor edge</a>)</td></tr>
+        <tr><td>Color jitter (per stroke)</td><td>Changes the color slightly with each stroke (<a href="#scatter">Scattering and color jitter</a>)</td></tr>
       </tbody></table></div>
       <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-texture.webp" width="249" height="1053" alt="Tool properties: settings such as back/hidden-face painting, tip and paper texture" loading="lazy"><figcaption>Tool properties</figcaption></figure>
       <h3 id="props-size">Set the thickness (brush size, size basis)</h3>
@@ -292,13 +296,16 @@
         <tr><td>Variable on screen</td><td>The thickness stays the same on the screen. When you zoom in it paints thinner on the texture, and when you zoom out it paints thicker</td></tr>
       </tbody></table></div>
       <h3 id="props-3d">Keep lines from stretching on slanted faces (3D brush projection)</h3>
-      <p>Choose it with "3D brush projection" for Pen, Brush, Brush collection, Eraser and Blur. "Follow the surface" (the default) makes lines less likely to stretch on slanted faces and edges, and image tips also line up with the direction of the face. "Match the screen" projects from the camera, so lines stretch on slanted faces.</p>
+      <p>Choose it with "3D brush projection" for Pen, Brush, Brush collection, Eraser, Blur, Smudge and Blend. "Follow the surface" (the default) makes lines less likely to stretch on slanted faces and edges, and image tips also line up with the direction of the face. "Match the screen" projects from the camera, so lines stretch on slanted faces.</p>
+      <p>With Smudge and Blend set to "Follow the surface", the affected area doesn't stretch on slanted faces either. The colors they drag and mix are still taken from the picture you see on the screen.</p>
       <p>When you draw in the UV view, both work the same way.</p>
       <h3 id="props-tip">Choose the tip</h3>
       <ul class="mn-list">
         <li>Click "Tip" to choose. There are round, square, flat brush, pencil, chalk, spray, watercolor, ink brush, sparkle, star and heart tips, plus 31 bundled brush tips.</li>
         <li>With "Load" in the tip list, you can also make a tip from an image (a PNG or JPEG with a black shape on a white background), from brushes of other paint apps (.abr, .gbr, .gih, .sut), or from a .zip that bundles them.</li>
         <li>For image tips, "Angle", "Random rotation" and "Rotate along stroke" appear.</li>
+        <li>The round tip of Pen, Brush, Brush collection and Eraser can be made elliptical with "Tip shape (roundness, angle)". The lower "Roundness (%)" is, the flatter it gets, and "Angle", "Rotate along stroke" and "Random rotation" set its direction (good for calligraphy pens and flat-brush highlights). "Roundness jitter" changes the flatness for each stamp.</li>
+        <li>Image tips can be flipped horizontally or vertically with "Tip flip", or flipped randomly for each stamp (to alternate the direction of leaves, feathers and frills).</li>
       </ul>
       <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-tips.webp" width="460" height="560" alt="The tip list" loading="lazy"><figcaption>The tip list</figcaption></figure>
       <h3 id="paper">Add a paper texture</h3>
@@ -306,7 +313,8 @@
       <ul class="mn-list">
         <li>You can choose from the 6 built-in textures and the 15 patterns (the same designs as <a href="/petanuri/en/manual/deco#pattern">Pattern</a>). With "Import texture" you can also use any image (lighter areas take more paint).</li>
         <li>Adjust it with "Texture scale", "Texture angle", "Texture strength" and "Invert texture brightness". Where a UV island is upside down or sideways, use "Texture angle" to match the direction of the pattern.</li>
-        <li>"Apply mode" is either "Multiply (brighter areas take more paint)" or "Subtract (dark areas drop out first)".</li>
+        <li>Choose the "Apply mode" from "Multiply (brighter areas take more paint)", "Subtract (dark areas drop out first)", "Height (light pressure reaches only bright areas)", "Color burn", "Color dodge", "Hard mix (sharp)" and "Darken".</li>
+        <li>"Texture brightness", "Texture contrast" and "Texture floor (%)" change how the grain shows without remaking the texture image. "Pressure to texture" makes the grain stronger (or fills it in) the harder you press. Turn on "Offset texture per stroke" so that overlapping strokes don't show the grain lined up.</li>
       </ul>
       <h3 id="props-stroke">Stabilization, taper and pen pressure</h3>
       <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">Stabilization type</th><th scope="col">How it works</th></tr></thead><tbody>
@@ -317,10 +325,38 @@
       <ul class="mn-list">
         <li><strong>Start/end taper</strong>: The length over which the start and end of a stroke are thinned. The end taper redraws the end of the line thinner when you lift the pen, so there is no lag while you draw.</li>
         <li><strong>Motion</strong>: "Speed to size", "Size jitter", "Opacity jitter", "Tilt to size", "Tilt to opacity", "Rotate tip by pen tilt direction" and "Rotate tip by pen twist". Tilt and twist work only with pens that send them.</li>
+        <li><strong>Taper opacity too, Fade</strong>: Turn on "Taper opacity too" in "Motion" and the ends of the line fade out (even with a mouse you can draw shadows that fade in or blush that fades out). "Min size (%)" and "Min opacity (%)" set the thinnest and lightest point, and "Curve shape" chooses "Smooth" or "Linear". "Fade" makes the line thinner and lighter until it disappears over a set length from the start (you can draw lines that fade out at the same length, such as eyelashes, hair tips and grass).</li>
+        <li><strong>Speed to opacity, Spacing jitter</strong>: "Speed to opacity" makes the line lighter (or darker) the faster you draw. "Spacing jitter" varies the stamp spacing so dotted lines and pattern rows don't look mechanical.</li>
         <li><strong>Pressure curve (size/opacity)</strong>: Move the points to decide how pen pressure responds (horizontal is pressure, vertical is size or opacity). Double-click to return to a straight line.</li>
-        <li><strong>Stroke feel</strong>: In File → Preferences → Pen &amp; input → "Stroke feel", "How tapering is made" lets you choose "Taper by pressure only (default)" or "Taper by length". Taper by pressure only makes a blob at the start or a thread-like tail at the end less likely (for pens only. A mouse always tapers by length).</li>
+        <li><strong>Stroke feel</strong>: In File → Preferences → Pen &amp; input → "Stroke feel", "How tapering is made" lets you choose "Taper by pressure only (default)" or "Taper by length". Taper by pressure only makes a blob at the start or a thread-like tail at the end less likely (for pens only. A mouse always tapers by length). You can also set it per sub tool with "Taper" and "Taper-out method" in "Motion" in tool properties ("Follow settings" at first). With Taper by pressure only, the pressure curve applies only to size, and the density follows how hard you press (you can go back to the previous density in <a href="/petanuri/en/manual/screen#settings-paint">"Opacity" under Painting</a>).</li>
       </ul>
       <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-feel-v120.webp" width="900" height="520" alt="The Stroke feel section of Pen &amp; input in Preferences" loading="lazy"><figcaption>Stroke feel</figcaption></figure>
+      <h3 id="underpaint">Mix with the color under the brush (Underpaint mix)</h3>
+      <p>Turn on "Underpaint mix" in the Pen, Brush and Brush collection tool properties to pick up the color under the brush and paint while mixing it with the foreground color. It works in the 3D pane, the UV pane and on the 2D canvas. "Mixing brush", "Blend-in brush" and "Transparent watercolor" in the Brush group come with it set up.</p>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">Type</th><th scope="col">How it paints</th></tr></thead><tbody>
+        <tr><td>Blend</td><td>Carries the color where you trace and stretches it</td></tr>
+        <tr><td>Bleed</td><td>Blurs the underlying paint while letting the foreground color bleed in on the spot</td></tr>
+        <tr><td>Glaze</td><td>Lays one color mixed from the color under the brush and the foreground color</td></tr>
+      </tbody></table></div>
+      <ul class="mn-list">
+        <li>"Paint amount" sets the share of the foreground color, and "Paint density" sets how easily it sticks to transparent areas (at 0 it only changes the color of areas already painted).</li>
+        <li>Opacity, Build-up, paper texture, taper, border, selections and transparency protection work as with a normal brush. It can also be used together with "Also paint back and hidden faces".</li>
+        <li>It has no effect with Dot, the Lighten/Darken draw modes, the Eraser, the transparent color or shape lines, which draw as before.</li>
+      </ul>
+      <h3 id="edge">Border and watercolor edge <span class="tier std">Standard</span></h3>
+      <p>"Border / watercolor edge" in the Pen and Brush tool properties adds it to each stroke (it becomes part of the picture when you finish the stroke). It works both on the 2D canvas and in 3D.</p>
+      <ul class="mn-list">
+        <li><strong>Border (background color edge)</strong>: Adds an edge outside the line. The thickness is 1 to 64 texture px, or a "% of brush size". The edge of a later stroke overlaps the earlier stroke.</li>
+        <li><strong>Watercolor edge (darker edge, lighter center)</strong>: Makes the edge of the line darker and the center lighter, like pooled watercolor paint. Set it with "Border width" and "Border strength".</li>
+        <li>The edge color is the "Background color" in the Color panel, or a "Set color" just for this brush. There is also "Swap foreground and edge colors".</li>
+        <li>Even in 3D the edge is made on the texture, so it can be cut at UV island seams (the same as layer strokes).</li>
+      </ul>
+      <h3 id="scatter">Scattering and color jitter</h3>
+      <ul class="mn-list">
+        <li><strong>Scattering (direction, count, particles)</strong>: For Pen, Brush, Brush collection and Eraser, set the "Count" and "Count jitter" of particles placed at one spot, "Particle size (%)", the scatter direction ("All directions" / "Perpendicular to stroke only") and "Center bias". You can draw sparkles, splashes and grass with a single stroke.</li>
+        <li><strong>Color jitter (per stroke)</strong>: For Pen, Brush and Brush collection, the hue, saturation and brightness, or the color between the foreground and background colors, change slightly with each stroke (one color within a stroke; the colors in the Color panel don't change). You can draw strands of grass, leaves and hair without picking each color again. It has no effect with the Eraser or the transparent color.</li>
+        <li>All new brush settings start at values that draw the same line as before. Sub tools made in earlier versions also draw the same line as they did.</li>
+      </ul>
       <h3 id="props-trouble">If it doesn't work</h3>
       <ul class="mn-list mn-trouble">
         <li><b>Lines get thinner when you zoom in and thicker when you zoom out</b>: Set "Size basis" to "Fixed on texture".</li>
@@ -328,6 +364,7 @@
         <li><b>Lines appear after a delay behind the pen tip</b>: Lower "Stabilization", or set "Stabilization type" to "1€ (strength varies with speed)". Also try "Show pen strokes early (reduce lag)" under "Reduce lag" in File → Preferences → Pen &amp; input.</li>
         <li><b>A blob forms at the start of a stroke, or a tail appears at the end</b>: Set the stroke feel to "Taper by pressure only (default)".</li>
         <li><b>Thin lines remain at UV seams</b>: Turn on "Paint into padding outside islands in 3D too".</li>
+        <li><b>Painting feels darker or lighter than in earlier versions</b>: Turn off the three items in File → Preferences → Painting → "Opacity" to paint with the previous density (<a href="/petanuri/en/manual/screen#settings-paint">Painting settings</a>).</li>
       </ul>
     </section>
 
@@ -366,8 +403,9 @@
       <ul class="mn-list">
         <li>The eyedropper (<kbd>I</kbd>) picks the color where you click. The sub tools are "Sample displayed color" (the color you see) and "Sample from layer" (the color of the selected layer).</li>
         <li>While you hold <kbd>Alt</kbd>, any tool acts as the eyedropper. If the camera controls are set to Alt + mouse buttons, use <kbd>I</kbd> in the 3D view.</li>
-        <li>While you are editing a mask (painting on the mask), the eyedropper and the magnifier pick the mask's black-and-white value even in color display (with <kbd>Alt</kbd>, <kbd>I</kbd>, in the UV pane and from the popup palette). While an adjustment layer or a solid color layer is selected, they pick the displayed color (the mask value while the mask is shown in black and white).</li>
+        <li>While you are editing a mask (painting on the mask), the eyedropper and the magnifier pick the mask's black-and-white value even in color display (with <kbd>Alt</kbd>, <kbd>I</kbd>, in the UV pane and from the popup palette). On an adjustment layer or a solid color layer, they pick the mask's black-and-white value when the eyedropper is set to "Sample from layer", and the displayed color with "Sample displayed color" (the mask value while the mask is shown in black and white). The eyedropper with <kbd>Alt</kbd> and from right-click also follows the eyedropper sub tool's setting.</li>
         <li>You can also pick a color with right-click in the 3D view → "Pick color here".</li>
+        <li>Turn on "Picking a transparent spot sets the transparent color" in tool properties, and picking a fully transparent spot or outside the model or UVs sets the transparent color (the erasing color). You can then pick the transparent color and paint to erase. Picking a spot with color turns the transparent color off. Semi-transparent spots pick a color as before (off at first; it also works with the eyedropper with <kbd>Alt</kbd> and from right-click).</li>
         <li>Raising "Sample area" takes the average of the surrounding colors.</li>
         <li>While the eyedropper is in use, a round magnifier appears at the cursor. The frame in the middle is where the color is taken from, and the outer ring is the color you get. You can turn it off with "Show magnifier" in Tool properties.</li>
         <li>With the Alt + mouse buttons and Unity style camera controls, pressing <kbd>Alt</kbd> over 3D does not show the magnifier (it appears for the <kbd>I</kbd> key eyedropper, and in the UV pane it also appears with <kbd>Alt</kbd>).</li>
@@ -491,7 +529,8 @@
         <li>"Blend more with each pass" (on by default): The more times you trace the same spot, the more it melts together. It keeps working even if you keep rubbing without lifting the pen (once the amount moved in one stroke passes a limit, it works at half strength). When it is off, going over the same spot within one stroke does not make it stronger.</li>
         <li>When "3D brush projection" for Blur is "Follow the surface", the area that gets blurred has the same shape as the pen.</li>
         <li>You can also choose a tip in Tool properties for Blur, Smudge and Blend.</li>
-        <li>Blur and Smudge can also be used in the UV view. Blend is available only in the 3D view.</li>
+        <li>Blur, Smudge and Blend can also be used in the UV pane and on the 2D canvas. Blend mixes the same way as in 3D. In the UV pane it doesn't cross UV seams, and it may pick up color from a neighboring island.</li>
+        <li>To mix with the color underneath while painting with the Pen or Brush, use "Underpaint mix" (<a href="#underpaint">Underpaint mix</a>).</li>
       </ul>
       <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-colormix.webp" width="400" height="250" alt="Two colors blended together with Blend" loading="lazy"><figcaption>Two colors blended together with Blend</figcaption></figure>
     </section>
