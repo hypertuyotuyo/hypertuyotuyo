@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ノーマルマップ（凹凸）を塗る | ぺたぬり3D マニュアル | はいぱーつよつよ</title>
+  <meta name="description" content="ノーマルマップ（凹凸）の塗り方。白で盛る・黒で彫る・灰色が平らの高さで塗る、凹凸の強さ、しわ・縫い目・髪の筋、ステッチと柄の質感、ほかのソフトのノーマルマップ、書き出し。VRChat などで使われる 3D アバターや衣装や小物に直接テクスチャを描くペイントツール「ぺたぬり3D」の使い方です。">
+  <link rel="canonical" href="https://hyper-tuyotuyo.com/petanuri/manual/normal">
+  <link rel="icon" href="/petanuri/assets/img/brand/icon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/petanuri/assets/img/brand/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/petanuri/assets/css/petanuri.css">
+  <!-- languages:start -->
+  <link rel="alternate" hreflang="ja" href="https://hyper-tuyotuyo.com/petanuri/manual/normal">
+  <link rel="alternate" hreflang="en" href="https://hyper-tuyotuyo.com/petanuri/en/manual/normal">
+  <link rel="alternate" hreflang="ko" href="https://hyper-tuyotuyo.com/petanuri/ko/manual/normal">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hyper-tuyotuyo.com/petanuri/zh/manual/normal">
+  <link rel="alternate" hreflang="x-default" href="https://hyper-tuyotuyo.com/petanuri/manual/normal">
+  <!-- languages:end -->
+  <!-- seo:start（tools/hypertuyotuyo-site/seo.py が書く。手で直さない） -->
+  <meta property="og:site_name" content="はいぱーつよつよ">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:site" content="@Yak_HyperTYTY">
+  <meta property="og:title" content="ノーマルマップ（凹凸）を塗る | ぺたぬり3D マニュアル | はいぱーつよつよ">
+  <meta property="og:description" content="ノーマルマップ（凹凸）の塗り方。白で盛る・黒で彫る・灰色が平らの高さで塗る、凹凸の強さ、しわ・縫い目・髪の筋、ステッチと柄の質感、ほかのソフトのノーマルマップ、書き出し。VRChat などで使われる 3D アバターや衣装や小物に直接テクスチャを描くペイントツール「ぺたぬり3D」の使い方です。">
+  <meta property="og:url" content="https://hyper-tuyotuyo.com/petanuri/manual/normal">
+  <meta property="og:image" content="https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "はいぱーつよつよ",
+     "item": "https://hyper-tuyotuyo.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ぺたぬり3D",
+     "item": "https://hyper-tuyotuyo.com/petanuri"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "マニュアル",
+     "item": "https://hyper-tuyotuyo.com/petanuri/manual"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "ノーマルマップ（凹凸）を塗る Pro",
+     "item": "https://hyper-tuyotuyo.com/petanuri/manual/normal"
+    }
+   ]
+  },
+  {
+   "@type": "TechArticle",
+   "headline": "ノーマルマップ（凹凸）を塗る Pro | ぺたぬり3D マニュアル",
+   "description": "ノーマルマップ（凹凸）の塗り方。白で盛る・黒で彫る・灰色が平らの高さで塗る、凹凸の強さ、しわ・縫い目・髪の筋、ステッチと柄の質感、ほかのソフトのノーマルマップ、書き出し。VRChat などで使われる 3D アバターや衣装や小物に直接テクスチャを描くペイントツール「ぺたぬり3D」の使い方です。",
+   "url": "https://hyper-tuyotuyo.com/petanuri/manual/normal",
+   "inLanguage": "ja",
+   "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
+   "dateModified": "2026-11-28",
+   "about": {
+    "@id": "https://hyper-tuyotuyo.com/petanuri#app",
+    "@type": "SoftwareApplication",
+    "name": "ぺたぬり3D"
+   },
+   "isPartOf": {
+    "@type": "WebPage",
+    "url": "https://hyper-tuyotuyo.com/petanuri/manual",
+    "name": "ぺたぬり3D マニュアル"
+   },
+   "author": {
+    "@id": "https://hyper-tuyotuyo.com/#org"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://hyper-tuyotuyo.com/#org",
+    "name": "はいぱーつよつよ",
+    "alternateName": "Hyper TuyoTuyo",
+    "url": "https://hyper-tuyotuyo.com/",
+    "logo": "https://hyper-tuyotuyo.com/data/hypertuyotuyo.png",
+    "description": "VRChat 向けのアバター・衣装・アバターギミックと、3D ペイントツール「ぺたぬり3D」を作る創作サークル",
+    "sameAs": [
+     "https://hyper-tuyotuyo.booth.pm/",
+     "https://x.com/Yak_HyperTYTY",
+     "https://vrchat.com/home/user/usr_c74f77c0-51f9-4c02-8f21-991cef07ba9d"
+    ]
+   }
+  }
+ ]
+}
+  </script>
+  <!-- seo:end -->
+</head>
+<body class="pn-body">
+<nav class="pn-nav" aria-label="メニュー">
+  <div class="pn-nav-inner">
+    <a href="/" class="pn-nav-logo" aria-label="はいぱーつよつよ トップへ"><img src="/data/hypertuyotuyo.png" alt="はいぱーつよつよ" width="40" height="28"></a>
+    <a href="/petanuri" class="pn-nav-title"><img src="/petanuri/assets/img/brand/logo.svg" alt="ぺたぬり3D" width="90" height="36"></a>
+    <select class="pn-language" aria-label="言語を選ぶ"><option value="ja" data-url="/petanuri/manual/normal" selected>日本語</option><option value="en" data-url="/petanuri/en/manual/normal">English</option><option value="ko" data-url="/petanuri/ko/manual/normal">한국어</option><option value="zh" data-url="/petanuri/zh/manual/normal">简体中文</option></select>
+    <button class="pn-burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="pn-links"><span></span><span></span><span></span></button>
+    <ul class="pn-nav-links" id="pn-links">
+      <li><a href="/petanuri">紹介ページ</a></li>
+      <li><a href="/petanuri#gallery">表示例</a></li>
+      <li><a href="/petanuri#features">機能一覧</a></li>
+      <li><a href="/petanuri#price">価格</a></li>
+      <li><a href="/petanuri/manual">マニュアル</a></li>
+      <li><a href="/petanuri/changelog">更新履歴</a></li>
+      <li><a href="/petanuri/requests">要望</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="mn-wrap">
+  <aside class="mn-side has-search" aria-label="マニュアルの目次">
+    <form class="mn-search" role="search" action="/petanuri/manual/search" data-index="/petanuri/assets/data/manual-search.ja.json">
+      <label class="mn-search-label" for="mn-q">マニュアルを検索</label>
+      <div class="mn-search-box"><input id="mn-q" type="search" name="q" placeholder="例：左右対称・筆圧・書き出し" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mn-results"><kbd class="mn-search-key" aria-hidden="true">/</kbd></div>
+      <div class="mn-results" id="mn-results" role="listbox" aria-label="検索の結果" hidden></div>
+    </form>
+    <p class="mn-side-title"><a href="/petanuri/manual">マニュアル</a></p>
+    <button class="mn-toggle" type="button" aria-expanded="false">マニュアルの目次</button>
+    <nav><p class="mn-group">はじめに</p><ul class="mn-plain"><li><a href="/petanuri/manual/first">はじめての方へ</a></li><li><a href="/petanuri/manual/howto">やりたいことから探す</a></li><li><a href="/petanuri/manual/trouble">困ったとき</a></li></ul><p class="mn-group">基本</p><ol><li><a href="/petanuri/manual/start">はじめかた</a></li><li><a href="/petanuri/manual/screen">画面・パネル・環境設定</a></li><li><a href="/petanuri/manual/draw">描く</a></li></ol><p class="mn-group">道具と範囲</p><ol><li><a href="/petanuri/manual/deco">スタンプ・模様・ステッチ</a></li><li><a href="/petanuri/manual/edit">選択範囲・変形・文字</a></li><li><a href="/petanuri/manual/layers">レイヤー</a></li><li><a href="/petanuri/manual/uv">UV と表示範囲</a></li><li><a href="/petanuri/manual/sets">テクスチャセット</a></li></ol><p class="mn-group">仕上げ</p><ol><li><a href="/petanuri/manual/material">lilToon のマテリアル <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/normal" aria-current="page">ノーマルマップ（凹凸） <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/ao">AO を焼く <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/bake">お手軽ベイク <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/pose">ポーズ・ブレンドシェイプ <span class="tier pro">Pro</span></a></li></ol><p class="mn-group">渡す</p><ol><li><a href="/petanuri/manual/export">書き出し</a></li><li><a href="/petanuri/manual/unity">Unity・AI 連携</a></li></ol><p class="mn-group">調べる</p><ol><li><a href="/petanuri/manual/keys">ショートカット</a></li></ol><ul class="mn-plain"><li><a href="/petanuri/manual/glossary">用語集</a></li></ul><a class="mn-back" href="/petanuri/manual">← マニュアルのトップ</a></nav>
+  </aside>
+  <main class="mn-main">
+    <p class="mn-crumb"><a href="/petanuri">ぺたぬり3D</a> ／ <a href="/petanuri/manual">マニュアル</a> ／ ノーマルマップ（凹凸）を塗る</p>
+  <h1 class="mn-h1">ノーマルマップ（凹凸）を塗る <span class="tier pro">Pro</span></h1>
+  <p class="mn-intro">ノーマルマップは、光の当たり方を変えて、凹凸があるように見せる画像です。モデルの形は変わらないので、横から見た輪郭はそのままです。ぺたぬり3D では、白・灰・黒の「高さ」をいつものペンで塗るだけで作れます。</p>
+  <p class="mn-proof">Pro の機能です（<a href="/petanuri/manual/start#editions">版のちがい</a>）。全体の流れは <a href="/petanuri/manual/material#channels">影色・マスク・凹凸を塗る（塗る先）</a> も見てください。</p>
+
+  <div class="mn-quick"><b>まずはこれだけ</b><ol>
+    <li>パネル「マテリアル」の「ノーマルマップ」の節で、「塗る：」の「ノーマルマップ」を押します。表示が「仕上がり」に変わります（<a href="#first">くわしく</a>）。</li>
+    <li>上の真ん中の「黒」を押します。</li>
+    <li>モデルに線を引きます。黒は溝、白は盛り上がりになります（<a href="#idea">しくみ</a>）。</li>
+    <li>塗り終わったら、上の真ん中の「◀ 元のレイヤーに戻る」を押します。</li>
+  </ol></div>
+
+  <div class="mn-toc">
+    <div><b>基本</b><ul>
+      <li><a href="#first">最初の凹凸を出す</a></li>
+      <li><a href="#idea">高さで塗るしくみ</a></li>
+      <li><a href="#look">凹凸の強さを変える</a></li>
+      <li><a href="#paint">しわ・縫い目・髪の筋を塗る</a></li>
+      <li><a href="#trouble">うまくいかないとき</a></li>
+    </ul></div>
+    <div><b>もっと使う</b><ul>
+      <li><a href="#stitch">ステッチで凹凸を描く</a></li>
+      <li><a href="#pattern">柄で質感を付ける</a></li>
+      <li><a href="#folder">フォルダの中のレイヤー</a></li>
+      <li><a href="#uv">UV の区画で見る</a></li>
+      <li><a href="#image">ほかのソフトのノーマルマップを使う</a></li>
+      <li><a href="#export">書き出す</a></li>
+    </ul></div>
+  </div>
+
+  <section class="mn-sec" id="first" data-keywords="始め方 有効 オン 塗る先 フォルダ どこ 入口 ボタン 最初 はじめて 使い方 わからない">
+    <h2>最初の凹凸を出す</h2>
+    <p>まずは黒い線を 1 本引いて、溝に見えるところまで試します。</p>
+    <ol class="mn-steps">
+      <li>パネル「テクスチャセット」で、凹凸を付けたい所のテクスチャセット（例：body）を選びます。</li>
+      <li>パネル「マテリアル」を下へ送り、「ノーマルマップ」の節を開きます。</li>
+      <li>「塗る：」の「ノーマルマップ」を押します。レイヤーの一番上に「ノーマルマップ」のフォルダができます。表示の形式は「仕上がり」に変わり、「ノーマルマップを使う」にもチェックが入ります。</li>
+      <li>3D ビューの上の真ん中に出た列で、「黒」を押します。</li>
+      <li>いつものペンで、モデルに線を引きます。線の所が溝に見えます。</li>
+      <li>塗り終わったら、同じ列の「◀ 元のレイヤーに戻る」を押します。移る前のレイヤー・表示・ツールに戻ります。</li>
+    </ol>
+    <div class="mn-figs">
+      <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-mat-normal.webp" alt="パネル「マテリアル」のノーマルマップの節。ノーマルマップを使う、ノーマルマップ強度、塗る：ノーマルマップ、ノーマルマップの画像を足す、柄で質感を付ける" width="250" height="401"><figcaption>手順 2・3：パネル「マテリアル」の「ノーマルマップ」の節。「塗る：」の右の「ノーマルマップ」を押します。</figcaption></figure>
+      <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-layer-folder.webp" alt="レイヤーのパネル。ノーマルマップのフォルダと、中の高さのレイヤー" width="258" height="369"><figcaption>手順 3 のあと：レイヤーの一番上に「ノーマルマップ」のフォルダができ、中の「高さ」のレイヤーが選ばれます。</figcaption></figure>
+    </div>
+    <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-normal-normal-bar.webp" alt="3D ビューの上の真ん中。塗る先：ノーマルマップ（高さ）、白・灰・黒、元のレイヤーに戻る" width="397" height="39"><figcaption>手順 4・6：3D ビューの上の真ん中に出る列。</figcaption></figure>
+    <div class="mn-figs">
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-bump-before.webp" alt="塗る前。上着は平らに見える" width="492" height="422"><figcaption><b>塗る前</b></figcaption></figure>
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-bump-1.webp" alt="黒で線を引いた後。上着のおなかの周りに、ポケットのような溝が見える" width="492" height="422"><figcaption><b>黒で線を引いた後</b>：上着のおなかの周りに、縫い目のような溝が見えます。</figcaption></figure>
+    </div>
+    <div class="mn-tip">「塗る：」で選ぶ「塗る先」は、ペンで塗った結果が入る所です。ふだんは色のレイヤーに塗っていて、ここでノーマルマップに切り替えています。</div>
+    <div class="mn-tip">凹凸はテクスチャセットごとです。別のパーツにも付けるときは、そのテクスチャセットを選んでから、もう一度「塗る：」の「ノーマルマップ」を押します。</div>
+  </section>
+
+  <section class="mn-sec" id="idea" data-keywords="法線 ノーマル バンプ ハイトマップ 高さマップ 青紫 紫 グレースケール 白黒 仕組み 灰色">
+    <h2>高さで塗るしくみ</h2>
+    <p>ノーマルマップのフォルダには、明るさで「高さ」を塗ります。描画色に色を選んでいても、明るさだけが使われます。</p>
+    <div class="mn-table-wrap"><table class="mn-table">
+      <tr><th>塗る明るさ</th><th>見え方</th></tr>
+      <tr><td><span class="mn-swatch" style="background:#fff"></span>白（「灰」より明るい）</td><td>盛り上がる</td></tr>
+      <tr><td><span class="mn-swatch" style="background:#808080"></span>灰</td><td>平ら（何も変わらない）</td></tr>
+      <tr><td><span class="mn-swatch" style="background:#000"></span>黒（「灰」より暗い）</td><td>へこむ</td></tr>
+    </table></div>
+    <ul class="mn-list">
+      <li>凹凸に見えるのは、明るさが変わる境目です。同じ明るさで広く塗った中は、平らなままに見えます。</li>
+      <li>くっきり塗ると段差に、ぼかすとなだらかな坂になります。</li>
+      <li>はじめのレイヤーは透明です。塗っていない所は平らです。</li>
+      <li>中間の明るさ（暗めの灰・明るい灰）は、いつもの色の選び方で灰色を選んで塗ります。</li>
+    </ul>
+    <div class="mn-tip">よく見る青紫のノーマルマップの画像は、面の向きを色で表したものです。ぺたぬり3D が高さから作るので、その色を自分で塗る必要はありません。</div>
+  </section>
+
+  <section class="mn-sec" id="look" data-keywords="見えない 反映されない 変わらない プレビュー 確認 強さ 強度 弱い 強すぎ 仕上がり lilToon">
+    <h2>凹凸の強さを変える</h2>
+    <p>凹凸は、表示の形式「仕上がり」で見えます。強さは塗り直さずに変えられます。</p>
+    <ol class="mn-steps">
+      <li>パネル「マテリアル」の「ノーマルマップ」の節で、「ノーマルマップ強度」を動かします。大きいほど深く見えます。</li>
+    </ol>
+    <div class="mn-figs">
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-bump-1.webp" alt="ノーマルマップ強度 1 の見え方" width="492" height="422" loading="lazy"><figcaption><b>ノーマルマップ強度 1</b></figcaption></figure>
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-bump-3.webp" alt="ノーマルマップ強度 3 の見え方。溝がはっきりする" width="492" height="422" loading="lazy"><figcaption><b>ノーマルマップ強度 3</b>：同じ線のまま、溝がはっきりします。</figcaption></figure>
+    </div>
+    <h3 id="look-view">「仕上がり」に戻すとき</h3>
+    <p>ほかの表示の形式にしていたら、3D ビューの左上の、表示の形式の 5 つのアイコンのうち、右から 2 つめを押します。</p>
+    <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-normal-view-icons.webp" alt="3D ビューの左上。枠で囲んだ 5 つが表示の形式で、右から 2 つめが選ばれている" width="366" height="49"><figcaption>枠の 5 つが表示の形式です。右から 2 つめが「仕上がり」です。</figcaption></figure>
+    <ul class="mn-list">
+      <li>光の向きは、パネル「マテリアル」の「表示と光」で変えます。「カメラについてくる光」を入れると、視点を回しても当たり方が変わりません。</li>
+    </ul>
+    <div class="mn-tip">「仕上がり」は、Unity で使う lilToon（トゥーン用のシェーダー）と同じ計算で見せる表示です。β 版のため、Unity での見え方と少し違うことがあります。</div>
+  </section>
+
+  <section class="mn-sec" id="paint" data-keywords="しわ 皺 シワ 布 たるみ 縫い目 境目 溝 髪 毛 筋 ディテール 描き込み コツ">
+    <h2>しわ・縫い目・髪の筋を塗る</h2>
+    <p>形ごとの塗り方の目安です。強さはあとから変えられるので、まずは形を作ります。</p>
+    <div class="mn-table-wrap"><table class="mn-table">
+      <tr><th>描きたいもの</th><th>塗り方</th></tr>
+      <tr><td>縫い目・パーツの境目</td><td>黒の細い線を、ぼかさずに引きます</td></tr>
+      <tr><td>服のしわ</td><td>暗めの灰で太めの線を引き、ぼかしでなじませます</td></tr>
+      <tr><td>髪の筋</td><td>毛の流れに沿って、明るい灰の束と、暗い灰の細い隙間を交互に引きます</td></tr>
+      <tr><td>ふくらみ</td><td>白を大きめのブラシで置いて、縁をぼかします</td></tr>
+    </table></div>
+    <div class="mn-tip">盛りすぎた所は、「灰」で塗ると平らに戻ります。消しゴムで消した所も平らに戻ります。</div>
+  </section>
+
+  <section class="mn-sec" id="trouble" data-keywords="できない 見えない 灰色 塗れない 鍵 ない 出ない 逆 これ以上追加できません">
+    <h2>うまくいかないとき</h2>
+    <ul class="mn-list mn-trouble">
+      <li><b>塗っても凹凸が見えない</b>：表示の形式が「仕上がり」か確かめます（<a href="#look-view">戻し方</a>）。「ノーマルマップ強度」が小さすぎないかも見ます。</li>
+      <li><b>白で広く塗ったのに変わらない</b>：同じ明るさで塗った中は平らに見えます。縁をぼかすか、明るさに差を付けます。</li>
+      <li><b>盛ったはずがへこんで見える</b>：「灰」より暗い色で塗っています。「白」を押してから塗ります。</li>
+      <li><b>別のパーツに塗っても凹凸が出ない</b>：凹凸はテクスチャセットごとです。そのテクスチャセットを選んで、「塗る：」の「ノーマルマップ」を押し直します。</li>
+      <li><b>灰色でしか塗れない</b>：まだノーマルマップに塗っています。「◀ 元のレイヤーに戻る」を押すか、フォルダの外のレイヤーを押します。</li>
+      <li><b>「これ以上追加できません」と出る</b>：1 つのマテリアルの仕上がりの表示で、同時に使える画像は 16 までです。使っていない塗る先（影色・マスクなど）を塗る状態にして、上の真ん中の「消去」で消します。</li>
+      <li><b>「ノーマルマップ」の項目が無い・鍵の印が付いている</b>：Pro の機能です。Lite では鍵の印が付き、Standard では項目が出ません。</li>
+    </ul>
+  </section>
+
+  <p class="mn-part">もっと使う</p>
+
+  <section class="mn-sec" id="stitch" data-keywords="ステッチ 縫い目 凹凸ツール バンプ しわ ふくらみ 盛る 彫る 高さ スライダー">
+    <h2>ステッチで凹凸を描く</h2>
+    <p>ツール「ステッチ」なら、なぞるだけで縫い目やしわの凹凸になります。</p>
+    <h3 id="stitch-soft">しわ・ふくらみ</h3>
+    <ol class="mn-steps">
+      <li>ツールバーの「ステッチ」を押します。</li>
+      <li>サブツールの「しわ（やわらかい溝）」か「ふくらみ（やわらかい盛り）」を選びます。</li>
+      <li>モデルをなぞります。ノーマルマップのフォルダ（無ければ作られます）に、高さで描かれます。</li>
+      <li>描き終わったら、上の真ん中の「◀ 元のレイヤーに戻る」を押します。</li>
+    </ol>
+    <h3 id="stitch-seam">縫い目を凹凸にする</h3>
+    <p>縫い目のサブツールは、ふだんは描画色で色の線を描きます。凹凸にしたいときは、次のようにします。</p>
+    <ol class="mn-steps">
+      <li>サブツールで縫い目の種類を選びます。</li>
+      <li>ツールプロパティの「ノーマルマップのフォルダに描く」を入れます。高さのスライダーが出ます。</li>
+      <li>「高さ」を決めます。0 で彫り、50 で平ら、100 で盛ります。</li>
+      <li>モデルをなぞります。</li>
+      <li>描き終わったら、「◀ 元のレイヤーに戻る」を押します。</li>
+    </ol>
+    <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-stitch-normal-on.webp" alt="ステッチのツールプロパティ。ノーマルマップのフォルダに描くにチェックが入り、高さのスライダーが出ている" width="320" height="121" loading="lazy"><figcaption>「ノーマルマップのフォルダに描く」を入れると、「高さ」のスライダーが出ます。</figcaption></figure>
+  </section>
+
+  <section class="mn-sec" id="pattern" data-keywords="柄 質感 布目 ニット デニム キャンバス ヘリンボーン テクスチャ 模様 繰り返し タイル ノーマルマップ2nd">
+    <h2>柄で質感を付ける</h2>
+    <p>ニット・デニム・キャンバスなどの布目を、繰り返す凹凸として敷けます。</p>
+    <ol class="mn-steps">
+      <li>パネル「マテリアル」の「ノーマルマップ」の節で、「柄で質感を付ける」を押します。フォルダに「質感（柄）」のレイヤーが足され、柄の一覧が開きます。</li>
+      <li>柄を選びます。模様の形が盛り上がって、テクスチャセット全体に敷かれます。</li>
+      <li>レイヤープロパティの「繰り返しの柄」で、「横に繰り返す」を大きくします。編み目が細かくなります。</li>
+    </ol>
+    <div class="mn-figs">
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-pattern-list.webp" alt="柄を選ぶの一覧。ストライプ・水玉・ヘリンボーン・デニム・ニット・キャンバスなど" width="363" height="356" loading="lazy"><figcaption>手順 2：「柄を選ぶ」の一覧。</figcaption></figure>
+      <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-tile-props.webp" alt="レイヤープロパティの繰り返しの柄。ニット、横に繰り返す 16、縦に繰り返す 16" width="258" height="267" loading="lazy"><figcaption>手順 3：「繰り返しの柄」。「縦横の比を保つ」が入っていると、縦も同じ数になります。</figcaption></figure>
+    </div>
+    <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-normal-knit-3d.webp" alt="仕上がりの表示。服全体にニットの編み目の凹凸が付いている" width="492" height="422" loading="lazy"><figcaption>「ニット」を 16 回繰り返して敷いた所。</figcaption></figure>
+    <ul class="mn-list">
+      <li>一部にだけ付けるときは、「質感（柄）」のレイヤーにレイヤーマスクを付けて、付けない所を消します（<a href="/petanuri/manual/layers">レイヤー</a>）。</li>
+    </ul>
+    <h3 id="pattern-2nd">ノーマルマップ2nd を使う</h3>
+    <p>繰り返し模様のノーマルマップの画像を、別に持っているときに使います。</p>
+    <ol class="mn-steps">
+      <li>パネル「マテリアル」の「ノーマルマップ」の節の下で、「ノーマルマップ2ndを使う」を入れます。</li>
+      <li>「画像を選ぶ」で画像を選びます。</li>
+      <li>横・縦の繰り返しと強さを決めます。</li>
+      <li>塗る先「ノーマルマップ2ndのマスク」を、効かせたい所に塗ります。</li>
+    </ol>
+  </section>
+
+  <section class="mn-sec" id="folder" data-keywords="レイヤー 分ける フォルダ 削除 消す 合成モード 不透明度">
+    <h2>フォルダの中のレイヤー</h2>
+    <p>ノーマルマップのフォルダの中は、ふつうのレイヤーと同じように扱えます。</p>
+    <ul class="mn-list">
+      <li>しわ・縫い目・柄をレイヤーで分けておくと、あとで 1 つだけ弱めたり消したりできます。</li>
+      <li>フォルダの中のレイヤーを押すと、ノーマルマップに塗る状態になります。フォルダの外のレイヤーを押すと、色の塗りに戻ります。</li>
+      <li>不透明度・合成モード・マスク・クリッピング・下と結合も使えます。</li>
+      <li>フォルダは動かせません。要らなくなったら、中のレイヤーを消して空にしてから、フォルダを選んで削除します。</li>
+    </ul>
+    <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-layer-pattern.webp" alt="ノーマルマップのフォルダの中に、質感（柄）と高さのレイヤーがある" width="258" height="404" loading="lazy"><figcaption>「質感（柄）」と「高さ」を分けた例。</figcaption></figure>
+  </section>
+
+  <section class="mn-sec" id="uv" data-keywords="UV 青紫 紫 灰色 表示 色がおかしい">
+    <h2>UV の区画で見る</h2>
+    <p>UV の区画は、テクスチャを平らに広げて見る画面です。3D ビューの右の「UV」のボタンで開きます。</p>
+    <p>ノーマルマップのフォルダのレイヤーを選んでいる間、UV の区画は青紫で表示されます。塗った高さから作ったノーマルマップの色です。</p>
+    <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-normal-uv-normal.webp" alt="UV の区画が青紫で表示されている" width="471" height="469" loading="lazy"><figcaption>ノーマルマップを塗っている間の UV の区画。</figcaption></figure>
+    <ul class="mn-list">
+      <li>塗った高さを灰色で見たいときは、右クリック → 表示 →「ノーマルマップのフォルダを高さ（灰色）で見る（UV）」を選びます。</li>
+    </ul>
+  </section>
+
+  <section class="mn-sec" id="image" data-keywords="インポート 取り込む 読み込み 外部 他ソフト ドロップ DirectX OpenGL 緑 反転 逆 法線">
+    <h2>ほかのソフトのノーマルマップを使う</h2>
+    <p>ほかのソフトで作った、青紫のノーマルマップの画像も入れられます。</p>
+    <ol class="mn-steps">
+      <li>パネル「マテリアル」の「ノーマルマップ」の節で、「ノーマルマップの画像を足す」を押します。</li>
+      <li>画像を選びます。フォルダの中に、「法線」の札が付いたレイヤーとして入ります。</li>
+    </ol>
+    <ul class="mn-list">
+      <li>フォルダの中のレイヤーを選んでいるときに、画像をウィンドウへドロップしても入ります。</li>
+      <li>ノーマルマップには、緑の向きが逆の 2 つの形式（OpenGL と DirectX）があります。ぺたぬり3D は OpenGL の形式で読みます。</li>
+      <li>凹凸が逆に見える（盛ったはずがへこむ）ときは、レイヤープロパティの「DirectX の向き（緑が逆）」を入れます。</li>
+      <li>上に「高さ」のレイヤーを重ねると、その凹凸も足して 1 枚のノーマルマップになります。</li>
+    </ul>
+  </section>
+
+  <section class="mn-sec" id="export" data-keywords="出力 エクスポート PNG PSD normal BumpMap unitypackage Unity lilToon 向き OpenGL DirectX">
+    <h2>書き出す</h2>
+    <p>フォルダの中のレイヤーを全部合わせて、1 枚のノーマルマップにして書き出します。</p>
+    <div class="mn-table-wrap"><table class="mn-table">
+      <tr><th>書き出し</th><th>ノーマルマップ</th></tr>
+      <tr><td>PNG</td><td>テクスチャセットごとに <code>&lt;セットの名前&gt;_normal.png</code> の 1 枚</td></tr>
+      <tr><td>PSD <span class="tier std">Standard</span></td><td>グループ「ノーマルマップ」の中に、レイヤーを分けたまま入ります。ぺたぬり3D で読み込むと、フォルダに戻ります</td></tr>
+      <tr><td>マテリアルを書き出す</td><td>Unity の lilToon のマテリアルに、ノーマルマップの画像として入ります</td></tr>
+    </table></div>
+    <ul class="mn-list">
+      <li>書き出す画像は OpenGL の形式です。Unity と同じなので、そのまま使えます。</li>
+    </ul>
+  </section>
+
+  <div class="mn-related"><b>関連するページ</b><ul>
+    <li><a href="/petanuri/manual/material#channels">影色・マスク・凹凸を塗る（塗る先）</a></li>
+    <li><a href="/petanuri/manual/deco">スタンプ・模様・ステッチ</a></li>
+    <li><a href="/petanuri/manual/layers">レイヤー</a></li>
+    <li><a href="/petanuri/manual/export">書き出し</a></li>
+  </ul></div>
+    <nav class="mn-pager" aria-label="前後のページ"><a class="prev" href="/petanuri/manual/material"><small>← 前へ</small>lilToon のマテリアル</a><a class="next" href="/petanuri/manual/ao"><small>次へ →</small>AO を焼く</a></nav>
+  </main>
+</div>
+<footer class="pn-footer">
+  <div class="pn-footer-inner">
+    <a href="/"><img src="/data/hypertuyotuyo.png" alt="はいぱーつよつよ" width="49" height="34"></a>
+    <nav aria-label="フッター">
+      <a href="/">はいぱーつよつよ トップ</a>
+      <a href="/petanuri">ぺたぬり3D</a>
+      <a href="/petanuri/manual">マニュアル</a>
+      <a href="https://x.com/Yak_HyperTYTY" target="_blank" rel="noopener">X（@Yak_HyperTYTY）</a>
+      <a href="/petanuri/changelog">更新履歴</a>
+      <a href="/petanuri/requests">要望と対応状況</a>
+      <a href="/petanuri/terms">ツール利用規約</a>
+    </nav>
+    <p>© はいぱーつよつよ All rights reserved.</p>
+  </div>
+</footer>
+<script src="/petanuri/assets/js/petanuri.js"></script>
+<script src="/petanuri/assets/js/manual-search.js" defer></script>
+</body>
+</html>

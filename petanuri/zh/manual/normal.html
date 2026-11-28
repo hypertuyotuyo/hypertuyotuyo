@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>绘制法线贴图（凹凸） | PetaNuri3D 使用手册 | HYPERtuyotuyo</title>
+  <meta name="description" content="法线贴图（凹凸）的绘制方法。按高度绘制：白色凸起、黑色雕刻、灰色平坦；凹凸强度；褶皱、针脚、发丝；缝线与图案质感；其他软件的法线贴图；导出。PetaNuri3D 是可直接为 VRChat 等 3D 虚拟形象、服装和道具绘制纹理的工具，本页介绍其用法。">
+  <link rel="canonical" href="https://hyper-tuyotuyo.com/petanuri/zh/manual/normal">
+  <link rel="icon" href="/petanuri/assets/img/brand/icon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/petanuri/assets/img/brand/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/petanuri/assets/css/petanuri.css">
+  <!-- languages:start -->
+  <link rel="alternate" hreflang="ja" href="https://hyper-tuyotuyo.com/petanuri/manual/normal">
+  <link rel="alternate" hreflang="en" href="https://hyper-tuyotuyo.com/petanuri/en/manual/normal">
+  <link rel="alternate" hreflang="ko" href="https://hyper-tuyotuyo.com/petanuri/ko/manual/normal">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hyper-tuyotuyo.com/petanuri/zh/manual/normal">
+  <link rel="alternate" hreflang="x-default" href="https://hyper-tuyotuyo.com/petanuri/manual/normal">
+  <!-- languages:end -->
+  <!-- seo:start（tools/hypertuyotuyo-site/seo.py が書く。手で直さない） -->
+  <meta property="og:site_name" content="はいぱーつよつよ">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:site" content="@Yak_HyperTYTY">
+  <meta property="og:title" content="绘制法线贴图（凹凸） | PetaNuri3D 使用手册 | HYPERtuyotuyo">
+  <meta property="og:description" content="法线贴图（凹凸）的绘制方法。按高度绘制：白色凸起、黑色雕刻、灰色平坦；凹凸强度；褶皱、针脚、发丝；缝线与图案质感；其他软件的法线贴图；导出。PetaNuri3D 是可直接为 VRChat 等 3D 虚拟形象、服装和道具绘制纹理的工具，本页介绍其用法。">
+  <meta property="og:url" content="https://hyper-tuyotuyo.com/petanuri/zh/manual/normal">
+  <meta property="og:image" content="https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Hyper TuyoTuyo",
+     "item": "https://hyper-tuyotuyo.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PetaNuri3D",
+     "item": "https://hyper-tuyotuyo.com/petanuri/zh"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "使用手册",
+     "item": "https://hyper-tuyotuyo.com/petanuri/zh/manual"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "绘制法线贴图（凹凸） Pro",
+     "item": "https://hyper-tuyotuyo.com/petanuri/zh/manual/normal"
+    }
+   ]
+  },
+  {
+   "@type": "TechArticle",
+   "headline": "绘制法线贴图（凹凸） Pro | PetaNuri3D 使用手册",
+   "description": "法线贴图（凹凸）的绘制方法。按高度绘制：白色凸起、黑色雕刻、灰色平坦；凹凸强度；褶皱、针脚、发丝；缝线与图案质感；其他软件的法线贴图；导出。PetaNuri3D 是可直接为 VRChat 等 3D 虚拟形象、服装和道具绘制纹理的工具，本页介绍其用法。",
+   "url": "https://hyper-tuyotuyo.com/petanuri/zh/manual/normal",
+   "inLanguage": "zh-Hans",
+   "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
+   "dateModified": "2026-11-28",
+   "about": {
+    "@id": "https://hyper-tuyotuyo.com/petanuri#app",
+    "@type": "SoftwareApplication",
+    "name": "PetaNuri3D"
+   },
+   "isPartOf": {
+    "@type": "WebPage",
+    "url": "https://hyper-tuyotuyo.com/petanuri/zh/manual",
+    "name": "PetaNuri3D 使用手册"
+   },
+   "author": {
+    "@id": "https://hyper-tuyotuyo.com/#org"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://hyper-tuyotuyo.com/#org",
+    "name": "はいぱーつよつよ",
+    "alternateName": "Hyper TuyoTuyo",
+    "url": "https://hyper-tuyotuyo.com/",
+    "logo": "https://hyper-tuyotuyo.com/data/hypertuyotuyo.png",
+    "description": "VRChat 向けのアバター・衣装・アバターギミックと、3D ペイントツール「ぺたぬり3D」を作る創作サークル",
+    "sameAs": [
+     "https://hyper-tuyotuyo.booth.pm/",
+     "https://x.com/Yak_HyperTYTY",
+     "https://vrchat.com/home/user/usr_c74f77c0-51f9-4c02-8f21-991cef07ba9d"
+    ]
+   }
+  }
+ ]
+}
+  </script>
+  <!-- seo:end -->
+</head>
+<body class="pn-body">
+<nav class="pn-nav" aria-label="菜单">
+  <div class="pn-nav-inner">
+    <a href="/" class="pn-nav-logo" aria-label="返回 HYPERtuyotuyo 首页"><img src="/data/hypertuyotuyo.png" alt="HYPERtuyotuyo" width="40" height="28"></a>
+    <a href="/petanuri/zh" class="pn-nav-title"><img src="/petanuri/assets/img/brand/logo.svg" alt="PetaNuri3D" width="90" height="36"></a>
+    <select class="pn-language" aria-label="选择语言"><option value="ja" data-url="/petanuri/manual/normal">日本語</option><option value="en" data-url="/petanuri/en/manual/normal">English</option><option value="ko" data-url="/petanuri/ko/manual/normal">한국어</option><option value="zh" data-url="/petanuri/zh/manual/normal" selected>简体中文</option></select>
+    <button class="pn-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="pn-links"><span></span><span></span><span></span></button>
+    <ul class="pn-nav-links" id="pn-links">
+      <li><a href="/petanuri/zh">产品介绍</a></li>
+      <li><a href="/petanuri/zh#gallery">效果示例</a></li>
+      <li><a href="/petanuri/zh#features">功能列表</a></li>
+      <li><a href="/petanuri/zh#price">价格</a></li>
+      <li><a href="/petanuri/zh/manual">使用手册</a></li>
+      <li><a href="/petanuri/zh/changelog">更新记录</a></li>
+      <li><a href="/petanuri/zh/requests">需求</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="mn-wrap">
+  <aside class="mn-side has-search" aria-label="手册目录">
+    <form class="mn-search" role="search" action="/petanuri/zh/manual/search" data-index="/petanuri/assets/data/manual-search.zh.json">
+      <label class="mn-search-label" for="mn-q">搜索手册</label>
+      <div class="mn-search-box"><input id="mn-q" type="search" name="q" placeholder="例如：左右对称、笔压、导出" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mn-results"><kbd class="mn-search-key" aria-hidden="true">/</kbd></div>
+      <div class="mn-results" id="mn-results" role="listbox" aria-label="搜索结果" hidden></div>
+    </form>
+    <p class="mn-side-title"><a href="/petanuri/zh/manual">使用手册</a></p>
+    <button class="mn-toggle" type="button" aria-expanded="false">手册目录</button>
+    <nav><p class="mn-group">从这里开始</p><ul class="mn-plain"><li><a href="/petanuri/zh/manual/first">初次使用</a></li><li><a href="/petanuri/zh/manual/howto">按目的查找</a></li><li><a href="/petanuri/zh/manual/trouble">遇到问题时</a></li></ul><p class="mn-group">基础</p><ol><li><a href="/petanuri/zh/manual/start">入门</a></li><li><a href="/petanuri/zh/manual/screen">界面、面板、偏好设置</a></li><li><a href="/petanuri/zh/manual/draw">绘制</a></li></ol><p class="mn-group">工具与范围</p><ol><li><a href="/petanuri/zh/manual/deco">图章、图案、缝线</a></li><li><a href="/petanuri/zh/manual/edit">选区、变换、文字</a></li><li><a href="/petanuri/zh/manual/layers">图层</a></li><li><a href="/petanuri/zh/manual/uv">UV 与显示范围</a></li><li><a href="/petanuri/zh/manual/sets">纹理集</a></li></ol><p class="mn-group">收尾</p><ol><li><a href="/petanuri/zh/manual/material">lilToon 材质 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/normal" aria-current="page">法线贴图（凹凸） <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/ao">烘焙 AO <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/bake">轻松烘焙 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/pose">姿势、混合形状 <span class="tier pro">Pro</span></a></li></ol><p class="mn-group">导出与联动</p><ol><li><a href="/petanuri/zh/manual/export">导出</a></li><li><a href="/petanuri/zh/manual/unity">Unity、AI 联动</a></li></ol><p class="mn-group">查阅</p><ol><li><a href="/petanuri/zh/manual/keys">快捷键</a></li></ol><ul class="mn-plain"><li><a href="/petanuri/zh/manual/glossary">术语表</a></li></ul><a class="mn-back" href="/petanuri/zh/manual">← 手册首页</a></nav>
+  </aside>
+  <main class="mn-main">
+    <p class="mn-crumb"><a href="/petanuri/zh">PetaNuri3D</a> ／ <a href="/petanuri/zh/manual">使用手册</a> ／ 绘制法线贴图（凹凸）</p>
+  <h1 class="mn-h1">绘制法线贴图（凹凸） <span class="tier pro">Pro</span></h1>
+  <p class="mn-intro">法线贴图是一种通过改变光照方式，让表面看起来有凹凸的图像。模型的形状不会改变，所以从侧面看时轮廓保持不变。在 PetaNuri3D 中，只要用平常的笔绘制白、灰、黑的“高度”，就能制作法线贴图。</p>
+    <p class="mn-proof mn-ui-note">截图使用日语界面，正文中的菜单名称与所选应用语言一致。</p>
+  <p class="mn-proof">这是 Pro 的功能（<a href="/petanuri/zh/manual/start#editions">版本对比</a>）。整体流程也请参阅 <a href="/petanuri/zh/manual/material#channels">绘制阴影色、蒙版、凹凸（绘制目标）</a>。</p>
+
+  <div class="mn-quick"><b>先看这几点</b><ol>
+    <li>在“材质”面板的“法线贴图”分区中，点击“绘制：”中的“法线贴图”。显示会切换为“最终效果”（<a href="#first">详细说明</a>）。</li>
+    <li>点击顶部中间的“黑”。</li>
+    <li>在模型上画线。黑色形成沟槽，白色形成凸起（<a href="#idea">原理</a>）。</li>
+    <li>绘制完成后，点击顶部中间的“◀ 返回原图层”。</li>
+  </ol></div>
+
+  <div class="mn-toc">
+    <div><b>基础</b><ul>
+      <li><a href="#first">做出第一处凹凸</a></li>
+      <li><a href="#idea">按高度绘制的原理</a></li>
+      <li><a href="#look">更改凹凸强度</a></li>
+      <li><a href="#paint">绘制褶皱、针脚、发丝</a></li>
+      <li><a href="#trouble">操作不顺利时</a></li>
+    </ul></div>
+    <div><b>进阶用法</b><ul>
+      <li><a href="#stitch">用缝线绘制凹凸</a></li>
+      <li><a href="#pattern">用图案添加质感</a></li>
+      <li><a href="#folder">文件夹中的图层</a></li>
+      <li><a href="#uv">在 UV 区域中查看</a></li>
+      <li><a href="#image">使用其他软件的法线贴图</a></li>
+      <li><a href="#export">导出</a></li>
+    </ul></div>
+  </div>
+
+  <section class="mn-sec" id="first" data-keywords="入门 启用 开启 开关 入口 按钮 第一次 怎么用 bump 法线">
+    <h2>做出第一处凹凸</h2>
+    <p>先画一条黑线，试到它看起来像沟槽为止。</p>
+    <ol class="mn-steps">
+      <li>在“纹理集”面板中，选择要添加凹凸部位的纹理集（例如 body）。</li>
+      <li>将“材质”面板向下滚动，展开“法线贴图”分区。</li>
+      <li>点击“绘制：”中的“法线贴图”。图层最上方会生成“法线贴图”文件夹。显示方式会切换为“最终效果”，“使用法线贴图”也会被勾选。</li>
+      <li>在 3D 视图顶部中间出现的一栏中，点击“黑”。</li>
+      <li>用平常的笔在模型上画线。画线处看起来是沟槽。</li>
+      <li>绘制完成后，点击同一栏中的“◀ 返回原图层”。会回到切换前的图层、显示和工具。</li>
+    </ol>
+    <div class="mn-figs">
+      <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-mat-normal.webp" alt="“材质”面板的法线贴图分区：使用法线贴图、法线贴图强度、绘制：法线贴图、添加法线贴图图像、用图案添加质感" width="250" height="401"><figcaption>步骤 2、3：“材质”面板的“法线贴图”分区。点击“绘制：”右侧的“法线贴图”。</figcaption></figure>
+      <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-layer-folder.webp" alt="图层面板。法线贴图文件夹及其中的高度图层" width="258" height="369"><figcaption>步骤 3 之后：图层最上方会生成“法线贴图”文件夹，并选中其中的“高度”图层。</figcaption></figure>
+    </div>
+    <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-normal-normal-bar.webp" alt="3D 视图顶部中间：绘制目标：法线贴图（高度），白、灰、黑，返回原图层" width="397" height="39"><figcaption>步骤 4、6：出现在 3D 视图顶部中间的一栏。</figcaption></figure>
+    <div class="mn-figs">
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-bump-before.webp" alt="绘制前。上衣看起来是平的" width="492" height="422"><figcaption><b>绘制前</b></figcaption></figure>
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-bump-1.webp" alt="用黑色画线后。上衣腹部周围出现像口袋一样的沟槽" width="492" height="422"><figcaption><b>用黑色画线后</b>：上衣腹部周围出现像针脚一样的沟槽。</figcaption></figure>
+    </div>
+    <div class="mn-tip">在“绘制：”中选择的“绘制目标”，是用笔绘制的结果所放入的地方。平时是绘制到颜色图层，这里切换成了法线贴图。</div>
+    <div class="mn-tip">凹凸按纹理集分别设置。要给其他部件也添加凹凸时，先选择该纹理集，再点击一次“绘制：”中的“法线贴图”。</div>
+  </section>
+
+  <section class="mn-sec" id="idea" data-keywords="法线 normal bump 高度图 heightmap 置换 灰度 黑白 蓝紫色 原理">
+    <h2>按高度绘制的原理</h2>
+    <p>在法线贴图文件夹中，用明亮度来绘制“高度”。即使前景色选了彩色，也只使用其明亮度。</p>
+    <div class="mn-table-wrap"><table class="mn-table">
+      <tr><th>绘制的明亮度</th><th>效果</th></tr>
+      <tr><td><span class="mn-swatch" style="background:#fff"></span>白（比“灰”亮）</td><td>凸起</td></tr>
+      <tr><td><span class="mn-swatch" style="background:#808080"></span>灰</td><td>平坦（没有变化）</td></tr>
+      <tr><td><span class="mn-swatch" style="background:#000"></span>黑（比“灰”暗）</td><td>凹陷</td></tr>
+    </table></div>
+    <ul class="mn-list">
+      <li>看起来有凹凸的，是明亮度发生变化的交界处。以相同明亮度大面积绘制的内部，看起来仍是平的。</li>
+      <li>边缘清晰会形成台阶，模糊则形成平缓的坡。</li>
+      <li>初始图层是透明的。未绘制的地方是平坦的。</li>
+      <li>中间的明亮度（暗灰、亮灰），用平常的选色方法选择灰色来绘制。</li>
+    </ul>
+    <div class="mn-tip">常见的蓝紫色法线贴图图像，是用颜色表示表面方向的图像。PetaNuri3D 会根据高度生成它，所以不需要自己绘制这些颜色。</div>
+  </section>
+
+  <section class="mn-sec" id="look" data-keywords="看不到 没反应 没变化 预览 强度 太弱 太强 深度 lilToon">
+    <h2>更改凹凸强度</h2>
+    <p>凹凸在“最终效果”显示方式下可见。强度无需重新绘制即可更改。</p>
+    <ol class="mn-steps">
+      <li>在“材质”面板的“法线贴图”分区中，拖动“法线贴图强度”。数值越大，看起来越深。</li>
+    </ol>
+    <div class="mn-figs">
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-bump-1.webp" alt="法线贴图强度为 1 时的效果" width="492" height="422" loading="lazy"><figcaption><b>法线贴图强度 1</b></figcaption></figure>
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-bump-3.webp" alt="法线贴图强度为 3 时的效果。沟槽更加明显" width="492" height="422" loading="lazy"><figcaption><b>法线贴图强度 3</b>：线条不变，沟槽更加明显。</figcaption></figure>
+    </div>
+    <h3 id="look-view">切回“最终效果”时</h3>
+    <p>如果切换到了其他显示方式，请点击 3D 视图左上角显示方式的 5 个图标中，从右数第 2 个。</p>
+    <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-normal-view-icons.webp" alt="3D 视图左上角。框起来的 5 个图标是显示方式，选中的是从右数第 2 个" width="366" height="49"><figcaption>框中的 5 个图标是显示方式。从右数第 2 个是“最终效果”。</figcaption></figure>
+    <ul class="mn-list">
+      <li>光照方向在“材质”面板的“显示与光照”中更改。勾选“光跟随相机”后，即使旋转视角，光照方式也不会改变。</li>
+    </ul>
+    <div class="mn-tip">“最终效果”是用与 Unity 中使用的 lilToon（卡通着色器）相同的计算方式来显示的。由于是 β 版，可能与 Unity 中的效果略有不同。</div>
+  </section>
+
+  <section class="mn-sec" id="paint" data-keywords="褶皱 皱纹 布料 衣褶 接缝 缝隙 头发 发束 细节 技巧">
+    <h2>绘制褶皱、针脚、发丝</h2>
+    <p>以下是不同形状的绘制参考。强度之后可以更改，所以先把形状做出来。</p>
+    <div class="mn-table-wrap"><table class="mn-table">
+      <tr><th>想画的东西</th><th>绘制方法</th></tr>
+      <tr><td>针脚、部件的交界</td><td>用黑色画细线，不要模糊</td></tr>
+      <tr><td>衣服的褶皱</td><td>用暗灰画较粗的线，再用模糊使其融合</td></tr>
+      <tr><td>发丝</td><td>顺着头发的走向，交替画亮灰的发束和暗灰的细缝</td></tr>
+      <tr><td>鼓起</td><td>用较大的画笔点上白色，再模糊边缘</td></tr>
+    </table></div>
+    <div class="mn-tip">凸起过多的地方，用“灰”绘制即可恢复平坦。用橡皮擦擦掉的地方也会恢复平坦。</div>
+  </section>
+
+  <section class="mn-sec" id="trouble" data-keywords="不行 看不到 只能灰色 画不上 锁 没有 不出现 反了 无法再添加">
+    <h2>操作不顺利时</h2>
+    <ul class="mn-list mn-trouble">
+      <li><b>绘制了也看不到凹凸</b>：确认显示方式是否为“最终效果”（<a href="#look-view">切回方法</a>）。也检查“法线贴图强度”是否太小。</li>
+      <li><b>用白色大面积绘制却没有变化</b>：以相同明亮度绘制的内部看起来是平的。请模糊边缘，或让明亮度有所差别。</li>
+      <li><b>本想凸起却看起来凹陷</b>：绘制的颜色比“灰”暗。请先点击“白”再绘制。</li>
+      <li><b>在其他部件上绘制也不出现凹凸</b>：凹凸按纹理集分别设置。请选择该纹理集，重新点击“绘制：”中的“法线贴图”。</li>
+      <li><b>只能用灰色绘制</b>：仍在绘制法线贴图。请点击“◀ 返回原图层”，或点击文件夹外的图层。</li>
+      <li><b>出现“无法再添加”</b>：一个材质在最终效果显示中，可同时使用的图像最多 16 张。请将未使用的绘制目标（阴影色、蒙版等）设为绘制状态，再用顶部中间的“清除”删除。</li>
+      <li><b>没有“法线贴图”项目，或带有锁形标记</b>：这是 Pro 的功能。Lite 中会带有锁形标记，Standard 中不显示该项目。</li>
+    </ul>
+  </section>
+
+  <p class="mn-part">进阶用法</p>
+
+  <section class="mn-sec" id="stitch" data-keywords="缝线 针脚 凹凸工具 bump 褶皱 鼓起 凸起 雕刻 高度 滑块">
+    <h2>用缝线绘制凹凸</h2>
+    <p>使用“缝线”工具，只要描画就能做出针脚或褶皱的凹凸。</p>
+    <h3 id="stitch-soft">褶皱、鼓起</h3>
+    <ol class="mn-steps">
+      <li>点击工具栏中的“缝线”。</li>
+      <li>在辅助工具中选择“褶皱（柔和沟槽）”或“鼓起（柔和凸起）”。</li>
+      <li>在模型上描画。会以高度绘制到法线贴图文件夹中（没有时会自动生成）。</li>
+      <li>绘制完成后，点击顶部中间的“◀ 返回原图层”。</li>
+    </ol>
+    <h3 id="stitch-seam">将针脚做成凹凸</h3>
+    <p>针脚的辅助工具平时用前景色绘制彩色的线。想做成凹凸时，按以下步骤操作。</p>
+    <ol class="mn-steps">
+      <li>在辅助工具中选择针脚的种类。</li>
+      <li>勾选工具属性中的“在法线贴图文件夹中绘制”。会出现高度滑块。</li>
+      <li>设置“高度”。0 为雕刻，50 为平坦，100 为凸起。</li>
+      <li>在模型上描画。</li>
+      <li>绘制完成后，点击“◀ 返回原图层”。</li>
+    </ol>
+    <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-stitch-normal-on.webp" alt="缝线的工具属性。勾选了在法线贴图文件夹中绘制，并出现了高度滑块" width="320" height="121" loading="lazy"><figcaption>勾选“在法线贴图文件夹中绘制”后，会出现“高度”滑块。</figcaption></figure>
+  </section>
+
+  <section class="mn-sec" id="pattern" data-keywords="布纹 织纹 针织 牛仔 帆布 人字纹 纹理 平铺 重复 tile 法线贴图2nd">
+    <h2>用图案添加质感</h2>
+    <p>可以把针织、牛仔布、帆布等布纹，铺成重复的凹凸。</p>
+    <ol class="mn-steps">
+      <li>在“材质”面板的“法线贴图”分区中，点击“用图案添加质感”。文件夹中会添加“质感（图案）”图层，并打开图案列表。</li>
+      <li>选择图案。图案的形状会凸起，铺满整个纹理集。</li>
+      <li>在图层属性的“重复图案”中，调大“横向重复”。编织的网眼会变细。</li>
+    </ol>
+    <div class="mn-figs">
+      <figure class="mn-fig"><img src="/petanuri/assets/img/m-normal-pattern-list.webp" alt="选择图案的列表：竖条纹、波点、人字纹、牛仔蓝、针织、帆布等" width="363" height="356" loading="lazy"><figcaption>步骤 2：“选择图案”的列表。</figcaption></figure>
+      <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-tile-props.webp" alt="图层属性的重复图案：针织，横向重复 16，纵向重复 16" width="258" height="267" loading="lazy"><figcaption>步骤 3：“重复图案”。勾选“保持纵横比”时，纵向也会是相同的数值。</figcaption></figure>
+    </div>
+    <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-normal-knit-3d.webp" alt="最终效果显示。整件衣服带有针织网眼的凹凸" width="492" height="422" loading="lazy"><figcaption>将“针织”重复 16 次铺满的效果。</figcaption></figure>
+    <ul class="mn-list">
+      <li>只想添加到一部分时，给“质感（图案）”图层添加图层蒙版，擦掉不需要的地方（<a href="/petanuri/zh/manual/layers">图层</a>）。</li>
+    </ul>
+    <h3 id="pattern-2nd">使用法线贴图 2nd</h3>
+    <p>当你另外有重复花纹的法线贴图图像时使用。</p>
+    <ol class="mn-steps">
+      <li>在“材质”面板“法线贴图”分区的下方，勾选“使用法线贴图 2nd”。</li>
+      <li>用“选择图像”选择图像。</li>
+      <li>设置横向、纵向的重复次数和强度。</li>
+      <li>在想让它生效的地方，绘制绘制目标“法线贴图 2nd 蒙版”。</li>
+    </ol>
+  </section>
+
+  <section class="mn-sec" id="folder" data-keywords="分层 拆分 文件夹 删除 移除 混合模式 不透明度 图层管理">
+    <h2>文件夹中的图层</h2>
+    <p>法线贴图文件夹中的图层，可以像普通图层一样操作。</p>
+    <ul class="mn-list">
+      <li>把褶皱、针脚、图案分在不同图层，之后就能只减弱或删除其中一个。</li>
+      <li>点击文件夹中的图层，会进入绘制法线贴图的状态。点击文件夹外的图层，会回到颜色绘制。</li>
+      <li>也可以使用不透明度、混合模式、蒙版、剪贴、向下合并。</li>
+      <li>文件夹不能移动。不再需要时，先删除其中的图层使其变空，再选择文件夹并删除。</li>
+    </ul>
+    <figure class="mn-fig narrow"><img src="/petanuri/assets/img/m-normal-layer-pattern.webp" alt="法线贴图文件夹中有质感（图案）和高度两个图层" width="258" height="404" loading="lazy"><figcaption>将“质感（图案）”和“高度”分开的示例。</figcaption></figure>
+  </section>
+
+  <section class="mn-sec" id="uv" data-keywords="UV 视图 2D 视图 展开图 蓝紫色 灰色 颜色不对 显示异常">
+    <h2>在 UV 区域中查看</h2>
+    <p>UV 区域是把纹理平铺展开来查看的画面。用 3D 视图右侧的“UV”按钮打开。</p>
+    <p>选中法线贴图文件夹中的图层期间，UV 区域会以蓝紫色显示。这是根据绘制的高度生成的法线贴图的颜色。</p>
+    <figure class="mn-fig mid"><img src="/petanuri/assets/img/m-normal-uv-normal.webp" alt="UV 区域以蓝紫色显示" width="471" height="469" loading="lazy"><figcaption>绘制法线贴图期间的 UV 区域。</figcaption></figure>
+    <ul class="mn-list">
+      <li>想用灰色查看绘制的高度时，选择 右键 → 显示 →“以高度（灰色）显示法线贴图文件夹（UV）”。</li>
+    </ul>
+  </section>
+
+  <section class="mn-sec" id="image" data-keywords="导入 载入 外部 其他软件 拖放 DirectX OpenGL 绿色通道 翻转 反转">
+    <h2>使用其他软件的法线贴图</h2>
+    <p>也可以放入用其他软件制作的蓝紫色法线贴图图像。</p>
+    <ol class="mn-steps">
+      <li>在“材质”面板的“法线贴图”分区中，点击“添加法线贴图图像”。</li>
+      <li>选择图像。它会作为带有“法线”标签的图层放入文件夹中。</li>
+    </ol>
+    <ul class="mn-list">
+      <li>选中文件夹中的图层时，把图像拖放到窗口中也能放入。</li>
+      <li>法线贴图有绿色方向相反的两种格式（OpenGL 和 DirectX）。PetaNuri3D 按 OpenGL 格式读取。</li>
+      <li>凹凸看起来相反（本想凸起却凹陷）时，请勾选图层属性中的“DirectX 方向（绿色反转）”。</li>
+      <li>在上方叠加“高度”图层后，其凹凸也会叠加，合成一张法线贴图。</li>
+    </ul>
+  </section>
+
+  <section class="mn-sec" id="export" data-keywords="输出 保存 PNG PSD normal BumpMap unitypackage Unity lilToon 方向 OpenGL DirectX">
+    <h2>导出</h2>
+    <p>把文件夹中的所有图层合并成一张法线贴图后导出。</p>
+    <div class="mn-table-wrap"><table class="mn-table">
+      <tr><th>导出</th><th>法线贴图</th></tr>
+      <tr><td>PNG</td><td>每个纹理集一张 <code>&lt;纹理集名称&gt;_normal.png</code></td></tr>
+      <tr><td>PSD <span class="tier std">Standard</span></td><td>在“法线贴图”组中保持图层分开。在 PetaNuri3D 中导入后，会恢复为文件夹</td></tr>
+      <tr><td>导出材质</td><td>作为法线贴图图像放入 Unity 的 lilToon 材质中</td></tr>
+    </table></div>
+    <ul class="mn-list">
+      <li>导出的图像是 OpenGL 格式。与 Unity 相同，可以直接使用。</li>
+    </ul>
+  </section>
+
+  <div class="mn-related"><b>相关页面</b><ul>
+    <li><a href="/petanuri/zh/manual/material#channels">绘制阴影色、蒙版、凹凸（绘制目标）</a></li>
+    <li><a href="/petanuri/zh/manual/deco">图章、图案与缝线</a></li>
+    <li><a href="/petanuri/zh/manual/layers">图层</a></li>
+    <li><a href="/petanuri/zh/manual/export">导出</a></li>
+  </ul></div>
+    <nav class="mn-pager" aria-label="相邻页面"><a class="prev" href="/petanuri/zh/manual/material"><small>← 上一页</small>lilToon 材质</a><a class="next" href="/petanuri/zh/manual/ao"><small>下一页 →</small>烘焙 AO</a></nav>
+  </main>
+</div>
+<footer class="pn-footer">
+  <div class="pn-footer-inner">
+    <a href="/"><img src="/data/hypertuyotuyo.png" alt="HYPERtuyotuyo" width="49" height="34"></a>
+    <nav aria-label="页脚">
+      <a href="/">HYPERtuyotuyo 首页</a>
+      <a href="/petanuri/zh">PetaNuri3D</a>
+      <a href="/petanuri/zh/manual">使用手册</a>
+      <a href="https://x.com/Yak_HyperTYTY" target="_blank" rel="noopener">X（@Yak_HyperTYTY）</a>
+      <a href="/petanuri/zh/changelog">更新记录</a>
+      <a href="/petanuri/zh/requests">需求与处理状况</a>
+      <a href="/petanuri/terms">使用条款（日语）</a>
+    </nav>
+    <p>© HYPERtuyotuyo All rights reserved.</p>
+  </div>
+</footer>
+<script src="/petanuri/assets/js/petanuri.js"></script>
+<script src="/petanuri/assets/js/manual-search.js" defer></script>
+</body>
+</html>
