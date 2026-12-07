@@ -85,9 +85,10 @@
     <p class="mn-crumb"><a href="/petanuri/zh">PetaNuri3D</a> ／ 更新记录</p>
     <h1 class="mn-h1">更新记录</h1>
     <p class="pn-history-lead">汇总新增功能、绘制手感与操作改进，以及已修复的问题。</p>
-    <p class="pn-history-note">从 BOOTH 更新时，请确认下载文件名包含 v1.3.3。</p>
+    <p class="pn-history-note">从 BOOTH 更新时，请确认下载的文件名中标有 v1.3.4。</p>
     <p class="pn-history-note">收到的需求的处理状况汇总在<a class="pn-textlink" href="/petanuri/zh/requests">需求与处理状况</a>页面中。</p>
-    <nav class="pn-history-jump" aria-label="跳转到版本"><a href="#v1-3-3">v1.3.3 <span>最新</span></a>
+    <nav class="pn-history-jump" aria-label="跳转到版本"><a href="#v1-3-4">v1.3.4 <span>最新</span></a>
+      <a href="#v1-3-3">v1.3.3 <span>已发布</span></a>
       <a href="#v1-3-2">v1.3.2 <span>已发布</span></a>
       <a href="#v1-3-1">v1.3.1 <span>已发布</span></a>
       <a href="#v1-3-0">v1.3.0 <span>已发布</span></a>
@@ -102,7 +103,50 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-11-22">2026-11-22</time></p></div><p class="pn-release-title">底色混色、新增画笔设置、重新调整笔触手感与浓度</p></header>
+  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">响应用户需求、强化 AI 联动（MCP），以及修复扩展边距、多边形填充与曲线问题</p></header>
+<p class="pn-release-summary">本次更新主要响应用户提出的功能需求与问题反馈。未特别说明的功能在全部版本（Lite、Standard、Pro）中均可使用。</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v134-update"><h4 id="v134-update">更新方法</h4>
+<ul>
+<li>从 v1.3.0 起，可以在应用内自动更新</li>
+<li>从 v1.2.1 或更早版本更新时，请手动更新<span class="pn-release-sub">保存工作并关闭应用，解压 ZIP，然后双击其中的 setup.exe</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v134-new"><h3 class="pn-release-part-title" id="v134-new">新功能</h3>
+<section class="pn-release-group" aria-labelledby="v134-new-main"><h4 id="v134-new-main">烘焙、导出、操作与历史记录</h4>
+<ul>
+<li>支持为烘焙设置命名并保存 <span class="tier pro">Pro</span><span class="pn-release-sub">在快捷烘焙、AO 烘焙、柔和阴影、投影等烘焙窗口顶部新增了“已保存的设置”栏。每种烘焙类型最多可保存 40 组设置（不保存 3D 指定位置和所选纹理集）。</span></li>
+<li>支持在 PNG 导出时将文件夹单独拆分为独立图片输出<span class="pn-release-sub">右键文件夹启用“导出 PNG 时单独输出”后，每次导出 PNG 都会单独输出该文件夹内容的图片（名称_文件夹名.png），且不包含在主图中。即使隐藏文件夹也会输出。</span></li>
+<li>在 UV 视图和 2D 画布中按住 Shift 绘制时可沿水平或垂直方向画直线</li>
+<li>使用变形工具时按住 Shift 拖动可限制为仅水平或垂直移动</li>
+<li>支持按住 C 键临时使用“透明色绘制”<span class="pn-release-sub">长按时仅在按住期间切换为透明色，松开后恢复；短按则与之前一样保持切换状态。</span></li>
+<li>启用“透明色绘制”时，在画笔圆圈右下方显示小标记</li>
+<li>支持在首选项中设置撤销（Ctrl+Z）步数上限<span class="pn-release-sub">可在首选项 → 绘制 → 性能中的“可撤销次数”滑块中选择 30–200 次（默认 30 次）。</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v134-changed"><h3 class="pn-release-part-title" id="v134-changed">变更</h3>
+<section class="pn-release-group" aria-labelledby="v134-changed-main"><h4 id="v134-changed-main">AI 联动（MCP）、画笔与扩展边距</h4>
+<ul>
+<li>强化 AI 联动（MCP），命令数增至 68 个<span class="pn-release-sub">新增纹理查看、图层操作、选区、滤镜、阴影烘焙、PSD 导出、UV 绘图、漏涂与接缝检查、阴影色建议、批量执行、不覆盖副本保存等功能（滤镜与 PSD 导出需 Standard 以上，阴影烘焙需 Pro）。</span></li>
+<li>Ctrl+拖动调整画笔大小、硬度等参数时，在光标正下方显示当前数值<span class="pn-release-sub">在 UV 视图和 2D 画布中调整时圆圈会固定在按下的位置；图章在调整时也会保持显示图像预览。</span></li>
+<li>支持笔尖角度输入负值（-360～360°），图形工具的直线/曲线光标显示线宽圆圈，并允许 [ 键将画笔大小降至 1</li>
+<li>默认开启“在 3D 中也绘制到岛外扩展边距”<span class="pn-release-sub">防止拉远视角时 UV 接缝处出现虚线。3D 下的图形、渐变、图章现在也会遵循此设置（此前已关闭的用户保持关闭）。</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v134-fix"><h3 class="pn-release-part-title" id="v134-fix">问题修复</h3>
+<section class="pn-release-group" aria-labelledby="v134-fixes"><h4 id="v134-fixes">导出、多边形填充、对称、曲线与显示</h4>
+<ul>
+<li>重新加载模型时，透明镂空（裁切/半透明）设置会被重置</li>
+<li>折线选区在 UV 视图和 2D 画布中变成了套索选区</li>
+<li>OBJ 中包含无面边线的对象在导入时丢失</li>
+<li>修复了导出半透明 PNG 时扩展边距变深，以及带扩展边距导出时 UV 接缝处出现线条的问题</li>
+<li>修复了 3D 多边形填充出现漏面、重叠 UV 边缘显线以及 3D 扩展边距设置未生效的问题</li>
+<li>修复了在 UV 视图中开启对称使用图形或渐变时，镜像侧缺损或飞点的问题</li>
+<li>修复了图形工具曲线的操作问题<span class="pn-release-sub">修复了弯曲时移动视角导致偏移、点击其他纹理集误涂、误吸附标尺，以及在 UV 视图切换工具后曲线状态残留的问题。</span></li>
+<li>修复了 Shift+点击画直线时移动视角导致起点丢失、选区虚线随缩放消失以及对称孤岛选择误选相邻岛边缘的问题</li>
+<li>修复了导出 PSD 在其他软件中打开时 UV 岛之间出现缺口的问题 <span class="tier std">Standard</span><span class="pn-release-sub">现将扩展边距放入最顶层的“扩展边距”图层中（边距设为“无”时不添加，重新导入 PetaNuri3D 时会自动移除）。</span></li>
+</ul></section>
+</section>
+</article>
+<article class="pn-release" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status released">已发布</span><p><time datetime="2026-11-22">2026-11-22</time></p></div><p class="pn-release-title">底色混色、新增画笔设置、重新调整笔触手感与浓度</p></header>
 <p class="pn-release-summary">本次更新以“底色混色”（与笔刷下方的颜色混合着上色）和新增画笔设置（散布、椭圆笔尖、描边笔、纸张纹理、颜色抖动等）为主。还重新调整了笔触手感和浓度。未特别注明的功能在所有版本（Lite、Standard、Pro）中均可使用。</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v133-density"><h4 id="v133-density">绘制手感（浓度）已改变</h4>
 <ul>

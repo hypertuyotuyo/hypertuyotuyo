@@ -85,9 +85,10 @@
     <p class="mn-crumb"><a href="/petanuri">ぺたぬり3D</a> ／ 更新履歴</p>
     <h1 class="mn-h1">更新履歴</h1>
     <p class="pn-history-lead">新しくできること、描き味や操作の改善、直した不具合をまとめています。</p>
-    <p class="pn-history-note">BOOTH から更新するときは、ダウンロードするファイル名が v1.3.3 になっていることを確認してください。</p>
+    <p class="pn-history-note">BOOTH から更新するときは、ダウンロードするファイル名が v1.3.4 になっていることを確認してください。</p>
     <p class="pn-history-note">いただいた要望の対応状況は、<a class="pn-textlink" href="/petanuri/requests">要望と対応状況</a>のページにまとめています。</p>
-    <nav class="pn-history-jump" aria-label="バージョンへ移動"><a href="#v1-3-3">v1.3.3 <span>最新</span></a>
+    <nav class="pn-history-jump" aria-label="バージョンへ移動"><a href="#v1-3-4">v1.3.4 <span>最新</span></a>
+      <a href="#v1-3-3">v1.3.3 <span>配布済み</span></a>
       <a href="#v1-3-2">v1.3.2 <span>配布済み</span></a>
       <a href="#v1-3-1">v1.3.1 <span>配布済み</span></a>
       <a href="#v1-3-0">v1.3.0 <span>配布済み</span></a>
@@ -102,7 +103,50 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-11-22">2026-11-22</time></p></div><p class="pn-release-title">下地混色、ブラシの設定の追加、ペンの書き味と濃さの見直し</p></header>
+  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">ご要望への対応、AI 連携（MCP）の強化、パディング・ポリゴン塗り・曲線の修正</p></header>
+<p class="pn-release-summary">利用者の方からいただいたご要望と不具合のご報告への対応を中心にした更新です。とくに書いていない物は全版（Lite・Standard・Pro）で使えます。</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v134-update"><h4 id="v134-update">更新のしかた</h4>
+<ul>
+<li>v1.3.0 からは、アプリの中で自動で更新できます</li>
+<li>v1.2.1 以前からは、手で更新してください<span class="pn-release-sub">作業を保存してアプリを閉じ、ZIP を展開して、中の setup.exe をダブルクリックします</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v134-new"><h3 class="pn-release-part-title" id="v134-new">新機能</h3>
+<section class="pn-release-group" aria-labelledby="v134-new-main"><h4 id="v134-new-main">ベイク・書き出し・操作・履歴</h4>
+<ul>
+<li>ベイクの設定を、名前を付けて保存できるように <span class="tier pro">Pro</span><span class="pn-release-sub">お手軽ベイク・AO を焼く・柔らかい陰影・落ち影など、ベイクの窓のいちばん上に「保存した設定」の欄が付きました。「今の設定を保存」で名前を付けて保存すると、次からは欄で選ぶだけで同じ値になります。設定はベイクの種類ごとに 40 個まで保存できます（3D で指定した場所と、焼くテクスチャセットの選び方は保存しません）</span></li>
+<li>フォルダを、PNG の書き出しのときに別の画像に分けて出せるように<span class="pn-release-sub">フォルダの右クリック「PNG 書き出し時に分けて出力する」を入れると、PNG の書き出しのたびに、そのフォルダの中身だけの画像（名前_フォルダの名前.png）が別に出ます。メインの画像（名前.png）には、そのフォルダは入りません。フォルダを隠していても出ます</span></li>
+<li>UV の区画・2D キャンバスで、Shift を押しながら描くと横か縦にまっすぐ描けるように</li>
+<li>変形ツールで、Shift を押しながら動かすと横か縦だけに動かせるように</li>
+<li>「透明色で描く」を、キー（C）を押している間だけ使えるように<span class="pn-release-sub">長く押すと押している間だけ透明色になり、離すと元に戻ります。短く押すと今までどおり切り替えたままです</span></li>
+<li>「透明色で描く」が入っている間、ブラシの円の右下に小さな印を出すように</li>
+<li>元に戻す（Ctrl＋Z）で戻れる回数を、環境設定で選べるように<span class="pn-release-sub">環境設定 →「描画」→「性能」の「元に戻せる回数」のスライダーで、30〜200 回（既定 30 回）から選べます</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v134-changed"><h3 class="pn-release-part-title" id="v134-changed">変更点</h3>
+<section class="pn-release-group" aria-labelledby="v134-changed-main"><h4 id="v134-changed-main">AI 連携（MCP）・ブラシ・パディング</h4>
+<ul>
+<li>AI 連携（MCP）を強化し、コマンドを 68 個に増やしました<span class="pn-release-sub">テクスチャの絵を見る・レイヤー操作・選択範囲・フィルター・陰影のベイク・PSD の書き出し・UV 上での線や図形・塗り残しや継ぎ目の確認・影色の案・一括実行・上書きしない写しの保存などを追加しました（フィルター・PSD 書き出しは Standard 以上、陰影のベイクは Pro）</span></li>
+<li>Ctrl＋ドラッグでブラシの大きさ・硬さなどを変えている間、今の値をカーソルのすぐ下に出すように<span class="pn-release-sub">UV の区画・2D キャンバスでも、変えている間は円が押した所に止まります。スタンプは変えている間も画像の見本を出します</span></li>
+<li>先端の角度にマイナスの値（-360〜360°）を入れられるようにし、図形ツールの直線・曲線でカーソルに線の太さの円を出し、［ キーでブラシサイズを 1 まで下げられるようにしました</li>
+<li>「3D でも島の外へパディングまで塗る」を、はじめから入れるようにしました<span class="pn-release-sub">引いた表示で UV の継ぎ目に点線が出るのを防ぎます。図形・グラデーション・スタンプも、3D で塗ったときにこの設定に従います（切っていた人はそのまま）</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v134-fix"><h3 class="pn-release-part-title" id="v134-fix">不具合修正</h3>
+<section class="pn-release-group" aria-labelledby="v134-fixes"><h4 id="v134-fixes">書き出し・ポリゴン塗り・対称・曲線・表示</h4>
+<ul>
+<li>モデルを読み直すと、アルファ抜き（カットアウト・半透明）の設定が元に戻っていた</li>
+<li>折れ線の選択が、UV の区画・2D キャンバスでは投げ縄になっていた</li>
+<li>OBJ で、面の無い辺を持つオブジェクトが読み込まれず消えていた</li>
+<li>半透明の絵を PNG で書き出すとパディングの半透明が濃くなっていた問題と、パディング付きの書き出しで UV の切れ目に線が出ることがあった問題を直しました</li>
+<li>3D の区画のポリゴン塗りで、面の抜けが残る・UV の重なりの切れ目が線に見える・パディングまで塗る設定が効かない問題を直しました</li>
+<li>UV の区画で「対称で描く」を入れて図形・グラデーションを使うと、鏡の側が欠けたり離れた所に点が飛んだりしていた</li>
+<li>図形の曲線の操作まわりを直しました<span class="pn-release-sub">曲げている間の視点移動でずれる・別のセットの上を押すと別セットに塗られる・定規に吸い付く・UV の区画でツールを替えても残る不具合を直しました</span></li>
+<li>Shift＋クリックの直線で 1 点目を打ってから視点を動かすと 1 点目が消える問題・選択範囲の点線が拡大率や位置で消える問題・対称の島選択で隣の島の縁まで選ばれる問題を直しました</li>
+<li>PSD で書き出してほかのソフトで開くと、UV の島のあいだに欠けが見えていた <span class="tier std">Standard</span><span class="pn-release-sub">にじみ（パディング）の分を、いちばん上の「パディング」というレイヤーに入れるようにしました（にじみ「なし」では入りません。ぺたぬり3D で読み込み直すと外れます）</span></li>
+</ul></section>
+</section>
+</article>
+<article class="pn-release" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status released">配布済み</span><p><time datetime="2026-11-22">2026-11-22</time></p></div><p class="pn-release-title">下地混色、ブラシの設定の追加、ペンの書き味と濃さの見直し</p></header>
 <p class="pn-release-summary">筆の下の色と混ぜて塗る「下地混色」と、ブラシの設定の追加（散布・楕円の先端・縁取りペン・紙の質感・色のゆらぎなど）を中心にした更新です。ペンの書き味と濃さも見直しました。とくに書いていない物は全版（Lite・Standard・Pro）で使えます。</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v133-density"><h4 id="v133-density">描き味（濃さ）が変わりました</h4>
 <ul>

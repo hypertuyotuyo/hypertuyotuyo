@@ -85,9 +85,10 @@
     <p class="mn-crumb"><a href="/petanuri/ko">PetaNuri3D</a> / 업데이트 내역</p>
     <h1 class="mn-h1">업데이트 내역</h1>
     <p class="pn-history-lead">새 기능, 그리기 느낌과 조작 개선, 수정한 버그를 정리했습니다.</p>
-    <p class="pn-history-note">BOOTH에서 업데이트할 때 다운로드 파일 이름에 v1.3.3이 표시되어 있는지 확인해 주세요.</p>
+    <p class="pn-history-note">BOOTH에서 업데이트할 때는 다운로드하는 파일 이름이 v1.3.4인지 확인해 주세요.</p>
     <p class="pn-history-note">받은 요청의 대응 현황은 <a class="pn-textlink" href="/petanuri/ko/requests">요청과 대응 현황</a> 페이지에 정리했습니다.</p>
-    <nav class="pn-history-jump" aria-label="버전으로 이동"><a href="#v1-3-3">v1.3.3 <span>최신</span></a>
+    <nav class="pn-history-jump" aria-label="버전으로 이동"><a href="#v1-3-4">v1.3.4 <span>최신</span></a>
+      <a href="#v1-3-3">v1.3.3 <span>배포 완료</span></a>
       <a href="#v1-3-2">v1.3.2 <span>배포 완료</span></a>
       <a href="#v1-3-1">v1.3.1 <span>배포 완료</span></a>
       <a href="#v1-3-0">v1.3.0 <span>배포 완료</span></a>
@@ -102,7 +103,50 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status released">최신</span><p><time datetime="2026-11-22">2026-11-22</time></p></div><p class="pn-release-title">바탕 색 혼합, 브러시 설정 추가, 펜의 필기감과 농도 재검토</p></header>
+  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">최신</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">요청 기능 대응, AI 연동(MCP) 강화, 패딩·폴리곤 채우기·곡선 수정</p></header>
+<p class="pn-release-summary">사용자분들께 받은 요청과 오류 제보에 대한 대응을 중심으로 한 업데이트입니다. 별도 표시가 없는 기능은 모든 에디션(Lite·Standard·Pro)에서 사용할 수 있습니다.</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v134-update"><h4 id="v134-update">업데이트 방법</h4>
+<ul>
+<li>v1.3.0에서는 앱 안에서 자동으로 업데이트할 수 있습니다</li>
+<li>v1.2.1 이전 버전에서는 직접 업데이트해 주세요<span class="pn-release-sub">작업을 저장하고 앱을 닫은 뒤, ZIP을 풀고 안에 있는 setup.exe를 더블 클릭합니다</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v134-new"><h3 class="pn-release-part-title" id="v134-new">새 기능</h3>
+<section class="pn-release-group" aria-labelledby="v134-new-main"><h4 id="v134-new-main">베이크·내보내기·조작·기록</h4>
+<ul>
+<li>베이크 설정을 이름을 붙여 저장할 수 있도록 추가 <span class="tier pro">Pro</span><span class="pn-release-sub">간편 베이크·AO 베이크·부드러운 음영·그림자 베이크 등 베이크 창 맨 위에 &quot;저장된 설정&quot; 칸이 추가되었습니다. 베이크 종류마다 최대 40개까지 저장할 수 있습니다(3D 지정 위치와 텍스처 세트 선택은 저장되지 않습니다).</span></li>
+<li>PNG 내보내기 시 폴더를 별도 이미지로 분리하여 출력할 수 있도록 추가<span class="pn-release-sub">폴더 우클릭 &quot;PNG 내보내기 시 분리 출력&quot;을 켜면 PNG 내보내기 시 해당 폴더 내용만 담긴 이미지(이름_폴더이름.png)가 별도로 출력되며 메인 이미지에는 포함되지 않습니다. 폴더를 숨겨도 출력됩니다.</span></li>
+<li>UV 영역·2D 캔버스에서 Shift를 누른 채 그리면 가로 또는 세로로 곧게 그릴 수 있도록 추가</li>
+<li>변형 도구에서 Shift를 누른 채 이동하면 가로 또는 세로로만 이동하도록 추가</li>
+<li>C 키를 누르고 있는 동안만 &quot;투명 색으로 그리기&quot;를 사용할 수 있도록 추가<span class="pn-release-sub">길게 누르면 누르고 있는 동안만 투명 색이 되고 떼면 원래대로 돌아옵니다. 짧게 누르면 기존처럼 전환이 유지됩니다.</span></li>
+<li>&quot;투명 색으로 그리기&quot;가 켜져 있는 동안 브러시 원 오른쪽 아래에 작은 표시가 나타나도록 추가</li>
+<li>환경 설정에서 실행 취소(Ctrl+Z) 횟수를 선택할 수 있도록 추가<span class="pn-release-sub">환경 설정 → 그리기 → 성능의 &quot;실행 취소 횟수&quot; 슬라이더에서 30~200회(기본 30회)로 설정할 수 있습니다.</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v134-changed"><h3 class="pn-release-part-title" id="v134-changed">변경 사항</h3>
+<section class="pn-release-group" aria-labelledby="v134-changed-main"><h4 id="v134-changed-main">AI 연동(MCP)·브러시·패딩</h4>
+<ul>
+<li>AI 연동(MCP)을 강화하여 명령을 68개로 늘렸습니다<span class="pn-release-sub">텍스처 이미지 확인, 레이어 조작, 선택 영역, 필터, 음영 베이크, PSD 내보내기, UV 선·도형 그리기, 누락·이음새 확인, 그림자 색 제안, 일괄 실행, 덮어쓰지 않는 사본 저장 등을 추가했습니다(필터·PSD 내보내기는 Standard 이상, 음영 베이크는 Pro).</span></li>
+<li>Ctrl+드래그로 브러시 크기·경도 등을 조절하는 동안 현재 값을 커서 바로 아래에 표시하도록 변경<span class="pn-release-sub">UV 영역·2D 캔버스에서도 조절 중에는 원이 누른 위치에 고정되며, 스탬프는 조절 중에도 이미지 미리보기를 표시합니다.</span></li>
+<li>팁 각도에 음수 값(-360~360°)을 입력할 수 있게 하고, 도형 도구의 직선·곡선 커서에 선 굵기 원을 표시하며, [ 키로 브러시 크기를 1까지 낮출 수 있게 했습니다</li>
+<li>&quot;3D에서도 아일랜드 바깥 패딩까지 칠하기&quot;를 기본으로 켜도록 변경했습니다<span class="pn-release-sub">멀리서 볼 때 UV 이음새에 점선이 보이는 것을 방지합니다. 3D에서 도형·그라데이션·스탬프를 쓸 때도 이 설정을 따릅니다(이미 꺼 둔 경우 유지).</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v134-fix"><h3 class="pn-release-part-title" id="v134-fix">버그 수정</h3>
+<section class="pn-release-group" aria-labelledby="v134-fixes"><h4 id="v134-fixes">내보내기·폴리곤 채우기·대칭·곡선·표시</h4>
+<ul>
+<li>모델을 다시 불러오면 알파 컷아웃·반투명 설정이 초기화되던 문제</li>
+<li>UV 영역·2D 캔버스에서 다각형 선택이 올가미 선택으로 동작하던 문제</li>
+<li>OBJ에서 면이 없는 변을 가진 오브젝트가 불러와지지 않고 사라지던 문제</li>
+<li>반투명 그림을 PNG로 내보낼 때 패딩이 진해지던 문제와 패딩 내보내기 시 UV 이음새에 선이 생기던 문제를 수정했습니다</li>
+<li>3D 폴리곤 채우기에서 면이 누락되거나 겹친 UV 경계가 선으로 보이거나 패딩 설정이 적용되지 않던 문제를 수정했습니다</li>
+<li>UV 영역에서 대칭 그리기를 켜고 도형·그라데이션을 쓸 때 반대쪽이 끊기거나 점이 튀던 문제</li>
+<li>도형 곡선 조작 관련 문제를 수정했습니다<span class="pn-release-sub">구부리는 중 시점 이동 시 어긋남, 다른 세트 위 클릭 시 다른 세트에 칠해짐, 자에 달라붙음, UV 영역에서 도구를 바꿔도 남던 문제를 수정했습니다.</span></li>
+<li>Shift+클릭 직선에서 첫 점 이후 시점 이동 시 첫 점이 사라지던 문제, 선택 영역 점선이 사라지던 문제, 대칭 아일랜드 선택 시 인접 아일랜드 테두리까지 선택되던 문제를 수정했습니다</li>
+<li>PSD로 내보내 다른 소프트웨어에서 열 때 UV 아일랜드 사이에 빈틈이 보이던 문제 <span class="tier std">Standard</span><span class="pn-release-sub">패딩 영역을 최상단 &quot;패딩&quot; 레이어로 추가하도록 했습니다(패딩 &quot;없음&quot;일 때는 제외되며, 페타누리3D에서 다시 열면 자동 제거됩니다).</span></li>
+</ul></section>
+</section>
+</article>
+<article class="pn-release" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status released">배포 완료</span><p><time datetime="2026-11-22">2026-11-22</time></p></div><p class="pn-release-title">바탕 색 혼합, 브러시 설정 추가, 펜의 필기감과 농도 재검토</p></header>
 <p class="pn-release-summary">붓 아래의 색과 섞어 칠하는 &quot;바탕 색 혼합&quot;과 브러시 설정 추가(산포·타원 브러시 끝·테두리 펜·종이 질감·색 흔들림 등)를 중심으로 한 업데이트입니다. 펜의 필기감과 농도도 재검토했습니다. 특별히 적지 않은 것은 모든 버전(Lite·Standard·Pro)에서 사용할 수 있습니다.</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v133-density"><h4 id="v133-density">그리는 느낌(농도)이 바뀌었습니다</h4>
 <ul>

@@ -85,9 +85,10 @@
     <p class="mn-crumb"><a href="/petanuri/en">PetaNuri3D</a> / Changelog</p>
     <h1 class="mn-h1">Changelog</h1>
     <p class="pn-history-lead">New features, improvements to painting and controls, and fixed bugs.</p>
-    <p class="pn-history-note">When updating from BOOTH, check that the downloaded file name includes v1.3.3.</p>
+    <p class="pn-history-note">When updating from BOOTH, make sure the downloaded file name shows v1.3.4.</p>
     <p class="pn-history-note">The status of feature requests is listed on the <a class="pn-textlink" href="/petanuri/en/requests">Requests and status</a> page.</p>
-    <nav class="pn-history-jump" aria-label="Jump to version"><a href="#v1-3-3">v1.3.3 <span>Latest</span></a>
+    <nav class="pn-history-jump" aria-label="Jump to version"><a href="#v1-3-4">v1.3.4 <span>Latest</span></a>
+      <a href="#v1-3-3">v1.3.3 <span>Released</span></a>
       <a href="#v1-3-2">v1.3.2 <span>Released</span></a>
       <a href="#v1-3-1">v1.3.1 <span>Released</span></a>
       <a href="#v1-3-0">v1.3.0 <span>Released</span></a>
@@ -102,7 +103,50 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status released">Latest</span><p><time datetime="2026-11-22">2026-11-22</time></p></div><p class="pn-release-title">Underpaint mix, new brush settings, and a review of pen feel and density</p></header>
+  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">Latest</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">User requests, expanded AI integration (MCP), and padding, polygon fill, and curve fixes</p></header>
+<p class="pn-release-summary">This update focuses on user requests and bug reports. Unmarked features work in Lite, Standard, and Pro.</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v134-update"><h4 id="v134-update">How to update</h4>
+<ul>
+<li>From v1.3.0, you can update automatically inside the app</li>
+<li>From v1.2.1 or earlier, please update by hand<span class="pn-release-sub">Save your work, close the app, extract the ZIP, and double-click setup.exe inside it</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v134-new"><h3 class="pn-release-part-title" id="v134-new">New features</h3>
+<section class="pn-release-group" aria-labelledby="v134-new-main"><h4 id="v134-new-main">Bake, export, controls, and history</h4>
+<ul>
+<li>Save bake settings with a name <span class="tier pro">Pro</span><span class="pn-release-sub">A &quot;Saved Settings&quot; row has been added at the top of bake dialogs such as Quick Bake, Bake AO, Soft Shading, and Cast Shadow. Save up to 40 presets per bake type (3D placement points and selected texture sets are not saved).</span></li>
+<li>Export folders as separate images during PNG export<span class="pn-release-sub">Right-click a folder and enable &quot;Export separately on PNG export&quot; to output its contents as Name_FolderName.png while excluding it from the main PNG. Also outputs even when the folder is hidden.</span></li>
+<li>Hold Shift while drawing in the UV pane or 2D canvas to draw straight horizontally or vertically</li>
+<li>Hold Shift while moving with the Transform tool to constrain to horizontal or vertical movement</li>
+<li>Hold C to temporarily draw with transparent color<span class="pn-release-sub">Hold to use transparent color temporarily and release to revert; tap to toggle as before.</span></li>
+<li>Show a small indicator at the bottom-right of the brush ring while drawing with transparent color</li>
+<li>Configure the Undo (Ctrl+Z) history limit in Preferences<span class="pn-release-sub">Use the &quot;Undo limit&quot; slider in Preferences → Painting → Performance to set 30–200 steps (default 30).</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v134-changed"><h3 class="pn-release-part-title" id="v134-changed">Changes</h3>
+<section class="pn-release-group" aria-labelledby="v134-changed-main"><h4 id="v134-changed-main">AI integration (MCP), brush, and padding</h4>
+<ul>
+<li>Expanded AI integration (MCP) to 68 commands<span class="pn-release-sub">Added texture inspection, layer operations, selections, filters, shade baking, PSD export, UV drawing, coverage/seam checks, shade suggestions, batch execution, and non-overwriting project copies (filters and PSD export require Standard+; shade baking requires Pro).</span></li>
+<li>Show the current value right below the cursor while Ctrl+dragging brush settings<span class="pn-release-sub">In the UV pane and 2D canvas, the circle stays where you pressed. Stamps also keep showing their image preview while adjusting.</span></li>
+<li>Allow negative tip angles (-360 to 360°), show a brush-width cursor ring on straight/curve shapes, and let [ lower brush size down to 1</li>
+<li>Enabled &quot;Paint into padding outside islands in 3D&quot; by default<span class="pn-release-sub">Prevents dotted seams when zoomed out. Shapes, gradients, and stamps in 3D now follow this setting as well (preserved if you previously turned it off).</span></li>
+</ul></section>
+</section>
+<section class="pn-release-part" aria-labelledby="v134-fix"><h3 class="pn-release-part-title" id="v134-fix">Bug fixes</h3>
+<section class="pn-release-group" aria-labelledby="v134-fixes"><h4 id="v134-fixes">Export, polygon fill, symmetry, curves, and display</h4>
+<ul>
+<li>Reloading a model reset alpha cutout / translucent settings</li>
+<li>Polyline selection behaved like lasso selection in the UV pane and 2D canvas</li>
+<li>OBJ objects containing loose edges without faces were dropped on import</li>
+<li>Fixed translucent padding darkening on PNG export and seam lines appearing on padded exports</li>
+<li>Fixed missed faces, overlapping-UV seam lines, and ignored 3D padding in 3D polygon fill</li>
+<li>Fixed missing strokes and stray points on the mirrored side when using shapes or gradients with symmetry in the UV pane</li>
+<li>Fixed curve shape interaction issues<span class="pn-release-sub">Fixed offset when moving the camera while bending, painting onto another texture set on click, unwanted ruler snapping, and leftover curve state after switching tools in UV.</span></li>
+<li>Fixed Shift+click line losing the first point after moving the camera, selection marching ants disappearing at certain zoom levels, and symmetric island selection picking neighboring island edges</li>
+<li>Fixed visible gaps between UV islands when opening exported PSD files in other software <span class="tier std">Standard</span><span class="pn-release-sub">Padding is now placed in a top-level &quot;Padding&quot; layer (omitted when padding is None, and automatically stripped when re-importing into PetaNuri3D).</span></li>
+</ul></section>
+</section>
+</article>
+<article class="pn-release" id="v1-3-3" aria-labelledby="v1-3-3-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-3-title">v1.3.3</h2><span class="pn-release-status released">Released</span><p><time datetime="2026-11-22">2026-11-22</time></p></div><p class="pn-release-title">Underpaint mix, new brush settings, and a review of pen feel and density</p></header>
 <p class="pn-release-summary">This update centers on &quot;Underpaint mix&quot;, which paints while mixing with the color under the brush, and new brush settings (scattering, elliptical tips, border pen, paper texture, color jitter and more). Pen feel and density were also reviewed. Unless noted otherwise, features are available in all editions (Lite, Standard, Pro).</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v133-density"><h4 id="v133-density">Painting density has changed</h4>
 <ul>
