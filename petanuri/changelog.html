@@ -85,9 +85,10 @@
     <p class="mn-crumb"><a href="/petanuri">ぺたぬり3D</a> ／ 更新履歴</p>
     <h1 class="mn-h1">更新履歴</h1>
     <p class="pn-history-lead">新しくできること、描き味や操作の改善、直した不具合をまとめています。</p>
-    <p class="pn-history-note">BOOTH から更新するときは、ダウンロードするファイル名が v1.3.4 になっていることを確認してください。</p>
+    <p class="pn-history-note">BOOTH から更新するときは、ダウンロードするファイル名が v1.4.0 になっていることを確認してください。</p>
     <p class="pn-history-note">いただいた要望の対応状況は、<a class="pn-textlink" href="/petanuri/requests">要望と対応状況</a>のページにまとめています。</p>
-    <nav class="pn-history-jump" aria-label="バージョンへ移動"><a href="#v1-3-4">v1.3.4 <span>最新</span></a>
+    <nav class="pn-history-jump" aria-label="バージョンへ移動"><a href="#v1-4-0">v1.4.0 <span>最新</span></a>
+      <a href="#v1-3-4">v1.3.4 <span>配布済み</span></a>
       <a href="#v1-3-3">v1.3.3 <span>配布済み</span></a>
       <a href="#v1-3-2">v1.3.2 <span>配布済み</span></a>
       <a href="#v1-3-1">v1.3.1 <span>配布済み</span></a>
@@ -103,7 +104,36 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">ご要望への対応、AI 連携（MCP）の強化、パディング・ポリゴン塗り・曲線の修正</p></header>
+  <article class="pn-release" id="v1-4-0" aria-labelledby="v1-4-0-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-4-0-title">v1.4.0</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-12-13">2026-12-13</time></p></div><p class="pn-release-title">外部ペイントアプリ連携、Lite 版 PSD 書き出し開放、ハイポリベイク（Pro）、カメラ回転の基準点変更</p></header>
+<p class="pn-release-summary">ほかのペイントアプリとの連携機能、Lite 版での PSD 書き出し開放、ハイポリベイク（Pro）、カメラ回転の基準点変更などを追加した大型アップデートです。とくに書いていない物は全版（Lite・Standard・Pro）で使えます。</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v140-update"><h4 id="v140-update">更新のしかた</h4>
+<ul>
+<li>v1.3.0 からは、アプリの中で自動で更新できます</li>
+<li>v1.2.1 以前からは、手で更新してください<span class="pn-release-sub">作業を保存してアプリを閉じ、ZIP を展開して、中の setup.exe をダブルクリックします</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v140-new"><h3 class="pn-release-part-title" id="v140-new">新機能</h3>
+<section class="pn-release-group" aria-labelledby="v140-new-main"><h4 id="v140-new-main">外部連携・ハイポリベイク・カメラ・塗りつぶし</h4>
+<ul>
+<li>ほかのペイントアプリとの連携機能を追加（Windows・exe 版）<span class="pn-release-sub">レイヤーパネル上部の歯車ボタンから PSD を開けるペイントアプリ（.exe）を設定するとアイコンが点灯し、レイヤー単品（Lite 以上）・フォルダ／全体（Standard 以上）を一時 PSD で外部アプリへ渡して編集・上書き保存で自動反映できます（Ctrl＋Z 1 回で戻せます）。ロック付きの「UVマップ [ref]」と「参考（その他） [ref]」を自動添付し、戻すときに自動除外します</span></li>
+<li>ハイポリベイクを追加 <span class="tier pro">Pro</span><span class="pn-release-sub">フィルター → ベイク →「ハイポリベイク」からハイポリ 3D モデルを追加読み込みし、ノーマルマップ（OpenGL／DirectX）・ハイポリ AO・ハイポリ曲率・高さを WebGL2 GPU でローポリの UV へ焼けます。プリセット保存・PNG 書き出し対応</span></li>
+<li>カメラの回転の基準点を変更して寄れるように<span class="pn-release-sub">「.」キー（またはテンキー「.」）、表示 → 視点、右クリックメニューから選択範囲・UV 島・オブジェクトを回転の中心にして寄れます。環境設定 → 操作 → カメラで対象を選べます</span></li>
+</ul></section></section>
+<section class="pn-release-part" aria-labelledby="v140-chg"><h3 class="pn-release-part-title" id="v140-chg">変更点</h3>
+<section class="pn-release-group" aria-labelledby="v140-chg-main"><h4 id="v140-chg-main">書き出し・選択・塗りつぶし</h4>
+<ul>
+<li>Lite 版でも PSD の書き出しを使えるように開放しました<span class="pn-release-sub">配布物に .petanuri ファイルを同梱して、受け取った側が無料の Lite 版から PSD へ書き出す運用がしやすくなりました（PSD 読み込みは引き続き Standard 以上です）</span></li>
+<li>UV の区画の「面で選択」でも、3D と同じくブラシサイズ（拾う範囲）で複数面をまとめて選択・解除できるようにしました</li>
+<li>塗りつぶし「囲まれた所を塗る」に「隣接する所だけ塗る」オプションを追加しました<span class="pn-release-sub">オフにすると、離れた場所にある同じ色も許容差の範囲でまとめて塗りつぶせます</span></li>
+</ul></section></section>
+<section class="pn-release-part" aria-labelledby="v140-fix"><h3 class="pn-release-part-title" id="v140-fix">不具合の修正</h3>
+<section class="pn-release-group" aria-labelledby="v140-fix-main"><h4 id="v140-fix-main">PSD・グラデーション</h4>
+<ul>
+<li>色相・彩度・明度の調整レイヤーをクリッピングした通常レイヤーで、ぺたぬり3D から直接書き出した PNG と書き出した PSD の色味が異なることがあったのを修正しました</li>
+<li>グラデーションツールやグラデーションマップの色編集欄で、スポイトボタンから画面の色を正しく吸い取れるように修正しました（色選択の横に専用スポイトボタンを追加）</li>
+</ul></section></section>
+</article>
+
+  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">配布済み</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">ご要望への対応、AI 連携（MCP）の強化、パディング・ポリゴン塗り・曲線の修正</p></header>
 <p class="pn-release-summary">利用者の方からいただいたご要望と不具合のご報告への対応を中心にした更新です。とくに書いていない物は全版（Lite・Standard・Pro）で使えます。</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v134-update"><h4 id="v134-update">更新のしかた</h4>
 <ul>

@@ -85,9 +85,10 @@
     <p class="mn-crumb"><a href="/petanuri/zh">PetaNuri3D</a> ／ 更新记录</p>
     <h1 class="mn-h1">更新记录</h1>
     <p class="pn-history-lead">汇总新增功能、绘制手感与操作改进，以及已修复的问题。</p>
-    <p class="pn-history-note">从 BOOTH 更新时，请确认下载的文件名中标有 v1.3.4。</p>
+    <p class="pn-history-note">从 BOOTH 更新时，请确认下载的文件名中标有 v1.4.0。</p>
     <p class="pn-history-note">收到的需求的处理状况汇总在<a class="pn-textlink" href="/petanuri/zh/requests">需求与处理状况</a>页面中。</p>
-    <nav class="pn-history-jump" aria-label="跳转到版本"><a href="#v1-3-4">v1.3.4 <span>最新</span></a>
+    <nav class="pn-history-jump" aria-label="跳转到版本"><a href="#v1-4-0">v1.4.0 <span>最新</span></a>
+      <a href="#v1-3-4">v1.3.4 <span>已发布</span></a>
       <a href="#v1-3-3">v1.3.3 <span>已发布</span></a>
       <a href="#v1-3-2">v1.3.2 <span>已发布</span></a>
       <a href="#v1-3-1">v1.3.1 <span>已发布</span></a>
@@ -103,7 +104,36 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">响应用户需求、强化 AI 联动（MCP），以及修复扩展边距、多边形填充与曲线问题</p></header>
+  <article class="pn-release" id="v1-4-0" aria-labelledby="v1-4-0-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-4-0-title">v1.4.0</h2><span class="pn-release-status released">最新</span><p><time datetime="2026-12-13">2026-12-13</time></p></div><p class="pn-release-title">外部绘画软件联动、Lite 版开放 PSD 导出、高模烘焙（Pro）、相机旋转基准点切换</p></header>
+<p class="pn-release-summary">本次大型更新新增外部绘画软件联动、向 Lite 版开放 PSD 导出、高模烘焙（Pro）以及相机旋转基准点切换等功能。未特别标注的功能在 Lite、Standard、Pro 全部版本中均可使用。</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v140-update"><h4 id="v140-update">更新方法</h4>
+<ul>
+<li>从 v1.3.0 起可在应用内自动更新</li>
+<li>从 v1.2.1 及更早版本请手动更新<span class="pn-release-sub">保存作品并关闭应用后，解压 ZIP 并双击其中的 setup.exe</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v140-new"><h3 class="pn-release-part-title" id="v140-new">新功能</h3>
+<section class="pn-release-group" aria-labelledby="v140-new-main"><h4 id="v140-new-main">外部联动・高模烘焙・相机・填充</h4>
+<ul>
+<li>新增与其他绘画软件的联动功能（Windows exe 版）<span class="pn-release-sub">在图层面板顶部齿轮按钮设置可打开 PSD 的绘画软件（.exe）后，可将单图层（Lite 及以上）或文件夹/全部图层（Standard 及以上）导出为临时 PSD 在外部编辑，保存后自动同步回应用（支持一键撤销），并自动附加/剔除 [ref] 参考图层</span></li>
+<li>新增高模烘焙 <span class="tier pro">Pro</span><span class="pn-release-sub">可通过 滤镜 → 烘焙 →「高模烘焙」载入高模 3D 模型，使用 WebGL2 GPU 将法线贴图（OpenGL/DirectX）、高模 AO、曲率与高度烘焙至低模 UV，支持预设保存与 PNG 导出</span></li>
+<li>支持切换相机旋转基准点并聚焦<span class="pn-release-sub">通过「.」键（或小键盘「.」）、视图 → 视角或右键菜单，可将选区、UV 岛或对象设为相机旋转中心并靠近编辑</span></li>
+</ul></section></section>
+<section class="pn-release-part" aria-labelledby="v140-chg"><h3 class="pn-release-part-title" id="v140-chg">变更内容</h3>
+<section class="pn-release-group" aria-labelledby="v140-chg-main"><h4 id="v140-chg-main">导出・选择・填充</h4>
+<ul>
+<li>向免费 Lite 版开放 PSD 导出功能<span class="pn-release-sub">便于随作品附带 .petanuri 文件，由免费 Lite 版直接导出 PSD（PSD 导入仍为 Standard 及以上）</span></li>
+<li>UV 面板的「按面选择」现已支持像 3D 视图一样按笔刷大小批量选择/取消选择多个面</li>
+<li>填充「填充封闭区域」新增「仅填充相邻区域」选项<span class="pn-release-sub">关闭后可在容差范围内一次性填充整个贴图集中所有相同颜色的区域</span></li>
+</ul></section></section>
+<section class="pn-release-part" aria-labelledby="v140-fix"><h3 class="pn-release-part-title" id="v140-fix">问题修复</h3>
+<section class="pn-release-group" aria-labelledby="v140-fix-main"><h4 id="v140-fix-main">PSD・渐变</h4>
+<ul>
+<li>修复剪贴了色相/饱和度/明度调整图层的普通图层在直接导出 PNG 与导出 PSD 之间出现色差的问题</li>
+<li>修复渐变工具与渐变映射颜色编辑区吸管无响应的问题（在颜色框旁新增专用屏幕吸管按钮）</li>
+</ul></section></section>
+</article>
+
+  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">已发布</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">响应用户需求、强化 AI 联动（MCP），以及修复扩展边距、多边形填充与曲线问题</p></header>
 <p class="pn-release-summary">本次更新主要响应用户提出的功能需求与问题反馈。未特别说明的功能在全部版本（Lite、Standard、Pro）中均可使用。</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v134-update"><h4 id="v134-update">更新方法</h4>
 <ul>

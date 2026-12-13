@@ -85,9 +85,10 @@
     <p class="mn-crumb"><a href="/petanuri/ko">PetaNuri3D</a> / 업데이트 내역</p>
     <h1 class="mn-h1">업데이트 내역</h1>
     <p class="pn-history-lead">새 기능, 그리기 느낌과 조작 개선, 수정한 버그를 정리했습니다.</p>
-    <p class="pn-history-note">BOOTH에서 업데이트할 때는 다운로드하는 파일 이름이 v1.3.4인지 확인해 주세요.</p>
+    <p class="pn-history-note">BOOTH에서 업데이트할 때는 다운로드하는 파일 이름이 v1.4.0인지 확인해 주세요.</p>
     <p class="pn-history-note">받은 요청의 대응 현황은 <a class="pn-textlink" href="/petanuri/ko/requests">요청과 대응 현황</a> 페이지에 정리했습니다.</p>
-    <nav class="pn-history-jump" aria-label="버전으로 이동"><a href="#v1-3-4">v1.3.4 <span>최신</span></a>
+    <nav class="pn-history-jump" aria-label="버전으로 이동"><a href="#v1-4-0">v1.4.0 <span>최신</span></a>
+      <a href="#v1-3-4">v1.3.4 <span>배포 완료</span></a>
       <a href="#v1-3-3">v1.3.3 <span>배포 완료</span></a>
       <a href="#v1-3-2">v1.3.2 <span>배포 완료</span></a>
       <a href="#v1-3-1">v1.3.1 <span>배포 완료</span></a>
@@ -103,7 +104,36 @@
     </nav>
   </header>
 
-  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">최신</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">요청 기능 대응, AI 연동(MCP) 강화, 패딩·폴리곤 채우기·곡선 수정</p></header>
+  <article class="pn-release" id="v1-4-0" aria-labelledby="v1-4-0-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-4-0-title">v1.4.0</h2><span class="pn-release-status released">최신</span><p><time datetime="2026-12-13">2026-12-13</time></p></div><p class="pn-release-title">외부 페인트 앱 연동, Lite 버전 PSD 내보내기 개방, 하이폴리 베이크(Pro), 카메라 회전 기준점 변경</p></header>
+<p class="pn-release-summary">다른 페인트 앱과의 연동 기능, Lite 버전 PSD 내보내기 개방, 하이폴리 베이크(Pro), 카메라 회전 기준점 변경 등을 추가한 대형 업데이트입니다. 별도 표시가 없는 기능은 전 버전(Lite·Standard·Pro)에서 사용할 수 있습니다.</p>
+<section class="pn-release-group pn-release-notice" aria-labelledby="v140-update"><h4 id="v140-update">업데이트 방법</h4>
+<ul>
+<li>v1.3.0부터는 앱 안에서 자동으로 업데이트할 수 있습니다</li>
+<li>v1.2.1 이전 버전에서는 수동으로 업데이트해 주세요<span class="pn-release-sub">작업을 저장하고 앱을 닫은 뒤 ZIP 압축을 풀고 안의 setup.exe를 더블 클릭하세요</span></li>
+</ul></section>
+<section class="pn-release-part" aria-labelledby="v140-new"><h3 class="pn-release-part-title" id="v140-new">새 기능</h3>
+<section class="pn-release-group" aria-labelledby="v140-new-main"><h4 id="v140-new-main">외부 연동·하이폴리 베이크·카메라·채우기</h4>
+<ul>
+<li>다른 페인트 앱과의 연동 기능 추가(Windows·exe 버전)<span class="pn-release-sub">레이어 패널 상단의 톱니바퀴 버튼에서 PSD를 열 수 있는 앱(.exe)을 설정하면, 단일 레이어(Lite 이상) 및 폴더/전체(Standard 이상)를 임시 PSD로 열어 저장 시 자동 반영할 수 있습니다(Ctrl+Z 1회로 복원). [ref] 참고 레이어가 자동 첨부되며 복귀 시 자동 제외됩니다</span></li>
+<li>하이폴리 베이크 추가 <span class="tier pro">Pro</span><span class="pn-release-sub">필터 → 베이크 → 「하이폴리 베이크」에서 하이폴리 3D 모델을 불러와 노멀 맵(OpenGL/DirectX), 하이폴리 AO, 곡률, 높이를 WebGL2 GPU로 로우폴리 UV에 구울 수 있습니다</span></li>
+<li>카메라 회전 기준점 변경 및 포커스 지원<span class="pn-release-sub">「.」 키(또는 숫자패드 「.」), 보기 → 시점, 우클릭 메뉴에서 선택 영역·UV 아일랜드·오브젝트를 회전 중심으로 맞출 수 있습니다</span></li>
+</ul></section></section>
+<section class="pn-release-part" aria-labelledby="v140-chg"><h3 class="pn-release-part-title" id="v140-chg">변경 사항</h3>
+<section class="pn-release-group" aria-labelledby="v140-chg-main"><h4 id="v140-chg-main">내보내기·선택·채우기</h4>
+<ul>
+<li>무료 Lite 버전에서도 PSD 내보내기를 사용할 수 있도록 개방했습니다<span class="pn-release-sub">배포물에 .petanuri 파일을 함께 넣어 무료 Lite 버전에서 PSD로 내보내는 활용이 쉬워졌습니다(PSD 불러오기는 Standard 이상)</span></li>
+<li>UV 영역의 「면으로 선택」에서도 3D와 마찬가지로 브러시 크기로 여러 면을 한 번에 선택·해제할 수 있게 되었습니다</li>
+<li>채우기 「둘러싸인 영역 채우기」에 「인접한 영역만 칠하기」 옵션을 추가했습니다<span class="pn-release-sub">끄면 떨어져 있는 같은 색도 허용 오차 범위 안에서 한 번에 칠할 수 있습니다</span></li>
+</ul></section></section>
+<section class="pn-release-part" aria-labelledby="v140-fix"><h3 class="pn-release-part-title" id="v140-fix">오류 수정</h3>
+<section class="pn-release-group" aria-labelledby="v140-fix-main"><h4 id="v140-fix-main">PSD·그라데이션</h4>
+<ul>
+<li>색조·채도·명도 조정 레이어가 클리핑된 일반 레이어에서 직접 내보낸 PNG와 PSD 색감이 다르던 문제를 수정했습니다</li>
+<li>그라데이션 도구 및 그라데이션 맵 색상 편집란에 전용 스포이드 버튼을 추가해 화면 색상을 정상적으로 추출할 수 있도록 수정했습니다</li>
+</ul></section></section>
+</article>
+
+  <article class="pn-release" id="v1-3-4" aria-labelledby="v1-3-4-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="v1-3-4-title">v1.3.4</h2><span class="pn-release-status released">배포 완료</span><p><time datetime="2026-12-07">2026-12-07</time></p></div><p class="pn-release-title">요청 기능 대응, AI 연동(MCP) 강화, 패딩·폴리곤 채우기·곡선 수정</p></header>
 <p class="pn-release-summary">사용자분들께 받은 요청과 오류 제보에 대한 대응을 중심으로 한 업데이트입니다. 별도 표시가 없는 기능은 모든 에디션(Lite·Standard·Pro)에서 사용할 수 있습니다.</p>
 <section class="pn-release-group pn-release-notice" aria-labelledby="v134-update"><h4 id="v134-update">업데이트 방법</h4>
 <ul>

@@ -85,7 +85,7 @@
     <p class="mn-crumb"><a href="/petanuri/zh">PetaNuri3D</a> ／ 需求与处理状况</p>
     <h1 class="mn-h1">收到的需求与处理状况</h1>
     <p class="pn-history-lead">联系我们之前请先查看。至今收到的需求分为“已支持”“计划支持”“考虑中”“不支持”进行汇总。</p>
-    <p class="pn-history-note">截至 2026-12-07 的内容（最新版本：v1.3.4）。</p>
+    <p class="pn-history-note">截至 2026-12-13 的内容（最新版本：v1.4.0）。</p>
     <nav class="pn-history-jump" aria-label="跳转到分类"><a href="#done">已支持</a>
       <a href="#planned">计划支持 <span>下个版本以后</span></a>
       <a href="#considering">考虑中</a>
@@ -104,6 +104,15 @@
 
   <article class="pn-release" id="done" aria-labelledby="done-title"><header class="pn-release-head"><div class="pn-release-meta"><h2 id="done-title">已支持</h2><span class="pn-release-status released">可用</span></div></header>
 <p class="pn-release-summary">未特别注明的功能在所有版本（Lite・Standard・Pro）中均可使用。详细用法请看使用手册，已修复的问题请看更新记录。</p>
+<section class="pn-release-group" aria-labelledby="done-v140"><h3 id="done-v140">v1.4.0</h3>
+<ul>
+<li>与其他绘画软件联动往返编辑 PSD（Windows exe 版）<span class="pn-release-sub">Lite 支持单图层，Standard 及以上支持文件夹与全部图层</span></li>
+<li>载入高模 3D 模型烘焙到低模的高模烘焙 <span class="tier pro">Pro</span><span class="pn-release-sub">支持法线贴图（OpenGL/DirectX）、高模 AO、曲率、高度 4 种贴图</span></li>
+<li>按部位切换相机旋转基准点（类似 Blender 的「.」键）<span class="pn-release-sub">可通过「.」键或右键菜单以选区、UV 岛或对象为中心旋转并靠近</span></li>
+<li>向免费 Lite 版开放 PSD 导出功能</li>
+<li>UV 面板「按面选择」支持按笔刷大小批量选择与取消选择多个面</li>
+<li>填充工具新增「仅填充相邻区域」选项（关闭后可一键替换贴图集中所有相同颜色）</li>
+</ul></section>
 <section class="pn-release-group" aria-labelledby="done-v134"><h3 id="done-v134">v1.3.4</h3>
 <ul>
 <li>为烘焙设置命名并保存 <span class="tier pro">Pro</span><span class="pn-release-sub">可在各烘焙窗口顶部的“已保存的设置”中按类型保存和调用最多 40 组预设。</span></li>
