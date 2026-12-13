@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ハイポリベイク | ぺたぬり3D マニュアル | はいぱーつよつよ</title>
+  <meta name="description" content="ハイポリの 3D モデルを追加読み込みし、ローポリの UV へノーマルマップ・AO・曲率・高さを一括で焼く機能。3D 重ね表示・拾う範囲・詳しい設定と PNG 保存。VRChat などで使われる 3D アバターや衣装や小物に直接テクスチャを描くペイントツール「ぺたぬり3D」の使い方です。">
+  <link rel="canonical" href="https://hyper-tuyotuyo.com/petanuri/manual/highpoly">
+  <link rel="icon" href="/petanuri/assets/img/brand/icon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/petanuri/assets/img/brand/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/petanuri/assets/css/petanuri.css">
+  <!-- languages:start -->
+  <link rel="alternate" hreflang="ja" href="https://hyper-tuyotuyo.com/petanuri/manual/highpoly">
+  <link rel="alternate" hreflang="en" href="https://hyper-tuyotuyo.com/petanuri/en/manual/highpoly">
+  <link rel="alternate" hreflang="ko" href="https://hyper-tuyotuyo.com/petanuri/ko/manual/highpoly">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hyper-tuyotuyo.com/petanuri/zh/manual/highpoly">
+  <link rel="alternate" hreflang="x-default" href="https://hyper-tuyotuyo.com/petanuri/manual/highpoly">
+  <!-- languages:end -->
+  <!-- seo:start（tools/hypertuyotuyo-site/seo.py が書く。手で直さない） -->
+  <meta property="og:site_name" content="はいぱーつよつよ">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:site" content="@Yak_HyperTYTY">
+  <meta property="og:title" content="ハイポリベイク | ぺたぬり3D マニュアル | はいぱーつよつよ">
+  <meta property="og:description" content="ハイポリの 3D モデルを追加読み込みし、ローポリの UV へノーマルマップ・AO・曲率・高さを一括で焼く機能。3D 重ね表示・拾う範囲・詳しい設定と PNG 保存。VRChat などで使われる 3D アバターや衣装や小物に直接テクスチャを描くペイントツール「ぺたぬり3D」の使い方です。">
+  <meta property="og:url" content="https://hyper-tuyotuyo.com/petanuri/manual/highpoly">
+  <meta property="og:image" content="https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "はいぱーつよつよ",
+     "item": "https://hyper-tuyotuyo.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ぺたぬり3D",
+     "item": "https://hyper-tuyotuyo.com/petanuri"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "マニュアル",
+     "item": "https://hyper-tuyotuyo.com/petanuri/manual"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "ハイポリベイク Pro",
+     "item": "https://hyper-tuyotuyo.com/petanuri/manual/highpoly"
+    }
+   ]
+  },
+  {
+   "@type": "TechArticle",
+   "headline": "ハイポリベイク Pro | ぺたぬり3D マニュアル",
+   "description": "ハイポリの 3D モデルを追加読み込みし、ローポリの UV へノーマルマップ・AO・曲率・高さを一括で焼く機能。3D 重ね表示・拾う範囲・詳しい設定と PNG 保存。VRChat などで使われる 3D アバターや衣装や小物に直接テクスチャを描くペイントツール「ぺたぬり3D」の使い方です。",
+   "url": "https://hyper-tuyotuyo.com/petanuri/manual/highpoly",
+   "inLanguage": "ja",
+   "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
+   "dateModified": "2026-12-10",
+   "about": {
+    "@id": "https://hyper-tuyotuyo.com/petanuri#app",
+    "@type": "SoftwareApplication",
+    "name": "ぺたぬり3D"
+   },
+   "isPartOf": {
+    "@type": "WebPage",
+    "url": "https://hyper-tuyotuyo.com/petanuri/manual",
+    "name": "ぺたぬり3D マニュアル"
+   },
+   "author": {
+    "@id": "https://hyper-tuyotuyo.com/#org"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://hyper-tuyotuyo.com/#org",
+    "name": "はいぱーつよつよ",
+    "alternateName": "Hyper TuyoTuyo",
+    "url": "https://hyper-tuyotuyo.com/",
+    "logo": "https://hyper-tuyotuyo.com/data/hypertuyotuyo.png",
+    "description": "VRChat 向けのアバター・衣装・アバターギミックと、3D ペイントツール「ぺたぬり3D」を作る創作サークル",
+    "sameAs": [
+     "https://hyper-tuyotuyo.booth.pm/",
+     "https://x.com/Yak_HyperTYTY",
+     "https://vrchat.com/home/user/usr_c74f77c0-51f9-4c02-8f21-991cef07ba9d"
+    ]
+   }
+  }
+ ]
+}
+  </script>
+  <!-- seo:end -->
+</head>
+<body class="pn-body">
+<nav class="pn-nav" aria-label="メニュー">
+  <div class="pn-nav-inner">
+    <a href="/" class="pn-nav-logo" aria-label="はいぱーつよつよ トップへ"><img src="/data/hypertuyotuyo.png" alt="はいぱーつよつよ" width="40" height="28"></a>
+    <a href="/petanuri" class="pn-nav-title"><img src="/petanuri/assets/img/brand/logo.svg" alt="ぺたぬり3D" width="90" height="36"></a>
+    <select class="pn-language" aria-label="言語を選ぶ"><option value="ja" data-url="/petanuri/manual/highpoly" selected>日本語</option><option value="en" data-url="/petanuri/en/manual/highpoly">English</option><option value="ko" data-url="/petanuri/ko/manual/highpoly">한국어</option><option value="zh" data-url="/petanuri/zh/manual/highpoly">简体中文</option></select>
+    <button class="pn-burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="pn-links"><span></span><span></span><span></span></button>
+    <ul class="pn-nav-links" id="pn-links">
+      <li><a href="/petanuri">紹介ページ</a></li>
+      <li><a href="/petanuri#gallery">表示例</a></li>
+      <li><a href="/petanuri#features">機能一覧</a></li>
+      <li><a href="/petanuri#price">価格</a></li>
+      <li><a href="/petanuri/manual">マニュアル</a></li>
+      <li><a href="/petanuri/changelog">更新履歴</a></li>
+      <li><a href="/petanuri/requests">要望</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="mn-wrap">
+  <aside class="mn-side has-search" aria-label="マニュアルの目次">
+    <form class="mn-search" role="search" action="/petanuri/manual/search" data-index="/petanuri/assets/data/manual-search.ja.json">
+      <label class="mn-search-label" for="mn-q">マニュアルを検索</label>
+      <div class="mn-search-box"><input id="mn-q" type="search" name="q" placeholder="例：左右対称・筆圧・書き出し" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mn-results"><kbd class="mn-search-key" aria-hidden="true">/</kbd></div>
+      <div class="mn-results" id="mn-results" role="listbox" aria-label="検索の結果" hidden></div>
+    </form>
+    <p class="mn-side-title"><a href="/petanuri/manual">マニュアル</a></p>
+    <button class="mn-toggle" type="button" aria-expanded="false">マニュアルの目次</button>
+    <nav><p class="mn-group">はじめに</p><ul class="mn-plain"><li><a href="/petanuri/manual/first">はじめての方へ</a></li><li><a href="/petanuri/manual/howto">やりたいことから探す</a></li><li><a href="/petanuri/manual/trouble">困ったとき</a></li></ul><p class="mn-group">基本</p><ol><li><a href="/petanuri/manual/start">はじめかた</a></li><li><a href="/petanuri/manual/screen">画面・パネル・環境設定</a></li><li><a href="/petanuri/manual/draw">描く</a></li></ol><p class="mn-group">道具と範囲</p><ol><li><a href="/petanuri/manual/deco">スタンプ・模様・ステッチ</a></li><li><a href="/petanuri/manual/edit">選択範囲・変形・文字</a></li><li><a href="/petanuri/manual/layers">レイヤー</a></li><li><a href="/petanuri/manual/uv">UV と表示範囲</a></li><li><a href="/petanuri/manual/sets">テクスチャセット</a></li></ol><p class="mn-group">仕上げ</p><ol><li><a href="/petanuri/manual/material">lilToon のマテリアル <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/normal">ノーマルマップ（凹凸） <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/ao">AO を焼く <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/highpoly" aria-current="page">ハイポリベイク <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/bake">お手軽ベイク <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/manual/pose">ポーズ・ブレンドシェイプ <span class="tier pro">Pro</span></a></li></ol><p class="mn-group">渡す</p><ol><li><a href="/petanuri/manual/export">書き出し</a></li><li><a href="/petanuri/manual/unity">Unity・AI 連携</a></li></ol><p class="mn-group">調べる</p><ol><li><a href="/petanuri/manual/keys">ショートカット</a></li></ol><ul class="mn-plain"><li><a href="/petanuri/manual/glossary">用語集</a></li></ul><a class="mn-back" href="/petanuri/manual">← マニュアルのトップ</a></nav>
+  </aside>
+  <main class="mn-main">
+    <p class="mn-crumb"><a href="/petanuri">ぺたぬり3D</a> ／ <a href="/petanuri/manual">マニュアル</a> ／ ハイポリベイク</p>
+    <h1 class="mn-h1">ハイポリベイク <span class="tier pro">Pro</span></h1>
+    <p class="mn-intro">ローポリの 3D モデルに、別ファイルのハイポリモデル（高精細な 3D モデル）を重ねて、細かな凹凸や陰影をローポリの UV テクスチャへ一括で焼き込みます。ノーマルマップ・AO・曲率・高さの 4 種類に対応しています。</p>
+    <p class="mn-proof">Pro の機能です。Lite ではメニューに鍵の印が付き、Standard ではメニューに出ません（<a href="/petanuri/manual/start#editions">版のちがい</a>）。</p>
+    <div class="mn-quick"><b>まずはこれだけ</b><ol>
+      <li>ローポリの 3D モデルを開いた状態で、ファイル →「ハイポリモデルを読み込む」（または フィルター → ベイク →「ハイポリベイク」の窓の「追加」）からハイポリモデルを選びます（<a href="#load">くわしく</a>）。</li>
+      <li>3D ビューの半透明の青（3D で重ねて表示）で、位置と大きさが合っているか確かめます（<a href="#load">くわしく</a>）。</li>
+      <li>焼く種類（ノーマルマップ・AO・曲率・高さ）とテクスチャセットを選んで「焼く」を押します（<a href="#bake">くわしく</a>）。</li>
+      <li>焼き終わると各セットへレイヤーが足されます。元に戻す（<kbd>Ctrl</kbd>＋<kbd>Z</kbd>）1 回で全部まとめて戻せます（<a href="#output">くわしく</a>）。</li>
+    </ol></div>
+    <div class="mn-toc"><b>このページの内容</b><ul><li><a href="#load">ハイポリモデルを読み込む</a></li><li><a href="#bake">ハイポリベイクを実行する</a></li><li><a href="#options">拾う範囲・品質・詳しい設定</a></li><li><a href="#output">書き出しと PNG 保存</a></li><li><a href="#trouble">うまく焼けないとき</a></li></ul></div>
+
+    <section class="mn-sec" id="load" data-keywords="ハイポリ ハイポリゴン 高精細 ローポリ スカルプト 追加読み込み 重ね表示 単位 スケール">
+      <h2>ハイポリモデルを読み込む</h2>
+      <p>塗装中のローポリモデルに対して、ベイク用のハイポリモデルを追加で読み込みます。</p>
+      <ol class="mn-steps">
+        <li>あらかじめローポリの 3D モデルを開いておきます。</li>
+        <li>ファイル →「ハイポリモデルを読み込む」を選ぶか、フィルター → ベイク →「ハイポリベイク」を開いて窓の「追加」ボタンを押します。</li>
+        <li>ハイポリの 3D モデル（FBX・glTF・GLB・VRM・OBJ・DAE）を選びます。複数ファイルをまとめて読み込むこともできます。</li>
+        <li>読み込むと 3D ビュー上に半透明の青で重なって表示されます。位置と大きさの合致を確かめます。</li>
+      </ol>
+      <ul class="mn-list">
+        <li>読み込んだハイポリモデルはベイク専用です。塗装用のテクスチャセットは増えず、作業ファイル（.petanuri）にも含まれません。</li>
+        <li>窓の「3D で重ねて表示」で、半透明の青の表示をいつでもオン・オフできます。</li>
+        <li>モデル同士で単位（cm と m など）が 100 倍ずれている場合でも、既定の「大きさの合わせ方：自動」で自動的に単位を揃えて重ねます。</li>
+        <li>一覧の × ボタンで個別に外せます。ローポリモデルを開き直すと、読み込んでいたハイポリモデルも自動で外れます。</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="bake" data-keywords="ノーマルマップ 法線マップ AO 曲率 高さ ハイト キャビティ ベイク 焼き込み 転写">
+      <h2>ハイポリベイクを実行する</h2>
+      <p>1 回の実行で、4 種類のマップをまとめてローポリの UV テクスチャへ焼けます。</p>
+      <ol class="mn-steps">
+        <li>フィルター → ベイク →「ハイポリベイク」を開きます。</li>
+        <li>「焼く種類」で、作りたいマップに印を入れます（複数同時可）。</li>
+        <li>「焼くテクスチャセット」で対象のセットを確認します。必要に応じて「焼くオブジェクトを絞る」で一部のメッシュだけに絞れます。</li>
+        <li>「焼く」を押します。GPU（WebGL2）で計算され、終わると各セットへレイヤーが足されます。</li>
+      </ol>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">焼く種類</th><th scope="col">作られるレイヤーと用途</th></tr></thead><tbody>
+        <tr><td>ノーマルマップ</td><td>「ノーマルマップ」フォルダへ追加されます。ハイポリの細かな凹凸を法線として焼き、3D の表示にもすぐ反映されます（<a href="/petanuri/manual/normal">ノーマルマップ</a>）</td></tr>
+        <tr><td>AO</td><td>「AO（ハイポリ）」（乗算）レイヤーへ追加されます。ハイポリ形状によるくぼみや重なりの影を焼きます</td></tr>
+        <tr><td>曲率（くぼみとふくらみ）</td><td>「曲率（ハイポリ）」（オーバーレイ）レイヤーへ追加されます。くぼみを暗く、出っ張りを明るく焼きます</td></tr>
+        <tr><td>高さ</td><td>「高さ（ハイポリ）」（通常）レイヤーへ追加されます。ローポリ表面とハイポリ表面の高さの差を白黒で焼きます</td></tr>
+      </tbody></table></div>
+      <ul class="mn-list">
+        <li>焼いている間も 3D ビューは動かせます。「キャンセル」で止めると何も変わりません。</li>
+        <li>GPU が使えない環境や、計算の突き合わせが合わない場合は自動で CPU 計算に切り替わります。</li>
+        <li>窓の上部の「保存した設定」から、よく使うパラメータに名前を付けて保存・呼び出しができます。</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="options" data-keywords="押し出し 深さ ケージ 距離 品質 OpenGL DirectX パディング 詳しい設定">
+      <h2>拾う範囲・品質・詳しい設定</h2>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody>
+        <tr><td>外側への押し出し・内側への深さ（cm）</td><td>ローポリ表面から外側・内側へどれだけ離れたハイポリ面まで拾うかを決めます（既定 各 2cm）。凹凸が大きいときは広げます</td></tr>
+        <tr><td>モデルの高さに合わせる</td><td>オン（既定）のとき、身長 1.5m 基準の cm 値をモデルの高さに比例させて自動換算します</td></tr>
+        <tr><td>テクセルの中</td><td>1 テクセルあたりの分割数（1×1・2×2〔既定〕・4×4）。大きいほど縁がなめらかになります</td></tr>
+        <tr><td>AO のレイの数</td><td>AO がオンのときのレイ本数（64〜1024 本、既定 256 本）。多いほど粒が減りますが時間がかかります</td></tr>
+      </tbody></table></div>
+
+      <h3 id="options-detail">詳しい設定</h3>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody>
+        <tr><td>大きさの合わせ方</td><td>自動（既定・単位の違いを自動補正）・そのまま・1/100・100 倍</td></tr>
+        <tr><td>ノーマルの向き</td><td>OpenGL（既定・一般的な上向き）／DirectX（緑チャンネルの上下を反転）</td></tr>
+        <tr><td>面の拾い方</td><td>表面に近い面（既定・ローポリに最も近いハイポリ面を採用）／外側から最初の面</td></tr>
+        <tr><td>角のすき間を防ぐ</td><td>同位置の頂点法線を平均して飛ばし、ハードエッジや UV の切れ目でレイが割れるのを防ぎます（既定オン）</td></tr>
+        <tr><td>裏向きの面も拾う</td><td>表向きの面が見つからないときに、裏向きの面も拾います</td></tr>
+        <tr><td>AO の距離・強さ・コントラスト／曲率コントラスト</td><td>AO の影が届く範囲や濃さ、曲率のコントラストを調整します</td></tr>
+        <tr><td>島の外へ／島の外を全部埋める</td><td>UV 島の外側へのパディング幅と塗り広げ方を決めます</td></tr>
+        <tr><td>計算</td><td>自動（既定・GPU 優先＋自己チェック付き）・GPU・CPU</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="mn-sec" id="output" data-keywords="PNG 保存 書き出し 影AO lilToon アンドゥ 元に戻す">
+      <h2>書き出しと PNG 保存</h2>
+      <ul class="mn-list">
+        <li>「レイヤーに追加する」がオン（既定）のとき、焼いた各マップをテクスチャセットへレイヤーとして追加します。元に戻す（<kbd>Ctrl</kbd>＋<kbd>Z</kbd>）1 回で全セットまとめて戻せます。</li>
+        <li>「lilToon の『影AO』にも書く」を入れると、AO がオンのときに lilToon の影AO フォルダへも追加します（<a href="/petanuri/manual/material#channels">塗る先</a>）。</li>
+        <li>「焼いたら PNG でも保存する」を入れるか、焼き終わった画面の「PNG で保存」を押すと、種類ごとの PNG（<code>&lt;セット名&gt;_Normal.png</code>・<code>_HighAO.png</code>・<code>_Curvature.png</code>・<code>_Height.png</code>）を保存できます。</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="trouble" data-keywords="ずれる 切れる 反映されない 見えない 真っ白 黒い 薄いパーツ">
+      <h2>うまく焼けないとき</h2>
+      <ul class="mn-list mn-trouble">
+        <li><b>ハイポリとローポリの大きさが合わない</b>：「3D で重ねて表示」を見てずれているときは、詳しい設定の「大きさの合わせ方」を 1/100 や 100 倍に切り替えます。</li>
+        <li><b>一部の凹凸が切れたり平らになる</b>：凹凸が「外側への押し出し」「内側への深さ」（既定 2cm）を超えています。5cm〜10cm などに広げます。</li>
+        <li><b>薄いパーツの裏側を拾ってしまう</b>：詳しい設定の「面の拾い方」を「表面に近い面」（既定）にし、押し出しと深さを必要最小限に絞ります。</li>
+        <li><b>3D ビューでノーマルマップの凹凸が見えない</b>：表示の形式が「塗った色のまま」だと光が当たりません。表示 → 表示の形式 →「陰影（凸凹が分かる）」または「仕上がり」に切り替えて確認します。</li>
+        <li><b>高さレイヤーで下の色が隠れる</b>：「高さ（ハイポリ）」は通常合成の不透明レイヤーとして一番上に足されます。色やノーマルの見た目を確認するときは、レイヤーの目のアイコンで非表示にします。</li>
+      </ul>
+    </section>
+
+    <div class="mn-related"><b>関連するページ</b><ul><li><a href="/petanuri/manual/ao">AO を焼く</a></li><li><a href="/petanuri/manual/normal">ノーマルマップ（凹凸）</a></li><li><a href="/petanuri/manual/bake">お手軽ベイク</a></li><li><a href="/petanuri/manual/export">書き出し</a></li></ul></div>
+    <nav class="mn-pager" aria-label="前後のページ"><a class="prev" href="/petanuri/manual/ao"><small>← 前へ</small>AO を焼く</a><a class="next" href="/petanuri/manual/bake"><small>次へ →</small>お手軽ベイク</a></nav>
+  </main>
+</div>
+<footer class="pn-footer">
+  <div class="pn-footer-inner">
+    <a href="/"><img src="/data/hypertuyotuyo.png" alt="はいぱーつよつよ" width="49" height="34"></a>
+    <nav aria-label="フッター">
+      <a href="/">はいぱーつよつよ トップ</a>
+      <a href="/petanuri">ぺたぬり3D</a>
+      <a href="/petanuri/manual">マニュアル</a>
+      <a href="https://x.com/Yak_HyperTYTY" target="_blank" rel="noopener">X（@Yak_HyperTYTY）</a>
+      <a href="/petanuri/changelog">更新履歴</a>
+      <a href="/petanuri/requests">要望と対応状況</a>
+      <a href="/petanuri/terms">ツール利用規約</a>
+    </nav>
+    <p>© はいぱーつよつよ All rights reserved.</p>
+  </div>
+</footer>
+<script src="/petanuri/assets/js/petanuri.js"></script>
+<script src="/petanuri/assets/js/manual-search.js" defer></script>
+</body>
+</html>

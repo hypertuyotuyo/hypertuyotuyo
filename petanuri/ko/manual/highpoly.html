@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ko" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>하이폴리 베이크 | PetaNuri3D 매뉴얼 | Hyper TuyoTuyo</title>
+  <meta name="description" content="하이폴리 3D 모델을 추가로 불러와 로우폴리 UV에 노멀 맵·AO·곡률·높이를 한 번에 굽는 기능. 3D 겹쳐 표시·탐색 범위·상세 설정과 PNG 저장.">
+  <link rel="canonical" href="https://hyper-tuyotuyo.com/petanuri/ko/manual/highpoly">
+  <link rel="icon" href="/petanuri/assets/img/brand/icon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/petanuri/assets/img/brand/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/petanuri/assets/css/petanuri.css">
+  <!-- languages:start -->
+  <link rel="alternate" hreflang="ja" href="https://hyper-tuyotuyo.com/petanuri/manual/highpoly">
+  <link rel="alternate" hreflang="en" href="https://hyper-tuyotuyo.com/petanuri/en/manual/highpoly">
+  <link rel="alternate" hreflang="ko" href="https://hyper-tuyotuyo.com/petanuri/ko/manual/highpoly">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hyper-tuyotuyo.com/petanuri/zh/manual/highpoly">
+  <link rel="alternate" hreflang="x-default" href="https://hyper-tuyotuyo.com/petanuri/manual/highpoly">
+  <!-- languages:end -->
+  <!-- seo:start（tools/hypertuyotuyo-site/seo.py が書く。手で直さない） -->
+  <meta property="og:site_name" content="はいぱーつよつよ">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:site" content="@Yak_HyperTYTY">
+  <meta property="og:title" content="하이폴리 베이크 | PetaNuri3D 매뉴얼 | Hyper TuyoTuyo">
+  <meta property="og:description" content="하이폴리 3D 모델을 추가로 불러와 로우폴리 UV에 노멀 맵·AO·곡률·높이를 한 번에 굽는 기능. 3D 겹쳐 표시·탐색 범위·상세 설정과 PNG 저장.">
+  <meta property="og:url" content="https://hyper-tuyotuyo.com/petanuri/ko/manual/highpoly">
+  <meta property="og:image" content="https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Hyper TuyoTuyo",
+     "item": "https://hyper-tuyotuyo.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PetaNuri3D",
+     "item": "https://hyper-tuyotuyo.com/petanuri/ko"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "매뉴얼",
+     "item": "https://hyper-tuyotuyo.com/petanuri/ko/manual"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "하이폴리 베이크 Pro",
+     "item": "https://hyper-tuyotuyo.com/petanuri/ko/manual/highpoly"
+    }
+   ]
+  },
+  {
+   "@type": "TechArticle",
+   "headline": "하이폴리 베이크 Pro | PetaNuri3D 매뉴얼",
+   "description": "하이폴리 3D 모델을 추가로 불러와 로우폴리 UV에 노멀 맵·AO·곡률·높이를 한 번에 굽는 기능. 3D 겹쳐 표시·탐색 범위·상세 설정과 PNG 저장.",
+   "url": "https://hyper-tuyotuyo.com/petanuri/ko/manual/highpoly",
+   "inLanguage": "ko",
+   "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
+   "dateModified": "2026-12-10",
+   "about": {
+    "@id": "https://hyper-tuyotuyo.com/petanuri#app",
+    "@type": "SoftwareApplication",
+    "name": "PetaNuri3D"
+   },
+   "isPartOf": {
+    "@type": "WebPage",
+    "url": "https://hyper-tuyotuyo.com/petanuri/ko/manual",
+    "name": "PetaNuri3D 매뉴얼"
+   },
+   "author": {
+    "@id": "https://hyper-tuyotuyo.com/#org"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://hyper-tuyotuyo.com/#org",
+    "name": "はいぱーつよつよ",
+    "alternateName": "Hyper TuyoTuyo",
+    "url": "https://hyper-tuyotuyo.com/",
+    "logo": "https://hyper-tuyotuyo.com/data/hypertuyotuyo.png",
+    "description": "VRChat 向けのアバター・衣装・アバターギミックと、3D ペイントツール「ぺたぬり3D」を作る創作サークル",
+    "sameAs": [
+     "https://hyper-tuyotuyo.booth.pm/",
+     "https://x.com/Yak_HyperTYTY",
+     "https://vrchat.com/home/user/usr_c74f77c0-51f9-4c02-8f21-991cef07ba9d"
+    ]
+   }
+  }
+ ]
+}
+  </script>
+  <!-- seo:end -->
+</head>
+<body class="pn-body">
+<nav class="pn-nav" aria-label="메뉴">
+  <div class="pn-nav-inner">
+    <a href="/" class="pn-nav-logo" aria-label="하이퍼 츠요츠요 홈으로"><img src="/data/hypertuyotuyo.png" alt="하이퍼 츠요츠요" width="40" height="28"></a>
+    <a href="/petanuri/ko" class="pn-nav-title"><img src="/petanuri/assets/img/brand/logo.svg" alt="PetaNuri3D" width="90" height="36"></a>
+    <select class="pn-language" aria-label="언어 선택"><option value="ja" data-url="/petanuri/manual/highpoly">日本語</option><option value="en" data-url="/petanuri/en/manual/highpoly">English</option><option value="ko" data-url="/petanuri/ko/manual/highpoly" selected>한국어</option><option value="zh" data-url="/petanuri/zh/manual/highpoly">简体中文</option></select>
+    <button class="pn-burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="pn-links"><span></span><span></span><span></span></button>
+    <ul class="pn-nav-links" id="pn-links">
+      <li><a href="/petanuri/ko">소개 페이지</a></li>
+      <li><a href="/petanuri/ko#gallery">표시 예시</a></li>
+      <li><a href="/petanuri/ko#features">기능 목록</a></li>
+      <li><a href="/petanuri/ko#price">가격</a></li>
+      <li><a href="/petanuri/ko/manual">매뉴얼</a></li>
+      <li><a href="/petanuri/ko/changelog">업데이트 내역</a></li>
+      <li><a href="/petanuri/ko/requests">요청</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="mn-wrap">
+  <aside class="mn-side has-search" aria-label="매뉴얼 목차">
+    <form class="mn-search" role="search" action="/petanuri/ko/manual/search" data-index="/petanuri/assets/data/manual-search.ko.json">
+      <label class="mn-search-label" for="mn-q">매뉴얼 검색</label>
+      <div class="mn-search-box"><input id="mn-q" type="search" name="q" placeholder="예: 좌우 대칭, 필압, 내보내기" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mn-results"><kbd class="mn-search-key" aria-hidden="true">/</kbd></div>
+      <div class="mn-results" id="mn-results" role="listbox" aria-label="검색 결과" hidden></div>
+    </form>
+    <p class="mn-side-title"><a href="/petanuri/ko/manual">매뉴얼</a></p>
+    <button class="mn-toggle" type="button" aria-expanded="false">매뉴얼 목차</button>
+    <nav><p class="mn-group">처음에</p><ul class="mn-plain"><li><a href="/petanuri/ko/manual/first">처음 사용하는 분께</a></li><li><a href="/petanuri/ko/manual/howto">하고 싶은 일로 찾기</a></li><li><a href="/petanuri/ko/manual/trouble">문제가 생겼을 때</a></li></ul><p class="mn-group">기본</p><ol><li><a href="/petanuri/ko/manual/start">시작 방법</a></li><li><a href="/petanuri/ko/manual/screen">화면·패널·환경 설정</a></li><li><a href="/petanuri/ko/manual/draw">그리기</a></li></ol><p class="mn-group">도구와 범위</p><ol><li><a href="/petanuri/ko/manual/deco">스탬프·무늬·스티치</a></li><li><a href="/petanuri/ko/manual/edit">선택 범위·변형·텍스트</a></li><li><a href="/petanuri/ko/manual/layers">레이어</a></li><li><a href="/petanuri/ko/manual/uv">UV와 표시 범위</a></li><li><a href="/petanuri/ko/manual/sets">텍스처 세트</a></li></ol><p class="mn-group">마무리</p><ol><li><a href="/petanuri/ko/manual/material">lilToon 머티리얼 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/ko/manual/normal">노멀 맵(요철) <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/ko/manual/ao">AO 굽기 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/ko/manual/highpoly" aria-current="page">하이폴리 베이크 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/ko/manual/bake">간편 베이크 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/ko/manual/pose">포즈·블렌드 셰이프 <span class="tier pro">Pro</span></a></li></ol><p class="mn-group">내보내기와 연동</p><ol><li><a href="/petanuri/ko/manual/export">내보내기</a></li><li><a href="/petanuri/ko/manual/unity">Unity·AI 연동</a></li></ol><p class="mn-group">찾아보기</p><ol><li><a href="/petanuri/ko/manual/keys">단축키</a></li></ol><ul class="mn-plain"><li><a href="/petanuri/ko/manual/glossary">용어집</a></li></ul><a class="mn-back" href="/petanuri/ko/manual">← 매뉴얼 홈</a></nav>
+  </aside>
+  <main class="mn-main">
+    <p class="mn-crumb"><a href="/petanuri/ko">PetaNuri3D</a> / <a href="/petanuri/ko/manual">매뉴얼</a> / 하이폴리 베이크</p>
+    <h1 class="mn-h1">하이폴리 베이크 <span class="tier pro">Pro</span></h1>
+    <p class="mn-intro">로우폴리 3D 모델에 별도 파일의 하이폴리 모델(고정밀 3D 모델)을 겹쳐, 세밀한 요철과 음영을 로우폴리 UV 텍스처로 한 번에 굽습니다. 노멀 맵·AO·곡률·높이 4종을 지원합니다.</p>
+    <p class="mn-proof mn-ui-note">스크린샷은 일본어 인터페이스입니다. 본문의 메뉴 이름은 선택한 앱 언어에 맞춰 안내합니다.</p>
+    <p class="mn-proof">Pro 전용 기능입니다. Lite에서는 메뉴에 자물쇠 표시가 붙고, Standard에서는 메뉴에 표시되지 않습니다(<a href="/petanuri/ko/manual/start#editions">에디션 차이</a>).</p>
+    <div class="mn-quick"><b>먼저 이것만</b><ol>
+      <li>로우폴리 3D 모델을 연 상태에서 파일 → "하이폴리 모델 불러오기"(또는 필터 → 베이크 → "하이폴리 베이크" 창의 "추가")로 하이폴리 모델을 선택합니다(<a href="#load">자세히</a>).</li>
+      <li>3D 뷰의 반투명 파란색 표시("3D에서 겹쳐 표시")로 위치와 크기가 맞는지 확인합니다(<a href="#load">자세히</a>).</li>
+      <li>구울 종류(노멀 맵·AO·곡률·높이)와 텍스처 세트를 선택하고 "굽기"를 누릅니다(<a href="#bake">자세히</a>).</li>
+      <li>완료되면 각 세트에 레이어가 추가되며, 실행 취소(<kbd>Ctrl</kbd>+<kbd>Z</kbd>) 1회로 모두 되돌릴 수 있습니다(<a href="#output">자세히</a>).</li>
+    </ol></div>
+    <div class="mn-toc"><b>이 페이지의 내용</b><ul><li><a href="#load">하이폴리 모델 불러오기</a></li><li><a href="#bake">하이폴리 베이크 실행하기</a></li><li><a href="#options">탐색 범위·품질·상세 설정</a></li><li><a href="#output">내보내기와 PNG 저장</a></li><li><a href="#trouble">잘 구워지지 않을 때</a></li></ul></div>
+
+    <section class="mn-sec" id="load" data-keywords="하이폴리 고정밀 로우폴리 스컬프팅 겹쳐표시 단위 스케일">
+      <h2>하이폴리 모델 불러오기</h2>
+      <p>작업 중인 로우폴리 모델에 베이크용 하이폴리 모델을 추가로 불러옵니다.</p>
+      <ol class="mn-steps">
+        <li>먼저 로우폴리 3D 모델을 엽니다.</li>
+        <li>파일 → "하이폴리 모델 불러오기"를 선택하거나, 필터 → 베이크 → "하이폴리 베이크" 창에서 "추가" 버튼을 누릅니다.</li>
+        <li>하이폴리 3D 모델(FBX·glTF·GLB·VRM·OBJ·DAE)을 선택합니다. 여러 파일을 함께 불러올 수도 있습니다.</li>
+        <li>불러오면 3D 뷰에 반투명 파란색으로 겹쳐 표시되므로 위치와 크기를 확인합니다.</li>
+      </ol>
+      <ul class="mn-list">
+        <li>불러온 하이폴리 모델은 베이크 전용이며, 페인트용 텍스처 세트가 늘어나지 않고 작업 파일(.petanuri)에도 저장되지 않습니다.</li>
+        <li>창의 "3D에서 겹쳐 표시"로 파란색 겹침 표시를 언제든 켜고 끌 수 있습니다.</li>
+        <li>모델 간 단위(cm와 m 등)가 100배 차이 나더라도 기본값 "크기 맞춤: 자동"으로 자동 보정됩니다.</li>
+        <li>목록의 × 버튼으로 개별 제거할 수 있으며, 로우폴리 모델을 다시 열면 자동으로 비워집니다.</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="bake" data-keywords="노멀맵 법선맵 AO 곡률 높이 베이크 굽기 전사">
+      <h2>하이폴리 베이크 실행하기</h2>
+      <p>한 번의 실행으로 4종류의 맵을 로우폴리 UV 텍스처에 동시에 구울 수 있습니다.</p>
+      <ol class="mn-steps">
+        <li>필터 → 베이크 → "하이폴리 베이크"를 엽니다.</li>
+        <li>"구울 종류"에서 원하는 맵을 선택합니다(복수 선택 가능).</li>
+        <li>"구울 텍스처 세트"에서 대상 세트를 확인하고, 필요 시 "구울 오브젝트 제한"으로 일부 메시만 지정합니다.</li>
+        <li>"굽기"를 누르면 WebGL2 GPU로 계산되어 각 세트에 레이어가 추가됩니다.</li>
+      </ol>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">구울 종류</th><th scope="col">생성되는 레이어와 용도</th></tr></thead><tbody>
+        <tr><td>노멀 맵</td><td>"노멀 맵" 폴더에 추가됩니다. 하이폴리의 세밀한 요철을 법선으로 구워 3D 표시에 즉시 반영됩니다(<a href="/petanuri/ko/manual/normal">노멀 맵</a>)</td></tr>
+        <tr><td>AO</td><td>"AO(하이폴리)"(곱하기) 레이어로 추가됩니다. 하이폴리 형상의 틈과 겹침에 의한 그림자를 굽습니다</td></tr>
+        <tr><td>곡률(오목과 볼록)</td><td>"곡률(하이폴리)"(오버레이) 레이어로 추가됩니다. 오목한 곳은 어둡게, 돌출된 곳은 밝게 굽습니다</td></tr>
+        <tr><td>높이</td><td>"높이(하이폴리)"(보통) 레이어로 추가됩니다. 로우폴리와 하이폴리 표면의 높이 차이를 흑백으로 굽습니다</td></tr>
+      </tbody></table></div>
+      <ul class="mn-list">
+        <li>굽는 동안에도 3D 뷰를 조작할 수 있으며, "취소"하면 아무것도 바뀌지 않습니다.</li>
+        <li>GPU를 사용할 수 없거나 자체 검증이 맞지 않으면 자동으로 CPU 계산으로 전환됩니다.</li>
+        <li>창 상단의 "저장된 설정"에서 자주 쓰는 값을 프리셋으로 저장·불러오기할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="options" data-keywords="돌출 깊이 케이지 거리 품질 OpenGL DirectX 패딩 상세설정">
+      <h2>탐색 범위·품질·상세 설정</h2>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead><tbody>
+        <tr><td>바깥쪽 돌출·안쪽 깊이(cm)</td><td>로우폴리 표면에서 바깥·안쪽으로 얼마나 떨어진 하이폴리 면까지 탐색할지 정합니다(기본 각 2cm)</td></tr>
+        <tr><td>모델 높이에 맞추기</td><td>켜짐(기본)일 때 키 1.5m 기준의 cm 값을 모델 높이에 비례해 자동 환산합니다</td></tr>
+        <tr><td>텍셀 내부</td><td>1텍셀당 분할 수(1×1·2×2[기본]·4×4). 클수록 경계가 부드러워집니다</td></tr>
+        <tr><td>AO 레이 수</td><td>AO 사용 시 레이 수(64~1024, 기본 256). 많을수록 노이즈가 줄어듭니다</td></tr>
+      </tbody></table></div>
+
+      <h3 id="options-detail">상세 설정</h3>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead><tbody>
+        <tr><td>크기 맞춤</td><td>자동(기본·단위 차이 자동 보정)·그대로·1/100·100배</td></tr>
+        <tr><td>노멀 방향</td><td>OpenGL(기본·일반 상향) / DirectX(초록 채널 상하 반전)</td></tr>
+        <tr><td>면 선택 방식</td><td>표면에 가까운 면(기본) / 바깥에서 첫 번째 면</td></tr>
+        <tr><td>모서리 틈 방지</td><td>같은 위치의 버텍스 법선을 평균해 하드 에지나 UV 경계에서 레이가 갈라지는 것을 막습니다(기본 켜짐)</td></tr>
+        <tr><td>뒷면도 포함</td><td>앞면을 찾지 못했을 때 뒷면 하이폴리 면도 탐색합니다</td></tr>
+        <tr><td>AO 거리·강도·대비 / 곡률 대비</td><td>AO 그림자 범위·농도와 곡률 대비를 조절합니다</td></tr>
+        <tr><td>섬 바깥으로 / 섬 바깥 모두 채우기</td><td>UV 섬 바깥쪽 패딩 폭과 채우기 방식을 설정합니다</td></tr>
+        <tr><td>계산</td><td>자동(기본·GPU 우선+자체 검증)·GPU·CPU</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="mn-sec" id="output" data-keywords="PNG 저장 내보내기 그림자AO lilToon 실행취소">
+      <h2>내보내기와 PNG 저장</h2>
+      <ul class="mn-list">
+        <li>"레이어에 추가"(기본 켜짐)를 켜면 모든 세트의 결과가 실행 취소(<kbd>Ctrl</kbd>+<kbd>Z</kbd>) 1회로 되돌릴 수 있는 레이어로 추가됩니다.</li>
+        <li>"lilToon의 '그림자 AO'에도 기록"을 켜면 AO 사용 시 lilToon 그림자 AO 폴더에도 추가됩니다(<a href="/petanuri/ko/manual/material#channels">그릴 대상</a>).</li>
+        <li>"구운 후 PNG로도 저장"을 켜거나 완료 화면의 "PNG로 저장"을 누르면 종류별 PNG(<code>&lt;세트명&gt;_Normal.png</code>·<code>_HighAO.png</code>·<code>_Curvature.png</code>·<code>_Height.png</code>)를 저장할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="trouble" data-keywords="어긋남 잘림 안보임 얇은파츠">
+      <h2>잘 구워지지 않을 때</h2>
+      <ul class="mn-list mn-trouble">
+        <li><b>하이폴리와 로우폴리 크기가 맞지 않음</b>: "3D에서 겹쳐 표시"를 보고 어긋난 경우 상세 설정의 "크기 맞춤"을 1/100 또는 100배로 바꿔 보세요.</li>
+        <li><b>요철 일부가 잘리거나 평평함</b>: 요철이 기본 2cm 범위를 넘었습니다. "바깥쪽 돌출""안쪽 깊이"를 5~10cm 등으로 늘려 보세요.</li>
+        <li><b>얇은 파츠에서 반대쪽 면이 찍힘</b>: 상세 설정의 "면 선택 방식"을 "표면에 가까운 면"(기본)으로 두고 돌출·깊이를 최소한으로 줄여 보세요.</li>
+        <li><b>3D 뷰에서 노멀 맵 요철이 안 보임</b>: "칠한 색 그대로" 표시에서는 빛이 닿지 않습니다. 표시 → 표시 형식 → "음영(요철 확인)" 또는 "마무리"로 전환해 확인하세요.</li>
+        <li><b>높이 레이어가 아래 색을 가림</b>: "높이(하이폴리)"는 불투명 보통 레이어로 맨 위에 추가됩니다. 색과 노멀을 볼 때는 눈 아이콘으로 숨기세요.</li>
+      </ul>
+    </section>
+
+    <div class="mn-related"><b>관련 페이지</b><ul><li><a href="/petanuri/ko/manual/ao">AO 굽기</a></li><li><a href="/petanuri/ko/manual/normal">노멀 맵(요철)</a></li><li><a href="/petanuri/ko/manual/bake">간편 베이크</a></li><li><a href="/petanuri/ko/manual/export">내보내기</a></li></ul></div>
+    <nav class="mn-pager" aria-label="이전·다음 페이지"><a class="prev" href="/petanuri/ko/manual/ao"><small>← 이전</small>AO 굽기</a><a class="next" href="/petanuri/ko/manual/bake"><small>다음 →</small>간편 베이크</a></nav>
+  </main>
+</div>
+<footer class="pn-footer">
+  <div class="pn-footer-inner">
+    <a href="/"><img src="/data/hypertuyotuyo.png" alt="하이퍼 츠요츠요" width="49" height="34"></a>
+    <nav aria-label="푸터">
+      <a href="/">하이퍼 츠요츠요 홈</a>
+      <a href="/petanuri/ko">PetaNuri3D</a>
+      <a href="/petanuri/ko/manual">매뉴얼</a>
+      <a href="https://x.com/Yak_HyperTYTY" target="_blank" rel="noopener">X(@Yak_HyperTYTY)</a>
+      <a href="/petanuri/ko/changelog">업데이트 내역</a>
+      <a href="/petanuri/ko/requests">요청과 대응 현황</a>
+      <a href="/petanuri/terms">이용약관 (일본어)</a>
+    </nav>
+    <p>© 하이퍼 츠요츠요 All rights reserved.</p>
+  </div>
+</footer>
+<script src="/petanuri/assets/js/petanuri.js"></script>
+<script src="/petanuri/assets/js/manual-search.js" defer></script>
+</body>
+</html>

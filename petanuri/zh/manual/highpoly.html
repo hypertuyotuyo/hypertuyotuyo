@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高模烘焙 | PetaNuri3D 使用手册 | Hyper TuyoTuyo</title>
+  <meta name="description" content="额外载入高模 3D 模型，将法线贴图、AO、曲率与高度一次性烘焙到低模 UV。包含 3D 叠加显示、拾取范围、高级设置与 PNG 保存。">
+  <link rel="canonical" href="https://hyper-tuyotuyo.com/petanuri/zh/manual/highpoly">
+  <link rel="icon" href="/petanuri/assets/img/brand/icon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/petanuri/assets/img/brand/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/petanuri/assets/css/petanuri.css">
+  <!-- languages:start -->
+  <link rel="alternate" hreflang="ja" href="https://hyper-tuyotuyo.com/petanuri/manual/highpoly">
+  <link rel="alternate" hreflang="en" href="https://hyper-tuyotuyo.com/petanuri/en/manual/highpoly">
+  <link rel="alternate" hreflang="ko" href="https://hyper-tuyotuyo.com/petanuri/ko/manual/highpoly">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hyper-tuyotuyo.com/petanuri/zh/manual/highpoly">
+  <link rel="alternate" hreflang="x-default" href="https://hyper-tuyotuyo.com/petanuri/manual/highpoly">
+  <!-- languages:end -->
+  <!-- seo:start（tools/hypertuyotuyo-site/seo.py が書く。手で直さない） -->
+  <meta property="og:site_name" content="はいぱーつよつよ">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:site" content="@Yak_HyperTYTY">
+  <meta property="og:title" content="高模烘焙 | PetaNuri3D 使用手册 | Hyper TuyoTuyo">
+  <meta property="og:description" content="额外载入高模 3D 模型，将法线贴图、AO、曲率与高度一次性烘焙到低模 UV。包含 3D 叠加显示、拾取范围、高级设置与 PNG 保存。">
+  <meta property="og:url" content="https://hyper-tuyotuyo.com/petanuri/zh/manual/highpoly">
+  <meta property="og:image" content="https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Hyper TuyoTuyo",
+     "item": "https://hyper-tuyotuyo.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PetaNuri3D",
+     "item": "https://hyper-tuyotuyo.com/petanuri/zh"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "使用手册",
+     "item": "https://hyper-tuyotuyo.com/petanuri/zh/manual"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "高模烘焙 Pro",
+     "item": "https://hyper-tuyotuyo.com/petanuri/zh/manual/highpoly"
+    }
+   ]
+  },
+  {
+   "@type": "TechArticle",
+   "headline": "高模烘焙 Pro | PetaNuri3D 使用手册",
+   "description": "额外载入高模 3D 模型，将法线贴图、AO、曲率与高度一次性烘焙到低模 UV。包含 3D 叠加显示、拾取范围、高级设置与 PNG 保存。",
+   "url": "https://hyper-tuyotuyo.com/petanuri/zh/manual/highpoly",
+   "inLanguage": "zh-Hans",
+   "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
+   "dateModified": "2026-12-10",
+   "about": {
+    "@id": "https://hyper-tuyotuyo.com/petanuri#app",
+    "@type": "SoftwareApplication",
+    "name": "PetaNuri3D"
+   },
+   "isPartOf": {
+    "@type": "WebPage",
+    "url": "https://hyper-tuyotuyo.com/petanuri/zh/manual",
+    "name": "PetaNuri3D 使用手册"
+   },
+   "author": {
+    "@id": "https://hyper-tuyotuyo.com/#org"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://hyper-tuyotuyo.com/#org",
+    "name": "はいぱーつよつよ",
+    "alternateName": "Hyper TuyoTuyo",
+    "url": "https://hyper-tuyotuyo.com/",
+    "logo": "https://hyper-tuyotuyo.com/data/hypertuyotuyo.png",
+    "description": "VRChat 向けのアバター・衣装・アバターギミックと、3D ペイントツール「ぺたぬり3D」を作る創作サークル",
+    "sameAs": [
+     "https://hyper-tuyotuyo.booth.pm/",
+     "https://x.com/Yak_HyperTYTY",
+     "https://vrchat.com/home/user/usr_c74f77c0-51f9-4c02-8f21-991cef07ba9d"
+    ]
+   }
+  }
+ ]
+}
+  </script>
+  <!-- seo:end -->
+</head>
+<body class="pn-body">
+<nav class="pn-nav" aria-label="菜单">
+  <div class="pn-nav-inner">
+    <a href="/" class="pn-nav-logo" aria-label="返回 HYPERtuyotuyo 首页"><img src="/data/hypertuyotuyo.png" alt="HYPERtuyotuyo" width="40" height="28"></a>
+    <a href="/petanuri/zh" class="pn-nav-title"><img src="/petanuri/assets/img/brand/logo.svg" alt="PetaNuri3D" width="90" height="36"></a>
+    <select class="pn-language" aria-label="选择语言"><option value="ja" data-url="/petanuri/manual/highpoly">日本語</option><option value="en" data-url="/petanuri/en/manual/highpoly">English</option><option value="ko" data-url="/petanuri/ko/manual/highpoly">한국어</option><option value="zh" data-url="/petanuri/zh/manual/highpoly" selected>简体中文</option></select>
+    <button class="pn-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="pn-links"><span></span><span></span><span></span></button>
+    <ul class="pn-nav-links" id="pn-links">
+      <li><a href="/petanuri/zh">产品介绍</a></li>
+      <li><a href="/petanuri/zh#gallery">效果示例</a></li>
+      <li><a href="/petanuri/zh#features">功能列表</a></li>
+      <li><a href="/petanuri/zh#price">价格</a></li>
+      <li><a href="/petanuri/zh/manual">使用手册</a></li>
+      <li><a href="/petanuri/zh/changelog">更新记录</a></li>
+      <li><a href="/petanuri/zh/requests">需求</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="mn-wrap">
+  <aside class="mn-side has-search" aria-label="手册目录">
+    <form class="mn-search" role="search" action="/petanuri/zh/manual/search" data-index="/petanuri/assets/data/manual-search.zh.json">
+      <label class="mn-search-label" for="mn-q">搜索手册</label>
+      <div class="mn-search-box"><input id="mn-q" type="search" name="q" placeholder="例如：左右对称、笔压、导出" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mn-results"><kbd class="mn-search-key" aria-hidden="true">/</kbd></div>
+      <div class="mn-results" id="mn-results" role="listbox" aria-label="搜索结果" hidden></div>
+    </form>
+    <p class="mn-side-title"><a href="/petanuri/zh/manual">使用手册</a></p>
+    <button class="mn-toggle" type="button" aria-expanded="false">手册目录</button>
+    <nav><p class="mn-group">从这里开始</p><ul class="mn-plain"><li><a href="/petanuri/zh/manual/first">初次使用</a></li><li><a href="/petanuri/zh/manual/howto">按目的查找</a></li><li><a href="/petanuri/zh/manual/trouble">遇到问题时</a></li></ul><p class="mn-group">基础</p><ol><li><a href="/petanuri/zh/manual/start">入门</a></li><li><a href="/petanuri/zh/manual/screen">界面、面板、偏好设置</a></li><li><a href="/petanuri/zh/manual/draw">绘制</a></li></ol><p class="mn-group">工具与范围</p><ol><li><a href="/petanuri/zh/manual/deco">图章、图案、缝线</a></li><li><a href="/petanuri/zh/manual/edit">选区、变换、文字</a></li><li><a href="/petanuri/zh/manual/layers">图层</a></li><li><a href="/petanuri/zh/manual/uv">UV 与显示范围</a></li><li><a href="/petanuri/zh/manual/sets">纹理集</a></li></ol><p class="mn-group">收尾</p><ol><li><a href="/petanuri/zh/manual/material">lilToon 材质 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/normal">法线贴图（凹凸） <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/ao">烘焙 AO <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/highpoly" aria-current="page">高模烘焙 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/bake">轻松烘焙 <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/zh/manual/pose">姿势、混合形状 <span class="tier pro">Pro</span></a></li></ol><p class="mn-group">导出与联动</p><ol><li><a href="/petanuri/zh/manual/export">导出</a></li><li><a href="/petanuri/zh/manual/unity">Unity、AI 联动</a></li></ol><p class="mn-group">查阅</p><ol><li><a href="/petanuri/zh/manual/keys">快捷键</a></li></ol><ul class="mn-plain"><li><a href="/petanuri/zh/manual/glossary">术语表</a></li></ul><a class="mn-back" href="/petanuri/zh/manual">← 手册首页</a></nav>
+  </aside>
+  <main class="mn-main">
+    <p class="mn-crumb"><a href="/petanuri/zh">PetaNuri3D</a> ／ <a href="/petanuri/zh/manual">使用手册</a> ／ 高模烘焙</p>
+    <h1 class="mn-h1">高模烘焙 <span class="tier pro">Pro</span></h1>
+    <p class="mn-intro">在低模 3D 模型上额外载入高精度高模文件，将细微凹凸与明暗一次性烘焙到低模的 UV 纹理中。支持法线贴图、AO、曲率和高度 4 种贴图。</p>
+    <p class="mn-proof mn-ui-note">截图使用日语界面，正文中的菜单名称与所选应用语言一致。</p>
+    <p class="mn-proof">此为 Pro 专属功能。在 Lite 中菜单项会显示锁图标，在 Standard 中不显示（<a href="/petanuri/zh/manual/start#editions">版本区别</a>）。</p>
+    <div class="mn-quick"><b>快速上手</b><ol>
+      <li>先打开低模 3D 模型，再通过 文件 →「载入高模」（或 滤镜 → 烘焙 →「高模烘焙」窗口中的「添加」）选择高模文件（<a href="#load">详情</a>）。</li>
+      <li>通过 3D 视图中的半透明蓝色叠加（「在 3D 中叠加显示」）确认位置与尺寸是否对齐（<a href="#load">详情</a>）。</li>
+      <li>勾选要烘焙的贴图类型（法线贴图、AO、曲率、高度）与目标纹理集，点击「烘焙」（<a href="#bake">详情</a>）。</li>
+      <li>烘焙结果会作为图层添加到各纹理集中，按一次撤销（<kbd>Ctrl</kbd>+<kbd>Z</kbd>）即可全部还原（<a href="#output">详情</a>）。</li>
+    </ol></div>
+    <div class="mn-toc"><b>本页内容</b><ul><li><a href="#load">载入高模</a></li><li><a href="#bake">执行高模烘焙</a></li><li><a href="#options">拾取范围、质量与高级设置</a></li><li><a href="#output">输出图层与保存 PNG</a></li><li><a href="#trouble">烘焙效果不理想时</a></li></ul></div>
+
+    <section class="mn-sec" id="load" data-keywords="高模 高多边形 低模 雕刻 额外载入 叠加显示 单位 缩放">
+      <h2>载入高模</h2>
+      <p>为正在绘制的低模额外载入用于烘焙的高精度 3D 模型。</p>
+      <ol class="mn-steps">
+        <li>先打开低模 3D 模型。</li>
+        <li>选择 文件 →「载入高模」，或打开 滤镜 → 烘焙 →「高模烘焙」并点击「添加」。</li>
+        <li>选择一个或多个高模文件（支持 FBX、glTF、GLB、VRM、OBJ、DAE）。</li>
+        <li>载入后会以半透明蓝色叠加显示在 3D 视图中，便于确认对齐与尺寸。</li>
+      </ol>
+      <ul class="mn-list">
+        <li>载入的高模仅用于烘焙，不会增加可绘制的纹理集，也不会保存到工程文件（.petanuri）中。</li>
+        <li>可随时在窗口中开关「在 3D 中叠加显示」。</li>
+        <li>若高模与低模单位不同（例如 cm 与 m 相差 100 倍），默认的「尺寸匹配：自动」会自动校正比例。</li>
+        <li>可点击列表中的 × 单独移除；重新打开低模时也会自动清空。</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="bake" data-keywords="法线贴图 AO 曲率 高度 烘焙 投射">
+      <h2>执行高模烘焙</h2>
+      <p>一次操作即可将 4 种贴图同时烘焙到低模的 UV 纹理中。</p>
+      <ol class="mn-steps">
+        <li>打开 滤镜 → 烘焙 →「高模烘焙」。</li>
+        <li>在「烘焙类型」中勾选需要生成的贴图（可多选）。</li>
+        <li>在「要烘焙的纹理集」中确认目标，必要时可在「限定要烘焙的对象」中只勾选部分网格。</li>
+        <li>点击「烘焙」，系统会使用 WebGL2 GPU 计算并将结果添加为图层。</li>
+      </ol>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">烘焙类型</th><th scope="col">生成图层与用途</th></tr></thead><tbody>
+        <tr><td>法线贴图</td><td>添加到「法线贴图」文件夹，将高模细节烘焙为切线空间法线并立即反映在 3D 视图中（<a href="/petanuri/zh/manual/normal">法线贴图</a>）</td></tr>
+        <tr><td>AO</td><td>添加为「AO（高模）」（正片叠底）图层，烘焙高模几何结构的遮蔽阴影</td></tr>
+        <tr><td>曲率（凹凸）</td><td>添加为「曲率（高模）」（叠加）图层，压暗凹槽并提亮凸起边缘</td></tr>
+        <tr><td>高度</td><td>添加为「高度（高模）」（正常）图层，以灰度记录低模与高模表面的高度差</td></tr>
+      </tbody></table></div>
+      <ul class="mn-list">
+        <li>烘焙过程中仍可旋转查看 3D 视图；点击「取消」不会产生任何改动。</li>
+        <li>若无法使用 GPU 或自检结果不一致，会自动回退为 CPU 计算。</li>
+        <li>可通过窗口顶部的「已保存的设置」保存和调用常用参数。</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="options" data-keywords="外扩 深度 笼距 质量 OpenGL DirectX 边距 高级设置">
+      <h2>拾取范围、质量与高级设置</h2>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">项目</th><th scope="col">说明</th></tr></thead><tbody>
+        <tr><td>向外推出 / 向内深度（cm）</td><td>指定从低模表面向外和向内搜索高模面的距离（默认各 2cm）。凹凸较大时可调大</td></tr>
+        <tr><td>按模型高度缩放</td><td>开启（默认）时，将以身高 1.5m 为基准的 cm 值按模型实际高度等比换算</td></tr>
+        <tr><td>纹素采样</td><td>单纹素细分采样（1×1、2×2〔默认〕、4×4），数值越大边缘越平滑</td></tr>
+        <tr><td>AO 光线数</td><td>启用 AO 时的光线数量（64～1024，默认 256），越多噪点越少</td></tr>
+      </tbody></table></div>
+
+      <h3 id="options-detail">高级设置</h3>
+      <div class="mn-table-wrap"><table class="mn-table"><thead><tr><th scope="col">项目</th><th scope="col">说明</th></tr></thead><tbody>
+        <tr><td>尺寸匹配</td><td>自动（默认，自动匹配单位差）、原样、1/100、100 倍</td></tr>
+        <tr><td>法线方向</td><td>OpenGL（默认，+Y 向上）或 DirectX（翻转绿色通道）</td></tr>
+        <tr><td>面拾取方式</td><td>最接近表面的面（默认）或从外侧最先命中的面</td></tr>
+        <tr><td>防止棱角缝隙</td><td>对同位置顶点法线求平均，防止硬边或 UV 接缝处射线开裂（默认开启）</td></tr>
+        <tr><td>拾取背面</td><td>未命中正面时允许拾取背面高模三角形</td></tr>
+        <tr><td>AO 距离、强度、对比度 / 曲率对比度</td><td>调整 AO 阴影范围与浓淡以及曲率对比度</td></tr>
+        <tr><td>岛外边距 / 填满岛外区域</td><td>设置 UV 岛外扩像素与空白填充方式</td></tr>
+        <tr><td>计算方式</td><td>自动（默认，优先 GPU 并进行自检）、GPU、CPU</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="mn-sec" id="output" data-keywords="PNG 保存 导出 阴影AO lilToon 撤销">
+      <h2>输出图层与保存 PNG</h2>
+      <ul class="mn-list">
+        <li>开启「添加到图层」（默认）时，所有烘焙结果会合并为 1 步撤销（<kbd>Ctrl</kbd>+<kbd>Z</kbd>）添加至纹理集。</li>
+        <li>勾选「同时写入 lilToon 阴影 AO」可在开启 AO 时一并写入 lilToon 阴影 AO 文件夹（<a href="/petanuri/zh/manual/material#channels">绘制目标</a>）。</li>
+        <li>勾选「烘焙后同时保存 PNG」或在完成界面点击「保存为 PNG」，可分别导出 <code>&lt;纹理集名&gt;_Normal.png</code>、<code>_HighAO.png</code>、<code>_Curvature.png</code>、<code>_Height.png</code>。</li>
+      </ul>
+    </section>
+
+    <section class="mn-sec" id="trouble" data-keywords="错位 裁切 看不见 背面 薄部件">
+      <h2>烘焙效果不理想时</h2>
+      <ul class="mn-list mn-trouble">
+        <li><b>高模与低模大小不一致</b>：开启「在 3D 中叠加显示」检查，若比例不对可在高级设置中将「尺寸匹配」改为 1/100 或 100 倍。</li>
+        <li><b>局部凹凸被截断或变平</b>：凹凸高度超过了默认的 2cm 范围，请将推出与深度增大至 5～10cm。</li>
+        <li><b>较薄部件拾取到背面</b>：将「面拾取方式」设为「最接近表面的面」（默认），并尽量缩小推出与深度距离。</li>
+        <li><b>3D 视图中看不到法线凹凸</b>：「保持绘制原色」模式不受光照影响，请切换为 视图 → 显示方式 →「明暗阴影」或「最终效果」。</li>
+        <li><b>高度图层遮住了下方颜色</b>：「高度（高模）」会作为不透明正常图层放在最上方，查看颜色与法线时请点击眼睛图标隐藏它。</li>
+      </ul>
+    </section>
+
+    <div class="mn-related"><b>相关页面</b><ul><li><a href="/petanuri/zh/manual/ao">烘焙 AO</a></li><li><a href="/petanuri/zh/manual/normal">法线贴图（凹凸）</a></li><li><a href="/petanuri/zh/manual/bake">轻松烘焙</a></li><li><a href="/petanuri/zh/manual/export">导出</a></li></ul></div>
+    <nav class="mn-pager" aria-label="相邻页面"><a class="prev" href="/petanuri/zh/manual/ao"><small>← 上一页</small>烘焙 AO</a><a class="next" href="/petanuri/zh/manual/bake"><small>下一页 →</small>轻松烘焙</a></nav>
+  </main>
+</div>
+<footer class="pn-footer">
+  <div class="pn-footer-inner">
+    <a href="/"><img src="/data/hypertuyotuyo.png" alt="HYPERtuyotuyo" width="49" height="34"></a>
+    <nav aria-label="页脚">
+      <a href="/">HYPERtuyotuyo 首页</a>
+      <a href="/petanuri/zh">PetaNuri3D</a>
+      <a href="/petanuri/zh/manual">使用手册</a>
+      <a href="https://x.com/Yak_HyperTYTY" target="_blank" rel="noopener">X（@Yak_HyperTYTY）</a>
+      <a href="/petanuri/zh/changelog">更新记录</a>
+      <a href="/petanuri/zh/requests">需求与处理状况</a>
+      <a href="/petanuri/terms">使用条款（日语）</a>
+    </nav>
+    <p>© HYPERtuyotuyo All rights reserved.</p>
+  </div>
+</footer>
+<script src="/petanuri/assets/js/petanuri.js"></script>
+<script src="/petanuri/assets/js/manual-search.js" defer></script>
+</body>
+</html>

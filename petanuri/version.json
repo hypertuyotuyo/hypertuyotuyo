@@ -1,24 +1,24 @@
 {
-  "version": "1.3.4",
+  "version": "1.4.0",
   "url": "https://hyper-tuyotuyo.booth.pm/items/8917534",
-  "notes": "いただいたご要望と不具合のご報告への対応を中心にした更新です。フォルダを PNG の書き出しで別の画像に分けて出せるようにし、元に戻せる回数を選べるようにしました。AI 連携（MCP）のコマンドを 68 個に増やし、3D でも島の外のパディングまで塗るのを既定にして、書き出しのパディングの線・ポリゴン塗りの抜けなどを直しています。",
+  "notes": "ほかのペイントアプリと PSD で往復できる外部連携機能を追加し、Lite 版でも PSD 書き出しを使えるようにしました。Pro 版にはハイポリベイクを追加し、カメラ回転の基準点変更（. キー）、UV でのブラシ範囲の面選択、色相・彩度・明度レイヤーの PSD 色ずれ修正も行っています。",
   "files": {
     "lite": {
-      "url": "update/PetaNuri3D-Lite-v1.3.4.zip",
-      "size": 13201012,
-      "sha256": "01bb9affdee296404a936cc7c92f99aa86f77c0a05aa75804f0a14ff4d63522e",
+      "url": "update/PetaNuri3D-Lite-v1.4.0.zip",
+      "size": 13347930,
+      "sha256": "7f0d6f1b537b205169014b898decd5ab97aefb41d0f98b06193655931051196d",
       "kind": "zip"
     },
     "standard": {
-      "url": "update/PetaNuri3D-Standard-v1.3.4.pnenc",
-      "size": 13452703,
-      "sha256": "e5fdd999afcfd5f9e4ff082c3ca25afa42c83941e8a488728ab818e9ad1eb969",
+      "url": "update/PetaNuri3D-Standard-v1.4.0.pnenc",
+      "size": 13532397,
+      "sha256": "0fc6b7a5b175c03b957e9982adc94590299944e5db635f2b9b30ba9d759f598f",
       "kind": "enc"
     },
     "pro": {
-      "url": "update/PetaNuri3D-Pro-v1.3.4.pnenc",
-      "size": 13453116,
-      "sha256": "dde88e50c0b14c77273b2e2585df59e9a04328e643658894dcfe20bb32f99308",
+      "url": "update/PetaNuri3D-Pro-v1.4.0.pnenc",
+      "size": 13533083,
+      "sha256": "97db219b2edadde0b2946cd4e7a11a30cfaedf9af0ff08e926a35675a6f95019",
       "kind": "enc"
     }
   }

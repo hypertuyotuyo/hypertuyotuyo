@@ -70,7 +70,7 @@
    "url": "https://hyper-tuyotuyo.com/petanuri/en/manual/export",
    "inLanguage": "en",
    "image": "https://hyper-tuyotuyo.com/petanuri/assets/img/og.jpg",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-12-10",
    "about": {
     "@id": "https://hyper-tuyotuyo.com/petanuri#app",
     "@type": "SoftwareApplication",
@@ -131,7 +131,7 @@
     </form>
     <p class="mn-side-title"><a href="/petanuri/en/manual">Manual</a></p>
     <button class="mn-toggle" type="button" aria-expanded="false">Manual contents</button>
-    <nav><p class="mn-group">Start here</p><ul class="mn-plain"><li><a href="/petanuri/en/manual/first">First steps</a></li><li><a href="/petanuri/en/manual/howto">Find by task</a></li><li><a href="/petanuri/en/manual/trouble">Troubleshooting</a></li></ul><p class="mn-group">Basics</p><ol><li><a href="/petanuri/en/manual/start">Getting started</a></li><li><a href="/petanuri/en/manual/screen">Interface, panels and preferences</a></li><li><a href="/petanuri/en/manual/draw">Draw</a></li></ol><p class="mn-group">Tools and areas</p><ol><li><a href="/petanuri/en/manual/deco">Stamps, patterns and stitches</a></li><li><a href="/petanuri/en/manual/edit">Selections, transforms and text</a></li><li><a href="/petanuri/en/manual/layers">Layers</a></li><li><a href="/petanuri/en/manual/uv">UV and visible area</a></li><li><a href="/petanuri/en/manual/sets">Texture sets</a></li></ol><p class="mn-group">Finishing</p><ol><li><a href="/petanuri/en/manual/material">lilToon materials <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/normal">Normal maps (bump) <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/ao">Bake AO <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/bake">Easy Bake <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/pose">Poses and blend shapes <span class="tier pro">Pro</span></a></li></ol><p class="mn-group">Export and connect</p><ol><li><a href="/petanuri/en/manual/export" aria-current="page">Export</a></li><li><a href="/petanuri/en/manual/unity">Unity and AI integration</a></li></ol><p class="mn-group">Reference</p><ol><li><a href="/petanuri/en/manual/keys">Shortcuts</a></li></ol><ul class="mn-plain"><li><a href="/petanuri/en/manual/glossary">Glossary</a></li></ul><a class="mn-back" href="/petanuri/en/manual">← Manual home</a></nav>
+    <nav><p class="mn-group">Start here</p><ul class="mn-plain"><li><a href="/petanuri/en/manual/first">First steps</a></li><li><a href="/petanuri/en/manual/howto">Find by task</a></li><li><a href="/petanuri/en/manual/trouble">Troubleshooting</a></li></ul><p class="mn-group">Basics</p><ol><li><a href="/petanuri/en/manual/start">Getting started</a></li><li><a href="/petanuri/en/manual/screen">Interface, panels and preferences</a></li><li><a href="/petanuri/en/manual/draw">Draw</a></li></ol><p class="mn-group">Tools and areas</p><ol><li><a href="/petanuri/en/manual/deco">Stamps, patterns and stitches</a></li><li><a href="/petanuri/en/manual/edit">Selections, transforms and text</a></li><li><a href="/petanuri/en/manual/layers">Layers</a></li><li><a href="/petanuri/en/manual/uv">UV and visible area</a></li><li><a href="/petanuri/en/manual/sets">Texture sets</a></li></ol><p class="mn-group">Finishing</p><ol><li><a href="/petanuri/en/manual/material">lilToon materials <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/normal">Normal maps (bump) <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/ao">Bake AO <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/highpoly">High-Poly Bake <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/bake">Easy Bake <span class="tier pro">Pro</span></a></li><li><a href="/petanuri/en/manual/pose">Poses and blend shapes <span class="tier pro">Pro</span></a></li></ol><p class="mn-group">Export and connect</p><ol><li><a href="/petanuri/en/manual/export" aria-current="page">Export</a></li><li><a href="/petanuri/en/manual/unity">Unity and AI integration</a></li></ol><p class="mn-group">Reference</p><ol><li><a href="/petanuri/en/manual/keys">Shortcuts</a></li></ol><ul class="mn-plain"><li><a href="/petanuri/en/manual/glossary">Glossary</a></li></ul><a class="mn-back" href="/petanuri/en/manual">← Manual home</a></nav>
   </aside>
   <main class="mn-main">
     <p class="mn-crumb"><a href="/petanuri/en">PetaNuri3D</a> / <a href="/petanuri/en/manual">Manual</a> / Export</p>
@@ -142,9 +142,10 @@
       <li>Choose File → Export → Export PNG (all sets) to export every texture as a PNG at once (<a href="#png">Details</a>).</li>
       <li>You can leave "Padding" in the window at the default 8 px. Increase it if you see lines at seams in the game (<a href="#pad">Details</a>).</li>
       <li>If you export to the same folder over and over, turn on "Export to this folder without asking each time" (<a href="#dir">Details</a>).</li>
-      <li>To hand it over with the layers kept separate, export a PSD <span class="tier std">Standard</span> (<a href="#psd">Details</a>).</li>
+      <li>To hand it over with the layers kept separate, export a PSD (available in all editions including Lite; <a href="#psd">Details</a>).</li>
+      <li>When bundling a project file (.petanuri) with distributed assets, saving without the 3D model is recommended (<a href="#petanuri-bundle">Details</a>).</li>
     </ol></div>
-    <div class="mn-toc"><b>On this page</b><ul><li><a href="#kinds">What you can export, and how it differs from a project file</a></li><li><a href="#png">Export as PNG</a></li><li><a href="#layers-png">Export only the selected layers as PNG</a></li><li><a href="#uvmap">Export the UV map as PNG</a></li><li><a href="#psd">Export/import PSD</a></li><li><a href="#pad">Export bleed (padding)</a></li><li><a href="#dir">Export folder</a></li><li><a href="#canvas2d">Export a 2D painting</a></li><li><a href="#mat">Export lilToon materials and AO</a></li></ul></div>
+    <div class="mn-toc"><b>On this page</b><ul><li><a href="#kinds">What you can export, and how it differs from a project file</a></li><li><a href="#png">Export as PNG</a></li><li><a href="#layers-png">Export only the selected layers as PNG</a></li><li><a href="#uvmap">Export the UV map as PNG</a></li><li><a href="#psd">Export/import PSD</a></li><li><a href="#pad">Export bleed (padding)</a></li><li><a href="#dir">Export folder</a></li><li><a href="#canvas2d">Export a 2D painting</a></li><li><a href="#mat">Export lilToon materials and AO</a></li><li><a href="#petanuri-bundle">Bundling and distributing .petanuri files</a></li></ul></div>
 
     <section class="mn-sec" id="kinds" data-keywords="output save-as flatten finished-texture texture-to-image import-into-unity project-file-vs-export difference">
       <h2>What you can export, and how it differs from a project file</h2>
@@ -154,7 +155,7 @@
         <tr><td>The textures of all sets</td><td>Export PNG (all sets) (<a href="#png">Details</a>)</td></tr>
         <tr><td>A picture of only some layers</td><td>Export as PNG (selected layers) (<a href="#layers-png">Details</a>)</td></tr>
         <tr><td>A base sketch of the UV lines</td><td>Export UV map as PNG (selected set) (<a href="#uvmap">Details</a>)</td></tr>
-        <tr><td>A picture with the layers kept separate <span class="tier std">Standard</span></td><td>Export PSD (selected set) / Export PSD (all sets) (<a href="#psd">Details</a>)</td></tr>
+        <tr><td>A picture with the layers kept separate</td><td>Export PSD (selected set) / Export PSD (all sets) (<a href="#psd">Details</a>)</td></tr>
         <tr><td>lilToon material <span class="tier pro">Pro</span></td><td>Export materials (.unitypackage / folder) (<a href="#mat">Details</a>)</td></tr>
         <tr><td>AO image <span class="tier pro">Pro</span></td><td>Filters → Bake → Export AO as PNG (last bake result) (<a href="#mat">Details</a>)</td></tr>
       </tbody></table></div>
@@ -252,7 +253,7 @@
       </ul>
     </section>
 <section class="mn-sec" id="psd" data-keywords="photoshop clip-studio krita layered-psd editable-psd import-psd open-in-photoshop resume-editing layered-file">
-      <h2>Export/import PSD <span class="tier std">Standard</span></h2>
+      <h2>Export/import PSD</h2>
       <p>Exports a PSD with the layers kept separate. Use it to keep painting in another paint app, or to hand out as an editable PSD.</p>
       <ol class="mn-steps">
         <li>Choose File → Export → Export PSD (selected set) or Export PSD (all sets).</li>
@@ -270,7 +271,7 @@
         <li>The composite image (the flat picture you get without opening the PSD) gets bleed. The layers themselves stay as you painted them.</li>
       </ul>
       <div class="mn-tip warn">Adjustment-layer calculations may look slightly different in other apps.</div>
-      <h3 id="psd-import">Import a PSD</h3>
+      <h3 id="psd-import">Import a PSD <span class="tier std">Standard</span></h3>
       <p>You can import the editable PSD that comes with an avatar and keep painting from it. When you import it, the layers of that set are replaced with the contents of the PSD.</p>
       <ol class="mn-steps">
         <li>Choose File → Import → Import PSD (replace layers).</li>
@@ -333,7 +334,7 @@
       <p>A 2D painting, which uses no model, can also be exported as a PNG or PSD.</p>
       <ul class="mn-list">
         <li>Click "Export PNG" in the bar below the canvas to make 2D-paint.png. File → Export → Export PNG (selected set) does the same.</li>
-        <li><span class="tier std">Standard</span> To hand it over with the layers kept, choose File → Export → Export PSD (selected set) to make 2D-paint.psd.</li>
+        <li>To hand it over with the layers kept, choose File → Export → Export PSD (selected set) to make 2D-paint.psd.</li>
         <li>Exporting all sets or selected layers is for the texture sets of 3D models. It is not available in 2D painting.</li>
         <li>You can also save a project file (<a href="/petanuri/en/manual/deco#paint2d">2D painting without a model</a>).</li>
       </ul>
@@ -346,6 +347,18 @@
         <li>Export lilToon materials together with their textures using File → Export → Export materials (.unitypackage / folder). The window also has padding and destination fields (<a href="/petanuri/en/manual/material#export">Export materials</a>).</li>
         <li>Export a baked AO as &lt;set name&gt;_AO.png with Filters → Bake → Export AO as PNG (last bake result) (<a href="/petanuri/en/manual/ao">Bake AO</a>).</li>
       </ul>
+    </section>
+
+    <section class="mn-sec" id="petanuri-bundle" data-keywords="petanuri bundle distribute BOOTH without-model Lite PSD-export zip extract">
+      <h2>Bundling and distributing .petanuri files</h2>
+      <p>You may bundle PetaNuri3D project files (<code>.petanuri</code>) with avatars, outfits, or props distributed or sold on BOOTH or similar platforms.</p>
+      <ul class="mn-list">
+        <li><b>Save without the 3D model (recommended)</b>: A normal save (<kbd>Ctrl</kbd>+<kbd>S</kbd>) embeds the 3D model (such as FBX) inside the <code>.petanuri</code> file. When bundling with distributed assets, use File → "Save without model (FBX)" to keep file size small and prevent unintended redistribution of the 3D model.</li>
+        <li><b>Editable in free PetaNuri3D Lite</b>: Even if a <code>.petanuri</code> file has many layers created in Standard or Pro, users can open, edit, and save it in free PetaNuri3D Lite (only adding, duplicating, or pasting new layers is restricted).</li>
+        <li><b>Users can export PSD via Lite without bundling PSDs</b>: PSD export is available in PetaNuri3D Lite too. Even without bundling large PSD files, buyers can open the <code>.petanuri</code> file in Lite and export PSDs via File → Export → "Export PSD".</li>
+        <li><b>Extract images as a ZIP archive</b>: A <code>.petanuri</code> file is a standard ZIP archive. Renaming it to <code>.zip</code> and extracting lets you pull out the layer images directly.</li>
+      </ul>
+      <div class="mn-tip">When a buyer opens a model-less <code>.petanuri</code> file, they are prompted to pick their local 3D model. Saving that file later still keeps the 3D model excluded (<a href="/petanuri/en/manual/start#save">Save and resume</a>).</div>
     </section>
 
     <div class="mn-related"><b>Related pages</b><ul><li><a href="/petanuri/en/manual/start#save">Save and resume</a></li><li><a href="/petanuri/en/manual/uv#area">Paint area and padding</a></li><li><a href="/petanuri/en/manual/sets">Texture sets</a></li><li><a href="/petanuri/en/manual/material#export">Export materials</a></li><li><a href="/petanuri/en/manual/unity">Unity and AI integration</a></li></ul></div>
