@@ -78,7 +78,7 @@
       'terms.jaonly':      null,
       /* guidelines page — section titles */
       'gl.h1':             'アセット使用ガイドライン',
-      'gl.dates':          '制定日：2024年5月5日　／　最終更新：2026年11月6日',
+      'gl.dates':          '制定日：2024年5月5日　／　最終更新：2026年12月23日',
       'gl.notice':         '利用規約と合わせてご確認ください。他のショップ様のアバターや衣装と合わせて導入する際にも、各規約のうち、より厳しい条件が優先されます。',
       'gl.notice.contact': 'ご不明な点は',
       'gl.notice.discord': 'Discord（yak555 / 空飛ぶはいぱーつよつよ教）',
@@ -168,8 +168,9 @@
       'gl.ai.u2.note':     'AIで生成された素材・データをAIに読み込ませることは問題ありません。どの素材に生成AIを使用しているかは、各商品ページをご確認ください。',
       'gl.ai.u3.title':    'スクリーンショットを使った二次創作・動画への生成AIの活用 — 非商用に限り可',
       'gl.ai.u3.note':     'はいぱーつよつよのアセットを使って撮影した画像・スクリーンショットをもとに、生成AIで二次創作や動画を作ることは、非商用目的に限り問題ありません。',
-      'gl.ai.u4.title':    '商品内部データのAIへの読み込み — 禁止',
-      'gl.ai.u4.note':     '商品に含まれる FBX・テクスチャ・マテリアル・オブジェクト構造・アニメーションなどの内部データを、AIに読み込ませることを禁止します。',
+      'gl.ai.u4.title':    '商品内部データのAI学習・分析目的での読み込み — 禁止',
+      'gl.ai.u4.note':     '商品に含まれる FBX・テクスチャ・マテリアル・オブジェクト構造・アニメーションなどの内部データを、AIの学習や、モデルのメッシュ分析・スキル生成などを目的とした分析のために読み込ませることを禁止します。',
+      'gl.ai.u4.note2':    '※ 例外：Unity などのツール上で、アバターの導入・改変やトラブル対応など必要な操作を行う過程でAIに読み込ませる場合は問題ありません。',
     },
 
     en: {
@@ -238,7 +239,7 @@
       'terms.jaonly':      '⚠️ Headings are translated for reference. The legally binding text remains in Japanese.',
       /* guidelines page — section titles */
       'gl.h1':             'Asset Usage Guidelines',
-      'gl.dates':          'Established: May 5, 2024 / Last updated: November 6, 2026',
+      'gl.dates':          'Established: May 5, 2024 / Last updated: December 23, 2026',
       'gl.notice':         'Please read these guidelines together with our Terms of Use. This also applies when using assets alongside avatars or outfits from other shops — the strictest condition among all applicable rules takes precedence.',
       'gl.notice.contact': 'For questions, contact us on',
       'gl.notice.discord': 'Discord (yak555 / Flying Hyper TuyoTuyo Religion)',
@@ -328,8 +329,9 @@
       'gl.ai.u2.note':     'Feeding AI-generated assets or data into AI is permitted. Please check each product page to see which assets were made with generative AI.',
       'gl.ai.u3.title':    'Using generative AI for derivative works / videos based on screenshots — non-commercial use only',
       'gl.ai.u3.note':     'Using generative AI to create derivative works or videos based on photos or screenshots taken with Hyper TuyoTuyo assets is permitted for non-commercial purposes only.',
-      'gl.ai.u4.title':    'Feeding internal product data into AI — prohibited',
-      'gl.ai.u4.note':     'Feeding internal data included in products (FBX, textures, materials, object structure, animations, etc.) into AI is prohibited.',
+      'gl.ai.u4.title':    'Feeding internal product data into AI for training or analysis — prohibited',
+      'gl.ai.u4.note':     'Feeding internal data included in products (FBX, textures, materials, object structure, animations, etc.) into AI for training, or for analysis aimed at mesh analysis, skill generation, or similar purposes, is prohibited.',
+      'gl.ai.u4.note2':    'Note: Reading internal data with AI as part of necessary operations in tools such as Unity (e.g. avatar setup, customization, or troubleshooting) is permitted.',
     },
   };
 
@@ -406,7 +408,7 @@
       ['創作上の宗教の布教',              'ok',      '✅ 許可',           '空飛ぶはいぱーつよつよ教など'],
       ['実在の宗教・政治活動',            'ng',      '❌ 禁止',           ''],
       ['生成AI利用（制作者）',            'partial', '⚠️ 一部組み込み',  '再現性・品質を確認できるもののみ作品に組み込み可。テクスチャは著作権に影響しない範囲、3Dモデルは実用できる品質まで整備したもののみ。著作権が不透明なものは組み込まない'],
-      ['生成AI利用（ユーザー）',          'partial', '⚠️ 条件付き',      'スクリーンショット・AI生成素材の読み込みは可。アセット内部データへの読み込みは不可'],
+      ['生成AI利用（ユーザー）',          'partial', '⚠️ 条件付き',      'スクリーンショット・AI生成素材の読み込みは可。アセット内部データは学習・分析目的での読み込み不可（ツール上の操作に伴う読み込みは可）'],
       ['私警行為',                        'ng',      '❌ 禁止',           '他ユーザーへの取り締まり・糾弾行為'],
       ['正規販売店',                      'ng',      'Boothのみ',         '他サイトからの入手はライセンス無効・著作権法違反'],
     ],
@@ -421,7 +423,7 @@
       ['Fictional religion promotion',      'ok',      '✅ Permitted',         'Flying Hyper TuyoTuyo Religion, etc.'],
       ['Real religion / political activities','ng',    '❌ Prohibited',        ''],
       ['Generative AI (creator)',            'partial', '⚠️ Partial use',      'Only output whose reproducibility and quality can be verified is incorporated. Textures only where copyright is unaffected; 3D models only after refinement to practical quality. Copyright-unclear output is not incorporated.'],
-      ['Generative AI (users)',             'partial', '⚠️ Conditional',      'Screenshots & AI-generated assets OK. Internal asset data not allowed.'],
+      ['Generative AI (users)',             'partial', '⚠️ Conditional',      'Screenshots & AI-generated assets OK. Internal asset data not allowed for training/analysis (allowed for necessary tool operations).'],
       ['Vigilantism',                       'ng',      '❌ Prohibited',        'Policing / denouncing other users'],
       ['Official store',                    'ng',      'Booth only',           'Non-Booth = no license, copyright violation'],
     ],
